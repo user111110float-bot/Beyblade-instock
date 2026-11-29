@@ -1,6 +1,6 @@
 # 戰鬥陀螺到貨情報（全台）
 
-更新時間：2026-11-29T05:24+08:00　今日新增 55 筆
+更新時間：2026-11-29T10:31+08:00　今日新增 55 筆
 
 ## 📍 基隆
 
@@ -859,7 +859,6 @@ https://www.facebook.com/share/g/1AGT1GKdA7/
 - 2026-10-31 [「出售」 UX-03 $600/1 (複數2） 交易方式：賣貨便+10、南投面交。 多社團同步，要的私訊，感謝平台。](https://news.google.com/rss/articles/CBMiekFVX3lxTE9CZzVieVJSN3Y1MVA5dlVkbVJ5VHJHTGNOenktcFFPdlV1UTFCNkg0SzFOWjlHSWdyZUZFZEtmRE5iYlQ3X0pseG1ZWWRkYWpFMGJMY1U2eFhmMnFzWWY2Y09td0RKYm9HMDduRmQtVXE1aWJrS1ROSlh3?oc=5) — Facebook 
 - 2026-10-31 [安心賣家B1403(南投市面交） 1️⃣ CX-00福音戰士拆售 （未拆上蓋*3+未拆固鎖*2+未拆軸心*2） 無QR碼app集點 👆🏻合售$600 2️⃣UX-20 榮耀武神LF 每盒裡有（1顆陀螺+1個發射器） QR碼可掃台灣app集點 👆🏻$1050（剩1） 3️⃣UX-19子彈獅鷲H 每盒裡有（1顆陀螺+](https://news.google.com/rss/articles/CBMifEFVX3lxTE5LVG1Hd2gzWDNIeGZGTFNGdlpaRVhON1d0OTllZUo2ZlJIMnZtV2E4eGpCMmg5dU9FRmFheXVnN1c2QmRfaWRhNUJfR0NNWFFsLS1GUl9mRjhEcnFHaHBMN3lTUlNJcE1vWXM2REdIR2RqT2NtbjdTRXVjU2Q?oc=5) — Facebook 
 - 2026-10-31 [《收收收》 BX-53一盒 一盒 ВХ-53 價格:3500元 3500元 價格： 要全新的 南投 投草屯面交 నవಾజ್ಮ](https://news.google.com/rss/articles/CBMiekFVX3lxTE1nbHd2UksxN3pSeDZyalRxeV9vLVh3NWg4eTBFOE81dkhXM25kUjJFLWtfdWZfZFZjNXBmREYtdHVrcjNrWHBxZE5xX3lCOHNSckdSNkpUVFFPZFIyYkpia2xfYmhaaElBa0QyVGtCamlnWnV3LVlWLWxB?oc=5) — Facebook 
-- 2026-10-30 [販售文 Cx08 - 01 確認款（有QR) 800 Cx08 - 03確認款 （有QR) 800 Cx08 - 04 確認款（有QR) 500 UX-03 拆檢 35.34 （有QR) 350 南投面交 或匯款後店到店+60](https://news.google.com/rss/articles/CBMiekFVX3lxTFB1azA0MlNsWUtMdlJ6Rm9tOE9KYnYtNTdqdWUwNDJHcmY0T0JsVDdURVVaMFMyUmtrSTE3UU5wdUFWVllLdmpJc2VUQnZjUzlzWDdFSEREZGdFTFBaeXpkd3A1SWVPZ2dZcWRmYkFCVDNEWFVzRllpY2R3?oc=5) — Facebook 
 
 ## 📍 雲林
 
@@ -922,7 +921,6 @@ https://www.facebook.com/share/g/1AGT1GKdA7/
 - 2026-10-30 [售陀螺 UX-18-06 不含軸 100 售cx-19 鱷魚碾壓沒有5-50 qr 300 隕星發射器加3-70 350 隕星整盒 上蓋39.06 🈚️j軸qr(自行開價） 二手W環250 🔥二手1-70 250 二手3-70 200 二手旋風發射器（需自行整理）+ 全新子彈獅鷲拉條發射器350 限 雲林虎尾 嘉義市 面交](https://news.google.com/rss/articles/CBMie0FVX3lxTE8xNk1Kd01RLWktQloxaHhWQ2NSampwUVRabHJLTmpfNTcwcF9aMUJMX0pwZGtnTUxCOG9DX0x6ZFhNQTdMZ3labHhlTjlDeEZJU2REeF9ZNFFMV19zMjNJN2JvOWQ1NzFKTm4yRHoyMjVIYTNLWGdNbGU4SQ?oc=5) — Facebook 
 - 2026-10-30 [售 UX-08 霜輝銀狼｜$550 台版全新未拆 台南善化新市/嘉義市區 面交or賣貨便+38](https://news.google.com/rss/articles/CBMiekFVX3lxTE9vdnRqOGhIRW5MQUIxVkRORDMwNnptQngzbHFzeTVuQW83aHYySHhYUW9OdjdGN3locVNpcmszakpmQWxWNnRiMXZIWVRCajhsNjVfbGNWbEJydzZwTTNRNTVXTVR2bzZVSnh2YXhxelM4ZkZ5S3VyLU9B?oc=5) — Facebook 
 - 2026-10-30 [玩具e哥-嘉義忠孝店- 戰鬥陀螺10/30（五）11:00開始販售購買規則如下： ✅購買年齡要6歲以上...](https://news.google.com/rss/articles/CBMic0FVX3lxTE5yMkpoMGVPYTJEN2c3bW9TWXpjcGswNFRXVEtTRVVFV0JMOVotdnhONjVDdlYwRDFOQWYyRmNCV0VCejdFSzdOTjExVl80dktXZ1N0QmdkQ2xuVnZ6c09BY3VfeFZJZ3pzTWNKS2lFdDBSdnc?oc=5) — Facebook 
-- 2026-10-30 [現貨 日版 BX-52（全新） 嘉義市可面交 1：950 或 賣貨便 1：1000 （含運） 有需要請留言後 私訊](https://news.google.com/rss/articles/CBMie0FVX3lxTE9velVhUUo1cmJZMFcwRGF6c0tiQlVJRDZ5TVBwT2hnQXo2aU80UXJuT29UOFVGUjZGakZOdFdaTjV1aHN2SmtOdXp6LW9tc0o4R1FXaFkxakdxb2dmNWxQcXdBRVFralc3dEJ2d0xhbzd4eWlGUWxmc2M2SQ?oc=5) — Facebook 
 
 ## 📍 台南
 
