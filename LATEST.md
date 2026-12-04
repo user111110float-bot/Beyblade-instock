@@ -1,6 +1,6 @@
 # 戰鬥陀螺到貨情報（全台）
 
-更新時間：2026-12-04T16:18+08:00　今日新增 90 筆
+更新時間：2026-12-05T01:07+08:00　今日新增 0 筆
 
 ## 📍 基隆
 
@@ -94,7 +94,6 @@ Cx-20 880 300](https://news.google.com/rss/articles/CBMie0FVX3lxTE9wa2dRUWdHMnNq
 - 2026-11-06 [賣個陀螺 照片懶得拍 Ux-10 1500 UX-15 H標 1700 Ux-17 800 UX-21 1000 Ux-03 600 Bx-48 紅爆刃700 Cx-16 1龍王盤1700 以上 基隆可面交幫送](https://news.google.com/rss/articles/CBMie0FVX3lxTFBLeFpiVVYxRFRkMDROSDlMOWZoREp2MzhkSlpwRE50RTVRTm1ZOG5YMXVrMGFLd0t2N1NvMzJZMVFZMXNQd2xfdEM5eTNxQmNfbGN1X2dDTkFnaFBlV2NIQnJWTmFZLXR2Wi1ZZXFJdXRURk01M2piSWs5RQ?oc=5) — Facebook 
 - 2026-11-05 [陀螺小賣鋪大更新 付款方式：基隆面交/量多可台北面交/匯款店到店 沒有貨到付款 沒有 沒有 沒有！！！！ 鯊魚整盒全新拆檢重量未知 H標 1400元 鯊魚整盒 除了鯊魚上蓋二手 其餘全新 重量37.33 1100元 UX21全新台版未拆有QR 1100元 暴龍全新整條 450元 惡魔勇](https://news.google.com/rss/articles/CBMie0FVX3lxTE9nQ2t3cU1DRTFnMjNNeF9ucm1sZktJN3pnZl9YcjJmc2E5MEM3cEplS3kyYnJfWHZ5aXdkR3BWZDZHaGE2Sk1FTWdrcERvLTZISTVuVE9wU0lqVlBRc1NqZzVTVjlNWWVaeTk2RWtNcW1wNXk4WDZ6ck0zbw?oc=5) — Facebook 
 - 2026-11-05 [售 日版全新 BX-53 新藍空力 拆檢 $2400 重量 38.82g (±0.06）以我秤為準 基隆面交/賣貨便+38](https://news.google.com/rss/articles/CBMie0FVX3lxTFBLY0x6VGJaNXZsbVJGZGxIOU9wVDY0ekRKYVRmY1E0RmhxVm9qd2w5UXpCMFQ0TFIxdXl1SWxwZlkxS016dDVDcjhYNVB4Sml0bklxTEhXLTJBTEE1ekwxSVRDVmpPU0wzYXhTSUJSRkpMeTZ2V1d0SHlhSQ?oc=5) — Facebook 
-- 2026-11-04 [售 全新日版 拆擺 BX-48 02 小藍鯊 （含湖水綠E軸） $ 1100 基隆面交 / 賣貨變](https://news.google.com/rss/articles/CBMiekFVX3lxTE80TVU1MzhIanNiN1pNcjNJWDdvajZMTXVlN052d1pULW5YcDZDSmlRSnplS0ZtUDRIRHRRSl8wZUhydVJQRWVRVzBIRERsRjJ3a1EzbmJTRjdzb24xU3FqcHRLVGIwajFQZ2pwNmo5Z0xPUmY2N3ZudlhB?oc=5) — Facebook 
 
 ## 📍 台北
 
