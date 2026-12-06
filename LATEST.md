@@ -1,6 +1,6 @@
 # 戰鬥陀螺到貨情報（全台）
 
-更新時間：2026-12-06T11:31+08:00　今日新增 97 筆
+更新時間：2026-12-06T20:30+08:00　今日新增 97 筆
 
 ## 📍 基隆
 
@@ -4000,7 +4000,6 @@ Bx-53空力天馬 $700
 - 2026-11-08 [售陀螺 cx-11 帝王威能改造組 全新未拆 1250 ux-14 天蠍長矛 全新未拆 550 全收可免運 高雄/屏東面交 賣貨便+38 店到店+60￼](https://news.google.com/rss/articles/CBMie0FVX3lxTFBwQkVuZm80RFBJeWFqMkRNc3YwOWpqNFVNcy1jR3ZFR1V0TDR6dEpNZFhKeXhkVjNWdkQ5SWlkUllSYlZzZXZHVnhMYU9TZmw0YmlFVmJMcWJxZk5LUmIxb3ByOXlrMU43cTVXbU5XamlTTm1LVlowMVZTUQ?oc=5) — Facebook 
 - 2026-11-08 [售 CX08-01紅犬 700 CX08-02鯨魚 200 CX-19-02紅鱷 400 BX-34 蒼穹 520 BX-53 天馬盤 3200 （限面交） 高雄車站或屏東車站可以面交 匯款店到店+60](https://news.google.com/rss/articles/CBMie0FVX3lxTFBNbEJMT1VQazlTU21tQ0ZQdTlwbEhqVHJJc3BoSjRjdE1Zck1yRWdTemNsUDFmNGJ4ZnpfbEc3NlNIMGNmYTJKTTBhRWU2ams4UUZ1UDFYdDZHemJIZTlOT3lGeGRkY0pMbzc5VXZHazA0YzZ0Zzg1QVZ4Zw?oc=5) — Facebook 
 - 2026-11-07 [售 UX-15鮫鯊狂鱗 $1600 UX-08 霜輝銀狼 $600 UX-01 蒼龍爆刃 $700 UX-20 女武神 $800 BX-49 蒼龍突擊 $600 CX-19 鱷魚裂甲 $450 CX-05-01 $1200 CX-05-02 $350 CX-05-03 $350 CX-05-05 $350 BX-35-03 $350 CX-08-02 $350 皆全新台版有QR 屏東市面](https://news.google.com/rss/articles/CBMie0FVX3lxTE9PbzE3SXFCV0lYWWMwOVFQc2xFVTF3dzlBd21TSHVoYlJ6TFQtVDJNTWlzMGJwN2NjSG9SQmlISTVCOVZzTGZHWklOcVJnZkN4eTlDQU5SeXVRQzBDLUw2ZmE1c2FEZkJfN09veG9aRUdvX1ZrSDB2andGZw?oc=5) — Facebook 
-- 2026-11-06 [售 UX-17 隕星（全新未拆台版） $650 屏東市面交 外縣市賣貨便](https://news.google.com/rss/articles/CBMie0FVX3lxTE5KWHRoSm5ZeVZJVUFWX2oxT0N6clpuRjJZaUJMNFl2S0p1RE9lVHNLZGVsajNWQkg3TDN0eHY0VWZ3MTB3QmJLZzdKOVNhLWdId1F3dm5vRHNTZG9rZlI1MDZ2Yjh1TGZpNEUxQ3V6UGg5WGU2VkpnOXU5OA?oc=5) — Facebook 
 
 ## 📍 宜蘭
 
@@ -4143,7 +4142,6 @@ CX-20藍神杖上蓋「 僅上蓋」
 - 2026-11-13 [20261113宜蘭新月誠品戰鬥陀螺 ux07 cx10陀螺 有現貨 一個人限購一個！ 七點還有些現貨 Funbox新品又改成抽選 本人沒意外的沒抽到…..（點菸….吐氣） 新月廣場誠品地址： 宜蘭縣宜蘭市民權路二段38巷6號3樓 #宜蘭新月誠品 #宜蘭新月誠品戰鬥陀螺 #宜蘭誠品](https://news.google.com/rss/articles/CBMiswZBVV95cUxNbFhxbWgxbDJPd0tDZ2d2OTNjMG9MY3NZaTN6T1YxclhrSjdnbl9VdjRBX0I4M2lmUXF3NmIxSFZWdFRrS3BRMHJDMlFqRXVwa0NDTEw4LW5UQlp4LVI3Z1Y5d1luVW5NUWRIeEdOYmt5Z2trZGFDcGNQc1RVdndDSmxyYVhsdXZZWDlwWkhxUTF6UDlkX0hfeHRxUFgtd2Jqblk3WkZCRGdNcEd3aU1hR2FPa2lWbXZ5Uktlb0t2aDRIOEtBamY4VXFXQUllbHVHdXRwbzJ0MG9IRGFkZnFEdkpwb3Q1a0M1REtCS0d5azd6NExoTXBpN3Nrc3FZQV9KUFZmUG9KQ3FITlZkeU5PTm5PT3Y2dC1VRERPSXp5UFpmZWRfWEN4NERoSFpPME9IUm1fOGt1b25tYkZzZFJMQzhSRTBtLVh6amw0VXB4RDBQMUc1b2FDTWhjdmlHQmhoaXAyR3hpeGJKTEN6SmFrRlYtZDh4cnU3SkZNeFZfem51emh6R1RVOEUwMFdGZkZaNjVLTVRWUVpYYS1ITk1zTjNHdjQwUzhjaU42dTltWG9EMTFoNVdtWENHLTRRUDloM0ZidUtXdFk1X0Nxd2dURW52QXlMM2V3YUNneE1NNGxWYWxQbTRVTUtLaVplSXNWNnNUZWlYQzZDRFVRblZfN2xKSGRCbjVmbXZDLUk2bUFKR3NCdGI3aGxJYzc5RlhnMHNfSGJZQmVzNjZQMWFJamN1MlhJVUZoX015SmRNRXM1ZE5CXzFFajBGdzBKZHhId0dueVJNVUpJS3NZRHhvblprbHRxYVJjSFhSdkN2Tm9xR0hGWU04S1NXSllVd2FVQ0RON0tVUlVFendPallOM1kxd2c5ckhxNEZ3RnBNaGpNTnlFZjJIVHRpbFlUelAzeHZGSGh5cFJHWm00Q192X2d0Rmh3eU1oMmREaDJMU1Bkd01WUXl6NnJtNjdDWm9RRUdzczQ3TjlUaVlYZjdFbHZtT19SNVFWb3Q2Zlcta0o4aHNSQmxJcE0yTlZkaHVJYXdhYU4yMWNWUmRUUy1jaTNkLTZnbHhLbHQ5UzZERFNhejg?oc=5) — Facebook `Funbox` `誠品`
 - 2026-11-12 [想收 K NR 9-60 1-60 7-60 漢堡整顆 藍天馬53那組的 通行證全新 UX-21 UX-20 限定握把黑綠 有稱重佳 重盾 宜蘭可以面交或者賣貨便 近新全新都可 繼續收還沒收到](https://news.google.com/rss/articles/CBMie0FVX3lxTE5adTQzTnF4bjRwQWNHVjRMNzN1bjJsSTZuVlloaUowaFdPYlJSMmUwOFBSMndiN055YU16R2hMSkVjc1ZxSnlmb09JMnVELW9NZzRhbmZuaDN1NlM1cGlFZE9KdEtiODBUb0QySnNFRVllTjFZaGRDMDlXVQ?oc=5) — Facebook 
 - 2026-11-11 [【目的】：售 【商品名稱】：衝龍發射器+bx-51發射器（無QR)。（800） 【商品狀況】：全新無使用過。 【交易方式】 宜蘭面交或賣貨便。](https://news.google.com/rss/articles/CBMie0FVX3lxTFAtbzBzSW1wWktBZWV1MFcyTGVFRDJzcHdsckF1dzBzTm9wQnJONWxoWHFQeC1zLTNrcy03RU8wUHVEWVBLSHI2QlJlNWZiNy1PREJkUkxjUExxc0VoTWRma2hmbjRKUzNseldLanVyNWxvVWxTdnZHakszaw?oc=5) — Facebook 
-- 2026-11-06 [**現貨品項：** CX-12 390 BX-50 480 UX-03 550 BX-49 550 BX-34 650 BX-51 發射器 450 ✅ 全新未拆封 ✅ 可賣貨便／宜蘭五結面交](https://news.google.com/rss/articles/CBMie0FVX3lxTE5qbmhVU0ZZRFBGQVctWFlWLUpTeUZuNzNzQVpOZWpMVWZDd2ExUXh1WF9PTDI0c3ZEcFBEQndOWE1hWk5rekN4TVVQenpNMWo1bFNWckdPN0pEenhvMlpTb2ptQVJGazhnd1diaWZJQ2t3bnExMVE3dnZybw?oc=5) — Facebook 
 
 ## 📍 花蓮
 
