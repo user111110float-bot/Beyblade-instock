@@ -1,6 +1,6 @@
 # 戰鬥陀螺到貨情報（全台）
 
-更新時間：2026-12-07T04:51+08:00　今日新增 68 筆
+更新時間：2026-12-07T10:22+08:00　今日新增 68 筆
 
 ## 📍 基隆
 
@@ -4553,7 +4553,6 @@ Line ID：@782dsqxe
 - 2026-11-20 [售 陀螺$4000 UX-20、BX-00、UX-03、UX-21 台東可面交 郵寄、賣貨便運費自理](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ucWdJQkttV19RaThmZWtmYlA3UDRXUTV2b1RKbDBhRnBkcUhvRlA0RW1qLWtGVHM2U1JnaEJnYlZ3d3NidE0wdTMxSGNQWk1qQ29PU1NacGhfc1BPZ2R2VjhCWkwtaW1UdEpkdi1sWFNjTVhEWmVDTUpKNA?oc=5) — Facebook 
 - 2026-11-16 [售 ux-04戰鬥盤全新$2300 交易方式：台東可面交、郵局（運費自理）](https://news.google.com/rss/articles/CBMie0FVX3lxTE5SQ0xKRTZud090UEZwNl9tUlVBUWEwZGpScmtGSmpYaDRHMEMxdVZYQTVCbkR5WjlsdDdSTTI4ZWp0SU0tQ0tKeklYVG9fLTVLWW5lVE1wYmVzU3FWcThOekVQdklUcGlCR2hlaWhMMXRkaW9JYmFYV0NhUQ?oc=5) — Facebook 
 - 2026-11-15 [售 BX-23 鳳凰飛翼 650 BX-52 光輝龍騎士 650 UX-17 隕星龍騎士 700 全收免運費 賣貨便或台東市面交](https://news.google.com/rss/articles/CBMie0FVX3lxTE9kQ053QWZ6TXFoWjh1OWpJLTF1ellsa2ttVEoxSkNFMER2ZEY1MnFrVUhrS3N3UEpvSV9ZNkt2RFZUVkVQdE1EcEVlcFJ2RERkUWIwY2FOOUJ5azhkT281M3dnRUtNNi1EdFZqRnZDTUNoUTdZWXE3SVY0RQ?oc=5) — Facebook 
-- 2026-11-07 [【目的】：出售 【商品名稱】： UX-08霜輝銀狼 【商品狀況】：台版全新未拆 【商品售價】：$550 可交流全新台版BX-23鳳凰飛翼/UX-21惡魔冥淵改造組/CX-05-06巨鯨怒濤/UX-06雄獅巔峰 【備註】：店到店+60/臺東市面交](https://news.google.com/rss/articles/CBMie0FVX3lxTFB3ZmNRaThtdWVxcEJlVUJwdEFTM2dTa3pSZkIwR0EzVUFocjBkQUZZbUFMOFNYRnp6dEt4SUxpalZkZ2dGUFJUY2FibERDNVV2czBWVHUtbXg3TjBTenRRZUpYUzI5RzcyRnV2Wk5iQ2NWZUkxSTdkcmVZSQ?oc=5) — Facebook 
 
 ## 📍 澎湖
 
