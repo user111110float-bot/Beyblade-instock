@@ -1,6 +1,6 @@
 # 戰鬥陀螺到貨情報（全台）
 
-更新時間：2026-12-08T09:42+08:00　今日新增 30 筆
+更新時間：2026-12-08T20:23+08:00　今日新增 30 筆
 
 ## 📍 基隆
 
@@ -3458,7 +3458,6 @@ Cx-18腕龍02/03全新未拆
 - 2026-11-13 [bx-34已售出 想用金屬塗漆全新有QR的CX-00的雄鹿換沒有的陀螺，歡迎詢問，地點南投草屯](https://news.google.com/rss/articles/CBMie0FVX3lxTE5PendqS3h6Vk51d19aXzByVGQ4aGZsbDNTTzVaNnhqeUxiN1FFelBQQzJIaG1pRW8yXzRQYTBfV0ZFX2N0RFYzaHVPVGxTblNrOXZpaU5qaExFQkYwWjZFVUsxb3VqWnVvajNhcnJ5NjNWNkVUSFV6eHVVMA?oc=5) — Facebook 
 - 2026-11-13 [誠收一盒UX-15,BX-23全新未拆檢查限面交～草屯，私價格謝謝☺️](https://news.google.com/rss/articles/CBMie0FVX3lxTE52dXpnTkRLTzlpWDJWbWJUbkdseVFrUm5vMUcxaFJOaGwwZVZRTFQ2X1UycmUwMkJ0Q0hFM3FQZGRMaWJnUjNvb1FYVGozcjhsVzZLYkk4QzR3TnJUTlFfX2FFUnV3c3hOdmZxckFoemNxLUw5TkoxYVpQMA?oc=5) — Facebook 
 - 2026-11-12 [售 CX-12 CX-03 兩顆500 不含運 南投市可面交，其餘匯款後7-11店到店寄送](https://news.google.com/rss/articles/CBMie0FVX3lxTE1IYkE2anY1cUhnNlVjaHBGM0dVQlFSSzJlakFXRDZnWWJrUERCS0ZDcG5Vdmd5Z3VBSXo0ZjAtSWtvbTVNT3VuUG5nV3RKZkVBS0lfT3EzVDQzbG9wX2hYalAwT05FRzBRUXp1QlctbDZpUGh2aWdwUGRIcw?oc=5) — Facebook `7-11`
-- 2026-11-08 [售 BX-53 1.無藍空、重盾上蓋，無旋風，其他還在，加一條拉條發射器，含盤，950元。 2. 全新BX-52，750元。 兩個一起1600不含運。 臺中，埔里，草屯面交佳，寄件的話多100元。](https://news.google.com/rss/articles/CBMie0FVX3lxTE5XbFZmR3p1bnpZYkw2algtUVk3Qm1PUEE0M3QtNGJReGZTYzdnaTdCZUlEb2dBYWV4OEp0d3VfYnNyN3llakhCVHgtekZlc1ZPTWxZY3FSbkNJbGMtNW92WWQ4ejlLeUNLR3JCRlA1VFZUQjROQzFsRm9zOA?oc=5) — Facebook 
 
 ## 📍 雲林
 
