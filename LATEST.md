@@ -1,6 +1,6 @@
 # 戰鬥陀螺到貨情報（全台）
 
-更新時間：2026-12-09T07:43+08:00　今日新增 49 筆
+更新時間：2026-12-09T15:58+08:00　今日新增 51 筆
 
 ## 📍 基隆
 
@@ -5887,6 +5887,8 @@ Line ID：@782dsqxe
 
 ## 🌀 未標示地區
 
+- 2026-12-09 [【森森文具網店新上架】10月新品【BEYBLADE X】戰鬥陀螺X BX-52 輝耀龍騎 6-60LC 左旋強攻啟動組（$495）　目前還沒開賣／已售完](https://www.sen-sen.com.tw/products/beyblade-x-bx-52-luster-dragoon-6-60lc) — 網店｜森森文具 
+- 2026-12-09 [【Funbox網店新上架】BEYBLADE X 戰鬥陀螺 UX-09 武士星劍 豪華組（$650）　目前還沒開賣／已售完](https://shop.funbox.com.tw/products/bb93953) — 網店｜Funbox 
 - 2026-12-08 [#售
 現貨 全新日版戰鬥陀螺
 
@@ -6447,30 +6449,3 @@ https://myship.7-11.com.tw/general/detail/GM2612070813775](https://news.google.c
 #戰鬥陀螺X
 #麗嬰國際
 #FUNBOX](https://news.google.com/rss/articles/CBMi3gZBVV95cUxOWkQ2RUhyTXhZaDdnSDJTVlB6c3RuSFpWOFFRRnlMTDNoMWtrVDRrWVNpcWtZclM1VmhHVnhYeHBWNWpaN01ob1RCdW1Fdm5rUmVzN3lNUnpSUk1fWUViQWdKbmM3VWd0SUxTelVsWm9waUhXaURRUjk2eTkta0xncDZjMjZoZGhEX2o1NklyeW8xUlFwS0FHR2N1WmR0VVhneEpkNUV4M3ptd21TU2FDRnpRbjd1NmlvazRDU1lfeHVwakplUGY0VDZsaV90czJKdS1wZ2N2d1RDZ3IzNUNNRnNoWVQ4bDJNaUhWMnVfUUJWbzRUUGR5dkZHOTVVUEkyaGIyZGw2My1NZWlyaXR5Sk56TzFOd2FGN2JqSGc0b25Rdm96Z1pma3Z2b0wtWGY3Y3FocEVxWEdjSGNWMG1XN01MYjB3QzlhaEJjdlFBdXhIQU94ZG1sZTJoNFVjeG4xUWIwbGN0SUV4enB4V0tXQ0JHY0U2QmpJNm1vX2N6Z3hHeGljRWdteC1ZbTR4aE9zSWlRUm5Cbm1rX2FVX1ZiQ2lSb0dWU2I0UVJta05XbjZ2UTI2OVkxRWQxY1FlNFhOOUVXNmxqaW1tMEl2UHAyZFRjTFlVd1Zoa2xPZ3NuUVM5b0NFR3N2V1FrMzlNelZPUFJKZkhoMlZfTklxUjJFVzV3RGlGUFZseWxiVW5fdlFCUGl1X1hneWJRWFBjcUJKS2hWT05sTG94R3JoTHhIMDlkSzVXTWFjU2IzbnNtQlB4V0xyNmU4SFp1QU1ibU52M21tTjhqUTh2NUp1QVN2VjNLMTBIWjV1MGdWZHh5ZmpxZ2RKTzY5VVBnUWFmcGlIWFVqNmZUMjUzY2RRalpCLWtxeHc5MzJWeG1xdE52NkFaaVJseEhsMHFPUVIwenVpR2ZCWUhZUllMeUNLaFNJWXBiSTF6LU1RTWcyLVNaMmNGcTJZeXRXMk5Tb1pXZkE5eS1qa255R2JsdkJzTE1McVZOZWdXb3lHUWxhZmxtQTlCNF9jQk5zaTkwOVIwOFdZMHZWYUVoeHlsb0x6ZTc1bHVEVWl5d0FwSXVtbjJNMGZEaTFJSURCSHFtWFB2cmQ1X0FfQjN1ZVpjT3JsbEFlTWljTGpXQWlPdFVCMWlB?oc=5) — Facebook `Funbox` `麗嬰`
-- 2026-12-07 [戰鬥陀螺電動盤到貨](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcGxqRExLT1lYRTRtV2dmYVV2TzVYLURBb3dJa3VfbjdONDdkai0zV0lvMUU1WDlmN0RLOUNkZDhZZzNkVjJ4NHdCcm9ZTUZIektZTW1xaUhfUkdCZ29tQVEtdmVtVjRtSTRoUzhWUk1DRTJzdUpTZXU1QWJlaGs0MzIwZzVWOUZoSDBCWGt1eEMyT2FpeDNRT0JJbG82Vnl6N18zOUpPX093aGc2eVRpekZ0bkkyYXFRRDlnaGdXdmx4T3k5WnlZeXRRNnNaN3p5cGxVNHlkSjVocTg?oc=5) — Facebook 
-- 2026-12-07 [售
-UX-18 古詩詛咒
-
-01+02二手上蓋合售 $1200
-
-全新未拆 衝龍上蓋+LR $199
-
-                                960 $299
-
-CX-17-02 $1400
-
-CX-05-03 $200
-
-BX-35-02 $200
-
-內黑袋都未拆
-
-三個抽包全帶$1600
-
-獅鷲發射器 $50
-
-另外收 
-
-CX-00福音戰士 拉條整組
-
-北北桃可面交/賣貨便](https://news.google.com/rss/articles/CBMikAFBVV95cUxQTW0yTS02em9lTy1hQWpZU1Uxa2lvQnRhMzZBZWh4TDh0UlJRRlNOaVRPMkVHcHcwRnQtenl0c2RPSmJnT0RZTldSaUVQd25iaWVrMWtLbGxMcU9WNTJFZ1NBQThUY0VDVXh1VUJkU0JZZkd5dEFJa0dyY3JrVThwNkU5Q2ZYemRTZXc5Rjk4RWg?oc=5) — Facebook 
