@@ -1,6 +1,6 @@
 # 戰鬥陀螺到貨情報（全台）
 
-更新時間：2026-12-16T19:53+08:00　今日新增 87 筆
+更新時間：2026-12-17T04:56+08:00　今日新增 0 筆
 
 ## 📍 基隆
 
@@ -257,7 +257,6 @@ Cx-20 880 300](https://news.google.com/rss/articles/CBMie0FVX3lxTE9wa2dRUWdHMnNq
 - 2026-11-23 [戰鬥陀螺X販售，基隆市區可以面交 、賣便貨運費自付](https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ3BIbWtYT0FFZ0NWeS1NMlN1TFhWdkxITHF4WnBJX09lcGZlZXFIYXdRT0pEbUptYjZMVUItSVZqWkRURm12YThiMHRqTE0yQklmckV6U0xUelZZQ0MxYmxWRnU2a2ZJS3ZUUGVFMUlrMUxtQ01hbzlIODFpb0pxVm04aFRQY3J0Sl81d3FDUjBpUQ?oc=5) — Facebook 
 - 2026-11-22 [❗️基隆市比賽 兒童賽❗️ 【即時兒童盃✨】 ⏰時間：11/21（六） 1️⃣14:00報到 2️⃣14:50候補 3️⃣15:00開賽 📍地點：基隆成功橋下運動公園 👤人數：24人開賽，滿人48 💴報名費：200元 ／人 🎁【前3名獎品(照排名選擇)】 🔹BX-53新天馬組合包 🔹UX-19子彈獅鳩 🔹BX-09通](https://news.google.com/rss/articles/CBMie0FVX3lxTE5kRm5mV29uY1hfSlVTQ3BxcnpESGxONU5UNFg1V09BMnR5alVnNjFFOUVyU0h1d1NrQkhkOTFlQlEyUGRUeG95dlFhUkR5YUhyQ2t6YjJwMnpCRFd1RnJxaDNmU0tLNzNlaFZBWWVTcEtlUjVlVl9fVWhtQQ?oc=5) — Facebook 
 - 2026-11-20 [售 BX-53 日版全新未拆 價格:2800 交易方式:基隆面交](https://news.google.com/rss/articles/CBMie0FVX3lxTE5oLWtTY3VvTnBoU1RCbmJGcF9teEctUFg1RlMzcTB3eDd5V0w1T2JDU25BVlAyLTZyczA0V1lEeXFycXJUellVZWpmZldYd2dTeUxDX09Gbi02VzVzMHBsanZteUZWd2FMRFU0d2F2SXhzamtsaUhVNVpzaw?oc=5) — Facebook 
-- 2026-11-17 [出售 台版全新未拆女武神 UX-20 日版全新未拆光輝龍騎士 BX-52 不拆合售1400（含運） 走匯款店到店、面交（基隆）](https://news.google.com/rss/articles/CBMie0FVX3lxTE9oSGhWYkJ4U2pHbGZSd092UUtlanNlb1BlY2hVRlNOWE5CbWhhdzlQLVgxV2xld1NUdUJSaE55NEpPNWpiQnRmYXp3ZTdyd0J6ZXlKUWNIT2hSYVFva2YzMzJKaWVTNWtNajRWMlRJem9mWnRjX0hWRXVaOA?oc=5) — Facebook 
 
 ## 📍 台北
 
@@ -7429,7 +7428,6 @@ CX-20藍神杖上蓋「 僅上蓋」
 - 2026-11-21 [Ux-15 h标 ux-21 Ux-15 h標 Ux-21 整圖3500 賣貨便+38 宜蘭龍德可自取](https://news.google.com/rss/articles/CBMie0FVX3lxTE9aRHpjcnBxeXBwTDU1dFJGREN1SEVVN3Y1aUY1VkIweUh0Qmo4Y3lSUUhZTmp6SUttZThJSlpnYWNmZ0lHSHYzanJTanN0YzQwZmk1QmExMnFtMTQwMWJ5dUd0YUtIV1ZCTHlKR3E1TG41cUZ1bjdweXNFTQ?oc=5) — Facebook 
 - 2026-11-19 [UX-11 衝擊龍神 960 LR 全新未拆含QR 有兩組 起標價 $600 一標$50 直購$1000 結標時間11/20 12：00 防尾5分鐘 西門 宜蘭可約面交 賣貨便+$38運費](https://news.google.com/rss/articles/CBMie0FVX3lxTE5iTlVGMVVDM2ZXLUNUU3BPQU5iSUhJSlhLQ0c0NlpYeVU2TkZScFVuTzROWENhbE1WMVNieEYtaEI1YVRVNVFqZ1JsX1NQREFVNzlMazU5WDB3VGdHc3czdnRQTHF5cGJIS2NKRVd4aGdiV2UySzlhMkpibw?oc=5) — Facebook 
 - 2026-11-17 [售全新陀螺 UX-01 650$ UX-19 800$ BX-50 500$ 陀螺全收 1800$ 一小袋娃娃、雜物50$ 宜蘭、羅東面交 售出不退](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JR3ptRmgyc2hTUUpOZF9leFFpaDBLYXlGUFVlRTZQbzdGNV93RHRVNzJ0Z2RkMllFc3Z4bEV4aU92dVpWd0otQ0ZaVHhQel9yYWZEclFUSmhDRzFtTXF3WUxyX2E5RWpRUHNMWVlVYWdQbC1NUHdwUkxCczh5Qnc?oc=5) — Facebook 
-- 2026-11-17 [售全新 UX-04陀螺盤 2400宜蘭市面交 最快面交者🉐](https://news.google.com/rss/articles/CBMif0FVX3lxTFBoVHF0R09pbUxtVmJoaVFwOEpYblpETDQ4YnZhRHlHRXRTVHl0Ql8wdl9BV2NYU2hOdHl0c1VzQnI0bkhNdV9CZTJYN081RVZUNkFQSlVhR25iLWJYbUNiN28tVXRwS24xZDY2WXN3MEFuMEFRNG41QmdLc1lvb2c?oc=5) — Facebook 
 
 ## 📍 花蓮
 
