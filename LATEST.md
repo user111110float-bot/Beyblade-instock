@@ -1,6 +1,6 @@
 # 戰鬥陀螺到貨情報（全台）
 
-更新時間：2026-12-17T09:44+08:00　今日新增 40 筆
+更新時間：2026-12-17T15:47+08:00　今日新增 40 筆
 
 ## 📍 基隆
 
@@ -4431,7 +4431,6 @@ Cx-18腕龍02/03全新未拆
 - 2026-11-22 [售 全新未拆 BX-52輝耀龍騎士650元（日版） UX-19子彈獅鷲750元（陸版） UX-17隕星龍騎士750（日版） 埔心、南投可面交 店到店+60，匯款後寄出](https://news.google.com/rss/articles/CBMie0FVX3lxTFA2ME5yRkJVMzdJSWE5d3FaV0tHNDVMWUF2MlZfWmVuOFZhSVhMcWJldlhKMWpPN1lCY1ROSEp4WmhVOFdwdWw5NWx2NDN2NWNhZWc0LVBvWERqbkFmc0l6RGJfSEs4NEZTN3MwLWNoODBYSDdweU42Rk1BMA?oc=5) — Facebook 
 - 2026-11-19 [已售完！ 金神杖上蓋2手（含全新固鎖、軸心）$8000售完 藍女武神上蓋2手$2000售完 陀螺影片在留言區 匯款後店到店或南投可面交](https://news.google.com/rss/articles/CBMie0FVX3lxTE9tMVZIVFdBLUg2ZGRjUXVUTU9IbmNlZnVkajRaUk43VVFjODltbVBXdUVFLVljV2xVa0otOEoxSlJ2cFh4ckY1OVhYOHJJcTdfV0lBMWxXbFR0cDAtTndKb3VYczcwdW16N29EaEJNUTZQcEJYQlRPRkNpMA?oc=5) — Facebook 
 - 2026-11-19 [售 全新未拆 BX-52輝耀龍騎士650元（日版） CX-00黃蜂要塞900元（台版） UX-17隕星龍騎士「上蓋」300元 埔心、南投可面交 店到店+60，匯款後寄出](https://news.google.com/rss/articles/CBMie0FVX3lxTE1FdjZ3SDZzRy1IMXhoZV9YMzNoVWpJX05RaHE4djBsb0RtellvemdvQ1hrOWl4VVROQUNJNHdfeVcyWnRxam1JRnZVMFZEMzFjUHhpWVJockFWVy1ya2NibFJWZDRlRTAyNnJfcDE1ZFJzYkhzcjk5aWJraw?oc=5) — Facebook 
-- 2026-11-17 [「出售」 BX-21 $600 UX-17 $700 BX-49 $600 CX-19 $500 BX-50 $500 BX-06 $250 交易方式：賣貨便+10、南投市面交。 他團同步，要的私訊。](https://news.google.com/rss/articles/CBMie0FVX3lxTFBoVkVZXzFJQmRTZ0lVWGdjR2Z0a0lzTVVXNHRyNXB6ekFucngyNmpPSTVtOHd2X1BRaEZoUWs0d3U3U05ac2JBY09rMF9pYnZlOEdEY2txRVJtalo5cGxIWHBFSFN2bDdiRFl0UDA0enktZUxyeGZkZm1JMA?oc=5) — Facebook 
 
 ## 📍 雲林
 
@@ -7119,8 +7118,6 @@ Bx-53空力天馬 $700
 - 2026-11-19 [#售 或 #換 BX-52 光耀龍騎 6-60LC 屏東、臺南皆可面交！](https://news.google.com/rss/articles/CBMie0FVX3lxTE5CaXNhS2JnNVliSlB6LVlWYTNIcEd1Zm5DWXd0LTN4Tmg2WTFMdTRIZGEwdjM1NGNUT2NHSGVEOEI1YWZJblgtQnR1U0lTQzZPNTI1Zmg0Z0Jodk0tNU9WZ2w2dTh4UjZCTzZuN1RGVUdmT1NDLVE2dXRjdw?oc=5) — Facebook 
 - 2026-11-18 [售 BX-53 藍空力盤組 $2900 全新日版有QR 屏東市面交](https://news.google.com/rss/articles/CBMie0FVX3lxTE9laFljVGoxa3hTMFNFMzlmQ05uclk2Qm03MlZzY2diZ0JvTm05eHRJbnMyQ1A5NWZlU2NWcGhGWFZoOHVqbjEwU3VVaUkxaFJ4NE50UTRsOUZJZ1Y3SUFWTGFPb2h6ajNzal9XREF3b1g0aHJ1UUtEUktjQQ?oc=5) — Facebook 
 - 2026-11-17 [1.賣：（預購） 2.商品名稱：1122陀螺造型乳酪蛋糕3入 3.面交地點：屏東縣琉球鄉本福村民族路7號 🎉歡迎加入➡️ 琪兒生活小舖❤️ 4.面交時間：到貨通知 5.商品價格：$199元 6.商品說明： 1122陀螺造型乳酪蛋糕3入 ❌原價520 ⭕️特價199 限量3000盒 媽媽💋阿嬤們💖家](https://news.google.com/rss/articles/CBMifEFVX3lxTFBiMVZTVGF6SWk3T0RMd2gxeHBVUGd0ZlUxYzFPZGI0eU02aW1LNU9PcnBBYUNDRk00anduN284Z2ppWFR1R0dXVDNOQTF4QlFEOV82MWhVa0FvcUtyVFlhNEtFTVZxYjdGeF8ycnVaWXFvbVQ4REVPMUVsYTk?oc=5) — Facebook 
-- 2026-11-17 [戰鬥陀螺上架‼️‼️ 這批為“亞洲版” 🌍地址：屏東市上海路5號 🔺️有開設line群組，想加入的朋友可以私訊或是掃QRcode,回答您喜歡的動漫或盲盒就可以加入囉🤩 (屏東火車站對面濰克早餐店隔壁隔壁～) 🕙營業時間：❗週一休息❗週二至週五 中午12:30～晚上20:50 週](https://news.google.com/rss/articles/CBMivgdBVV95cUxQZElmU0NYeXhlWE1kX1JOSzJ0UkpsV05KYWh1S1IzdG9yWFdLN0Rwc0R6aUdCMmEwX2plWlI2eGF1Z0tzQnBnb2FvV3JydTYwUHBUWTdSTnlMMjJvZEM5OUpQWHJaQTAwamhuYndKei10czRZT3hHNzBpdEI3MVdURmI3d0s2cUdzWnh2OE5YM3RnSG9UWXFJaUozRDZqYnJZamE5cDV4Mnd3dE9hUE1iSGRfenZ3bXQtLTRPVVc3NVdrTEpYRUk5RFVIZm5HeHBSLTVZT1BvQ3BZQ205NVhTN1hYUHFEb3FBY0syOFZ2cUlOOUFfdkVQSXhCUV9QckFUMnlhYkhkZXNQX0xXUndSei1wVy1PSUh1STJNSy1rb1k5RzZLRGh5MWk1d0ZJeVJZa2puNmNRb3QxcjR1d2hPZ1BGNndnOFJFdk9meGtDQU9DNFhmbkFJSU9CUzhFNnE5QjhCeURYYWxtQmFUYVgteV9id2xORW8wNDhSYzZXY2s3dC1wb0dud2lCM0RfMEZzQUl6VVpRc191VEZSamowQl9lUDA2c3pDbElFMWdrLVVDSzcwRXhGd2pKQVc3dTZINFBoRHNVWWlBSncxdG5PQmttd0NIMUtxVnJqZEx4S19YeTZRcG53MkdLclFsVG53RXJqQjAxT0VMa2ZUTFhNY3RLUUUtZGhlcWZ3QXYweE5uX3dkSWx1UjhvNmVfQ0dPbldITk5jUDZYVkdqV2FHWjlTN21vZ1BuTjBJYkRfaTlyLUx5RzVsU3pqdGVGVzFxcG9BUHpteERNdERDQmZWM2lJSVFULVlmME13MzU0dFpoaEtXMndWUXVUNGRHQm1heTc2Ui0wa2FNUVF5UW1OOWtkWHhidzc0dkQ5ODljMEVWaU5iTkhVT0R1QU1FaFNNMDNQOFB2RjdLWDc3M29USHpSdGlDTTFXMnJyaGpnMnplSHVrRFJFQmxKSWM3cm5xR3YtTmd1VXMzanQ4NDhsMzg0MzQxVFRYWE92TThsd21nTTViTEJBMEhqd2R1UF90WmJjRTRXNHJ3WTBQU01UbjY3RDhRRVVmZmlwb2hxMW82aTJSWW1iekJvNzV6S3lGZkFGNU1FRmY2LUhGMzRRSEVhQU9sZEVxUEc2UDk0TXcwdmVNUFRzbGtBcnRpcExsMEg4cjZFV1dUOHZFU2dzbXhIWmpzal9YdlU5bVZHdDFiLXdxUnVMalRQTDIwQVBjT3U2TUJoYmlDcEhFOWwtQVdRa1dGUmZDblB5YjV3?oc=5) — Facebook 
-- 2026-11-17 [CX-20剩一組預計11/26到貨高雄屏東可面交（預定需先付訂金）不含運](https://news.google.com/rss/articles/CBMie0FVX3lxTE9OeEFYdlFYZnRZQllrSnBTNlNrUzVHM3lqUko5VXY1TTNtVTRmVUQ3NUgzSnEtTlBKMjh2TlJzOVlTZndFVjA1X005Ul93UjJHY0Y1NC1EWGczOTg2YjM2STBQVDd0MjFFVjhTQXAtLTZLUm80Rjl1RmpHNA?oc=5) — Facebook 
 
 ## 📍 宜蘭
 
