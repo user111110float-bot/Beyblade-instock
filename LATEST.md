@@ -1,6 +1,6 @@
 # 戰鬥陀螺到貨情報（全台）
 
-更新時間：2026-12-17T22:39+08:00　今日新增 73 筆
+更新時間：2026-12-18T03:23+08:00　今日新增 0 筆
 
 ## 📍 基隆
 
@@ -7092,7 +7092,6 @@ Bx-53空力天馬 $700
 - 2026-11-20 [BX-53$2850，2個以上2800 BX-09$1350大量可議價 UX-20$750，5個以上720 BX-00黑蒼穹$1000售完 BX-52$700售完 BX-56$380 全部皆為日版 以上皆有複數，BX-53、BX-09大量 交易方式：711點到點、尾款50開賣貨變、郵寄 屏東內埔可面交、今晚可送高雄](https://news.google.com/rss/articles/CBMie0FVX3lxTE5sMzdPV0hOWWwtaTNadm9OUDBvTHNKOTh4OUdmUExwSHlVUWZOcW1feGMycG1KemtIY2E5NTJGRmVnZUwxVGtSSm9NQW5uUnVaRVV4azJGbnpMM0taR1BOMzJYMTZZbHZRdm84SEUyLVFuY2FXOFFyOWJsQQ?oc=5) — Facebook 
 - 2026-11-19 [#售 或 #換 BX-52 光耀龍騎 6-60LC 屏東、臺南皆可面交！](https://news.google.com/rss/articles/CBMie0FVX3lxTE5CaXNhS2JnNVliSlB6LVlWYTNIcEd1Zm5DWXd0LTN4Tmg2WTFMdTRIZGEwdjM1NGNUT2NHSGVEOEI1YWZJblgtQnR1U0lTQzZPNTI1Zmg0Z0Jodk0tNU9WZ2w2dTh4UjZCTzZuN1RGVUdmT1NDLVE2dXRjdw?oc=5) — Facebook 
 - 2026-11-18 [售 BX-53 藍空力盤組 $2900 全新日版有QR 屏東市面交](https://news.google.com/rss/articles/CBMie0FVX3lxTE9laFljVGoxa3hTMFNFMzlmQ05uclk2Qm03MlZzY2diZ0JvTm05eHRJbnMyQ1A5NWZlU2NWcGhGWFZoOHVqbjEwU3VVaUkxaFJ4NE50UTRsOUZJZ1Y3SUFWTGFPb2h6ajNzal9XREF3b1g0aHJ1UUtEUktjQQ?oc=5) — Facebook 
-- 2026-11-17 [1.賣：（預購） 2.商品名稱：1122陀螺造型乳酪蛋糕3入 3.面交地點：屏東縣琉球鄉本福村民族路7號 🎉歡迎加入➡️ 琪兒生活小舖❤️ 4.面交時間：到貨通知 5.商品價格：$199元 6.商品說明： 1122陀螺造型乳酪蛋糕3入 ❌原價520 ⭕️特價199 限量3000盒 媽媽💋阿嬤們💖家](https://news.google.com/rss/articles/CBMifEFVX3lxTFBiMVZTVGF6SWk3T0RMd2gxeHBVUGd0ZlUxYzFPZGI0eU02aW1LNU9PcnBBYUNDRk00anduN284Z2ppWFR1R0dXVDNOQTF4QlFEOV82MWhVa0FvcUtyVFlhNEtFTVZxYjdGeF8ycnVaWXFvbVQ4REVPMUVsYTk?oc=5) — Facebook 
 
 ## 📍 宜蘭
 
