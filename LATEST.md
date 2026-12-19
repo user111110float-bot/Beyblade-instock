@@ -1,6 +1,6 @@
 # 戰鬥陀螺到貨情報（全台）
 
-更新時間：2026-12-19T21:58+08:00　今日新增 93 筆
+更新時間：2026-12-20T02:11+08:00　今日新增 1 筆
 
 ## 📍 基隆
 
@@ -8082,6 +8082,7 @@ Line ID：@782dsqxe
 
 ## 🌀 未標示地區
 
+- 2026-12-20 [【Funbox網店補貨】BEYBLADE X 戰鬥陀螺 CX-16 極限衝擊對戰組C（$1995）](https://shop.funbox.com.tw/products/bb09728) — 網店｜Funbox 
 - 2026-12-19 [CX-20 日版全新未拆 1600$
 匯款後店到店٩(˃̶͈̀௰˂̶͈́)و](https://news.google.com/rss/articles/CBMikgFBVV95cUxQNzc2eXZldHdSV0ZUc3BFXzZ3VE9sVEkzbHcycXJ1WTJ0bjJtSG9kVzRfU2Fvekx5WURacTdLQ1BGWXFpclZxZXNjX2wzeWRISUxwbHhPWXlGejJmcXBOUmc0NXdTMmlrNlI4VldxdkdaM0JrZThPTlVsOWk0WjNITVhiUkNlUndRTU9odVQtZmhvdw?oc=5) — Facebook 
 - 2026-12-19 [售 全新現貨 各一顆 （售出）
@@ -8495,4 +8496,3 @@ M-65固鎖 65（全新未拆）
 這邊走賣貨便會看取貨率
 
 賣場裡還有其他能買的散件，歡迎逛逛](https://news.google.com/rss/articles/CBMie0FVX3lxTFBSQml5VlVNbjNNQVo5dW5CUHVwd2lQVFhkTkotMS1WNDBzSUJHdVlvbkZ2WGJOZVIzOFRvVzVHaUt6S25fak9VdndzdFZtT3ZURERqaW1zd1FBNm9DMDlfWDFqSTBzQnBvUTBuc1Y4NEtiZWUxTGlGd1BxZw?oc=5) — Facebook 
-- 2026-12-18 [收全新 BX-18發射器或其他發射器（不要陀螺包裡面的）](https://news.google.com/rss/articles/CBMikgFBVV95cUxPNnRnbzZ4VkRRdjYzVTBBT1NXVjcxdVFzZlo3bGlnTFJINW1mTkk0Y2hFaTNYWlNpVzU3SjVsY19kLXZfUm5RQW5lZjlEd3NCWjhfYjlTdVZqNmZlaDYwSDdkcGRxS0N0ZHJXajdfNVZ0cG5fLUthb1lGUE9zV0JKTURSYVZkUk1FWV9KTTNfbkMtdw?oc=5) — Facebook 
