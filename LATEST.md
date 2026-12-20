@@ -1,6 +1,6 @@
 # 戰鬥陀螺到貨情報（全台）
 
-更新時間：2026-12-20T23:46+08:00　今日新增 55 筆
+更新時間：2026-12-21T03:37+08:00　今日新增 0 筆
 
 ## 📍 基隆
 
@@ -7793,7 +7793,6 @@ CX-20藍神杖上蓋「 僅上蓋」
 
 ❗️下標即表示已詳閱並同意以上規則❗️](https://news.google.com/rss/articles/CBMie0FVX3lxTFBrWV9uQy1ZRWRZMEcyemowYWRtLURxZ1RPWEVjcGFWOG1LQzd3Wk1Md1VoZzk3dzhCR0ZHY2FUeHlfNDN4UE1qS3ZZNVlfMEVvMVBXNVQ1d1pMNDNCNEQySnJodXktSmItU2E0OUZzVl9jTnY3WWIxY2hjSQ?oc=5) — Facebook 
 - 2026-11-22 [出售 全新未拆有QR 台版 BX-52+BX56發射器 $1100 UX-11 $750 BX-52 $700 BX-09 $1500 備註：售出無退，宜蘭可面交（需配合我）](https://news.google.com/rss/articles/CBMie0FVX3lxTE1QemwyN1BJaFVjdHZtTDZoZVN4MUtJYnN0Zkt6aU9BYldGOXhoX0JPVXB2aVYydUZnQTlBblU3TEJwSmQ4NWEySHUyVmVDX2dNS2VZR2NzMTlDbkNGU2FaZWl2c19KLXBwWlVkcHl4aHRaNGJJS3pyNm56Yw?oc=5) — Facebook 
-- 2026-11-21 [Ux-15 h标 ux-21 Ux-15 h標 Ux-21 整圖3500 賣貨便+38 宜蘭龍德可自取](https://news.google.com/rss/articles/CBMie0FVX3lxTE9aRHpjcnBxeXBwTDU1dFJGREN1SEVVN3Y1aUY1VkIweUh0Qmo4Y3lSUUhZTmp6SUttZThJSlpnYWNmZ0lHSHYzanJTanN0YzQwZmk1QmExMnFtMTQwMWJ5dUd0YUtIV1ZCTHlKR3E1TG41cUZ1bjdweXNFTQ?oc=5) — Facebook 
 
 ## 📍 花蓮
 
