@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T06:53+08:00",
+ "updated": "2026-12-21T09:56+08:00",
  "updated_full": "2026-12-21T06:53+08:00",
  "new_today": 39,
  "sources": [
@@ -240,9 +240,8 @@
   },
   {
    "name": "網店庫存：森森文具",
-   "ok": false,
-   "count": 0,
-   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+   "ok": true,
+   "count": 10
   },
   {
    "name": "網店庫存：玩具反斗城",
@@ -251,9 +250,8 @@
   },
   {
    "name": "網店庫存：Funbox",
-   "ok": false,
-   "count": 0,
-   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+   "ok": true,
+   "count": 3
   },
   {
    "name": "網店庫存：PChome 24h（Funbox 麗嬰供貨）",
@@ -60518,114 +60516,6 @@
    ]
   },
   {
-   "id": "e632ef51cd10d983",
-   "title": "戰鬥陀螺 DMM B賞 現貨",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeWI1Y2hfaFN6RkZkRlJNLWQzbGEwN1pOcldYN1FFY2x0OUVoUkZWWVFaSUo0TnI3akJjaUh5QWQ0eGd6S3dKX2lad2dzZlQ3X0FxMW1sQ1ozUHRyTW4zOTVOajZxY0w5LUV1NVFSZEo5clhvMFFodzk1ZV83OS1HSWVSbFItVmRxUU9UdDg5T1k?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-21T09:56+08:00",
-   "first_seen": "2026-11-21T23:38+08:00",
-   "region": [],
-   "arrival": [
-    "現貨"
-   ],
-   "stores": [],
-   "resale": false,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2,
-   "also": [
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUGRYTWd4SmltbzdyRGl0bi1ZSlZtRm44RXdpanBweENwaTdMVUFmM084cllJbzhmVjBHeVhCTkFiUnpDbUducU9EOUZ6NU5ma2NsbF9uQUlETFM2S0N5dnNzbGFnX3ZNRFRzTmlqWnNxd2hqM3d3MW1JR1JNMzdxVWgyaWoyNkFrWFduSWNjQjRRQQ?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTk9wZ0RuMXhtMU5DN2hoLTh4MXFvNFNNak1GX0ROeXJBeWFNWnR6bXZvV3hBRk9tSEhhM2xHMzlZN1lGeEozSkQ5U3cyREZ5QkU3QUFGc0ZYNGNseTdzY2FrSVY4Vm1DRHhFOUFIRnIxa2JmZklXbE9JQmlCS3V1WlI1Q2RldmFCb2FUQm1nZ2M0QQ?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "4a624923f4137bfd",
-   "title": "我要賣 二手抽選陀螺兩顆 990元",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaUUxZFBiU3VTWk1HenZ4Yzk0bUxadEN2Z3FIdTNWSzE3OEFXTWNoOC1rQVNEUlFWRkpoeWpJTFZiQ3N0WUVQZ1hRbWZCWWhQaXhjVTh3SHE2bXlUZF93aDhINmt0TXJQMlhlZXlUSDlCVWpiY3BhNGdPcG9SMW9nNDhoaGc0QlZjaGxDMmFtcWQ?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-21T09:39+08:00",
-   "first_seen": "2026-11-21T23:38+08:00",
-   "region": [],
-   "arrival": [
-    "抽選"
-   ],
-   "stores": [],
-   "resale": true,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "8c1ebe11a870830b",
-   "title": "全新正版陀螺出售 UX-20 $750 BX-49 $750 CX-16 $1900 中壢面交",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5YemZEQUZXT1FObGJ0R2VzQXZQX0tJa25ZSmJLM0N5MjQtOGZDMEN4ZWV5NVhfN2paRTdVS01KSU5fSk5kUjJFV0RQeG1JMWRzTjVlTVU5aHlyeVIwQnlUTU5BcUdHUWd0WXYxMWZpQVNYd05pQU5fTmUtWQ?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-21T08:33+08:00",
-   "first_seen": "2026-11-21T23:38+08:00",
-   "region": [
-    "桃園"
-   ],
-   "arrival": [],
-   "stores": [],
-   "resale": true,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "3faec74e27f8789c",
-   "title": "出售 日版全新未拆含QR BX-53 極限衝擊對戰組 2800 桃園自取2600",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hY3pCSTB0RjFwaG1ISk9yR1FJbHlvOUVMS01xV09CM1JBWTM4QzlzUjJwVmppQVNNN3pudFdTNkRaVTJmaFg0Qmc0Z2J1TVgtUGs4SzRtVUtiRnlqVFN4OTVHVDFDLWY5bmFSOWVIWW5sXzFtU3RZd0VSNA?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-21T07:01+08:00",
-   "first_seen": "2026-11-21T08:19+08:00",
-   "region": [
-    "桃園"
-   ],
-   "arrival": [],
-   "stores": [],
-   "resale": true,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2,
-   "also": [
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBpYmdSdkNlcVRBT2VoNjUxdDdrQXFGSW8xRWIwRUZoeTEtZnI1dVRSa2drRFFiUnUta0JqZ2c2ZFJKbGZMbWRDMnBBVVZ2Vnp1SWlncE15VTk1Y3hDbzVnSU1FQUdTeFA0M3hXZ0VhRzlGUC1mREgyeHRCNA?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNjlWcVVMWXpldzFTR1pOaGVNZkJROXQ3STBQNFVDaElLWFVGWWl1aDVtUm44M0tZcmxlQW9LQUlMQ0RyeHAwUDM3eGlGS1FNcDFUU1VlRGxFa3o3MkZmRGYxM1ZhVFVINXBXSE9tV050MENmbGhiWVlfbDBocXBqNy1saEMxOEJ0dGNJckoyWXVJdw?oc=5"
-    }
-   ]
-  },
-  {
    "id": "843b5848dacf587c",
    "title": "《BEYBLADE X》全新防禦型陀螺登場！「Vanish Lucifer WW」旋轉展開屏障 12 月 26 日發售",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41WHd3WU1pcVBaY0l1YmF6cUlfeGhqbnMxMllYS2dORDZJcks3RVJSeFBFY0lwRW00dDYxUjYtUUVnU0tWU3hVOWxOQ1NXWW9DaHc?oc=5",
@@ -60725,7 +60615,7 @@
    "title": "BEYBLADE X 戰鬥陀螺 CX-16 極限衝擊對戰組C",
    "url": "https://shop.funbox.com.tw/products/bb09728",
    "price": 1995.0,
-   "qty": 24,
+   "qty": 23,
    "in_stock": true,
    "sell_from": null,
    "shop": "Funbox",
@@ -60770,7 +60660,7 @@
    "title": "【APP兌換】交換票券_戰鬥陀螺 CX-00 龍神勇氣G4-70I 金屬塗裝：水藍",
    "url": "https://shop.funbox.com.tw/products/bbpr08914",
    "price": null,
-   "qty": 190,
+   "qty": 189,
    "in_stock": true,
    "sell_from": null,
    "shop": "Funbox",
@@ -60866,18 +60756,6 @@
    "upcoming": false,
    "first_seen": "2026-10-17T00:37+08:00",
    "restocked_at": null
-  },
-  {
-   "title": "BEYBLADE X 戰鬥陀螺 UX-11 衝擊龍神 豪華組",
-   "url": "https://shop.funbox.com.tw/products/bb93955",
-   "price": 550.0,
-   "qty": 0,
-   "in_stock": false,
-   "sell_from": null,
-   "shop": "Funbox",
-   "upcoming": false,
-   "first_seen": "2026-12-18T15:59+08:00",
-   "restocked_at": "2026-12-18T15:59+08:00"
   },
   {
    "title": "12月新品【BEYBLADE X】戰鬥陀螺X CX-00【B4商店限定】龍王閃擊 BK1-50I 金屬塗裝：黑色（日版）",
