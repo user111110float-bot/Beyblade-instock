@@ -1,6 +1,6 @@
 # 戰鬥陀螺到貨情報（全台）
 
-更新時間：2026-12-21T09:56+08:00　今日新增 39 筆
+更新時間：2026-12-21T16:39+08:00　今日新增 42 筆
 
 ## 📍 基隆
 
@@ -2902,7 +2902,6 @@ https://forms.gle/raze5hRNEgTHJQgaA
 - 2026-11-23 [售售售！熱騰騰現貨！ 圖一工具系列1:250 數量如圖 全收1:200 圖二 戰斗陀螺盤 底座 500 竹南頭份苗栗市面交](https://news.google.com/rss/articles/CBMie0FVX3lxTFBtRTNPNE40cUlMYTROMjlHOFFlR3NtSHhBRlFkUl9BVXhzS3JSdE5CYVpsa3dxY1FHNnE2ZVBaU04tTWdCMGhKNnY1M3AtRFJLVmV3bXQ0YTVtQzlFdjdZaGI2Mm85TDJiai1UTEE1dVd4LTh6aURha2lfYw?oc=5) — Facebook 
 - 2026-11-22 [UX-00足球藍武士、紅天馬爆擊、CX-11帝王威能等等.... .皆為全新未拆 便宜售整圖6800，誠可議，頭份竹南可面，店到店+60](https://news.google.com/rss/articles/CBMikAFBVV95cUxONlA1dGRMYmVXS2FZcGVuOWJQY2VTVEpwX0pBMkdlNDJFZEkxaTgxVjlpYWNNUVZPT0Zsd2hxN2lCUVNmTFJuNXlhaUhwU3pPenNoVEFwdVppYkkzRklUQ3pPMUd2cTBPYS1MX3hIVlV3UGhxOGtHSDJSUE05SktGVl83N19DQ0M5MDE5R3JBSVc?oc=5) — Facebook 
 - 2026-11-22 [售全新神杖、藍白手把、台版點數 神杖$550*7 BX-29 藍白手把$490*4 台版點數100:4元 約有十萬點 苗栗面交 or賣便貨](https://news.google.com/rss/articles/CBMie0FVX3lxTE9TU1RfdHZucm5VWk5fSGJvTjA4Sk40SDI2NVdVbTkxRVZtWkFHX08yOFR2WUV6eWNhOVNTM2c1T1BIR2x3Y2R6dkwtNUwwWkZrclAyblhNUGdwSF9TWmIzWTFqNURDY0FBdWpkZG0tY21qUDhvcU9VWE41VQ?oc=5) — Facebook 
-- 2026-11-21 [售 UX-21 h標 1100 無拆檢 走賣貨便或苗栗面交](https://news.google.com/rss/articles/CBMie0FVX3lxTE5WcC1yamRNUnlOSG1zZVJ4ZmtydjIxMHR0dVJHLWwtMW90c3c0bE0tbWgwWGFaUFl6WkpCN29TSno0c1F1NEZCV0dxeS1tVzVuTHRvVmtaRElmZGJ4NVhnSDkwQlJsc1RZeWpXSHRIT3h6aEZHOVF1QXRuNA?oc=5) — Facebook 
 
 ## 📍 台中
 
@@ -8131,6 +8130,9 @@ Line ID：@782dsqxe
 
 ## 🌀 未標示地區
 
+- 2026-12-21 [【森森文具網店新上架】12月新品【BEYBLADE X】戰鬥陀螺X UX-00【App・活動限定】隕星龍騎士 Meteor Dragoon 3-70J 金屬塗裝：橘色（圖鑑）　目前還沒開賣／已售完](https://www.sen-sen.com.tw/products/beyblade-x-ux-00-meteor-dragoon-3-70j-metal-coat-orange-zukan) — 網店｜森森文具 
+- 2026-12-21 [【森森文具網店新上架】12月新品【BEYBLADE X】戰鬥陀螺X BX-00【App・活動限定】獨眼巨人（暫譯） Cyclops Eye 7-55FB 金屬塗裝：綠色（圖鑑）　目前還沒開賣／已售完](https://www.sen-sen.com.tw/products/beyblade-x-bx-00-cyclops-eye-7-55fb-metal-coat-green-zukan) — 網店｜森森文具 
+- 2026-12-21 [【森森文具網店新上架】12月新品【BEYBLADE X】戰鬥陀螺X BX-00【App・活動限定】線發射器 白色×金色（圖鑑）　目前還沒開賣／已售完](https://www.sen-sen.com.tw/products/beyblade-x-bx-00-string-launcher-white-gold-zukan) — 網店｜森森文具 
 - 2026-12-21 [售 全新
 CX-00 奧特曼 700/1
 
@@ -8441,31 +8443,3 @@ UX-00日本藍武士
 價格：700
 
 交易方式 匯款店到店](https://news.google.com/rss/articles/CBMie0FVX3lxTE5hdE04STlDUC1QV3RaaWFqT3UxbE9XNG9jMVpuNHhhTUdEV2UwTk1kaGFPWlBaS2FOSEIwZkt1RUg0ejlXUUh2b01YYkxweUxjN3VpSXVWY1VWZWt4WV9lRUlVY09ycXVGZHIwajlMVmdBanBQcmlSZVU2VQ?oc=5) — Facebook 
-- 2026-12-19 [售
-1.日版黃蜂要塞R7-60T（全新未拆）有1，NT.750元
-
-2.日版雄鹿戰角B2-60D（全新未拆）有3，NT.600元
-
-3.日本地區限定BEYBLADE X BX-00 紋章貼紙（共10張一起賣）--蒼龍神劍*2，鳳凰飛翼*1，惡魔紅鐮*1，騎士重盾*2，雄獅獵爪*3，蒼穹龍神*1。NT.2000元
-
-賣貨便貨到付款，請自行下單。
-
-https://myship.7-11.com.tw/general/detail/GM2612191450541](https://news.google.com/rss/articles/CBMie0FVX3lxTE9pa1hCMzBlWDZjR3UxUk9zalRoU2tYcXVUQXNzSVdvZjZBVDl2R3AzVW1teFk4SEg2MmtNZk50SGtWQ3dNaXI2cHpiQnBCb2VvMUZHcnNUeXBlbVRXT2I2SS1tSGhXNC1IS21OZVBFdEQwd2dDWlh4bWl3Zw?oc=5) — Facebook `7-11`
-- 2026-12-19 [聖誕活動開跑囉
-陀螺 限購每個人一個 不需綁貨
-數量有限 現場選購 不幫保留
-模型公仔 一律滿千折百 
-模型部分 可搭配陀螺一番賞活動
-折扣後滿$1500可 $150一抽
-折扣後滿$3000可免費一抽
-新品 預購品 不在活動範圍內](https://news.google.com/rss/articles/CBMi6AZBVV95cUxQUHlSbWdtSFEtVE1pYnZjTVpDRlZwZ1YyRHpOSGFMWGUzamE5WFVSaE5qRkFfS0RYTWtfMXdkb2p1Xy10anl3NlJyOWJQZnpISEtBclJZbWM5dndJWHhmRGFFUEZRemxmZGtsNVNsUzlNVnp4Rl9WOWFxWnlEM3FuS3psMk84aFpULWF3RThuVk1xN2NfajNKQmN2SXRLaE4xM0RWNl9zMU8zeEpYSDF6d3FmVWowNEd2bTZjYU5LSzVkZzFnOUxvTjFWb3NWdkpMQWg3WWR2RktLQ3JSX1Y1cnh3SUZEdWtQT1RQaEpIdWlob0NPbHo0ZEZsS2NYZjNBY3NfOHlzckJ1aUJBQmxvVlZxOVRVaFdaY054TnBzd3JSS2VHN1JtS1BReVdoOWR2ZkFPNjJGRktRRGRyVkFjNFhKNDVPdkRyMXlwRUZrYzFNeVNUZ3REdHc0MTh2THZwN0UxYlI0LTBDVm80d0kwRHZZV0hGVm5rWnV6MkdVWnFhclA2ckFXUF9HZWFoTU9TT1BoWkpVcTI4OWtmZ0ZOeFVVTWJibDVBa0p5R2hEMlE1RlV6cmJuUEEzcGlnR3Z2SkthMnppV1d2LVFPMzluQlh5YTBKcU9hbzQ1RUJQdkJtQjNJX0VmalVQMU5YQmxyd3FQeWVwQXdDdGJJbEtKNG5HQWJYNUpUSVAzN0V6SkRSZ0VIemRpYTdhM2hlSDBBZVhHM1Ywc3BRb0ZqRFRkdGk2dk9ZMzFLako5bGN4R2VtQjRFQWdNYUVua2NWcWVRT3ZKbzR3bHQzbXh4VDdlSlc0VElxSlgwM2lLYkNjTXI4U25sWGV0cmhrOE9WOXF2OWNEemd0YkJrdTBJWndtOTBIYWU4Z2plbU16djFrVlQ3RHlOOUp3cFJQZjJZRnpoNGZoNndnUkJUall2dkREU1hhbzZER0hTVm9PbGxmcHYybUdpSWxDb3JWOXBxeGlqdUpkd2J4LVc2RE92cTFGOHdWUWRUSlp4R01PeGZwZlRrNWFhcTJFT1BWNm5BYTlSaHdwMzhZTHdoRU5qNW0wT0VUSlBwSEI1aVpDcVFJNFk4aUw2Y3hpSXRScVZrLVJXa0hueGx6NjlqWGY4aFFOakZjVmRDLTRLRmEyTHdYeHFfRmdtYXRZYw?oc=5) — Facebook 
-- 2026-12-19 [售
-台版全新未拆蒼龍突襲 BX-49 
-
- $550 
-
-美版9.5成新木乃伊整顆 UX-18(打不到5場）
-
-有原盒 $450
-
-全收-100，共$900，可賣貨便](https://news.google.com/rss/articles/CBMikAFBVV95cUxQSjhaQy1hVkpJY1FMcWw4WmpULVhnUHo4LUJTX2IycE56SWctX2VBZ3NkcGlmTFBvdktnb0dxd2lHOFNqdWZIVEJyTVdnX0JPZmtQaElIYkJEeXI0SXFMMWJaeDU1R2tNR3dJVnFLb0t2NmFwTDdMS2ZNNWJ0Sng4cFJoQ3F1OWxZNmNOeTFMOHE?oc=5) — Facebook 
