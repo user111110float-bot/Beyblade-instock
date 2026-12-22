@@ -1,6 +1,6 @@
 # 戰鬥陀螺到貨情報（全台）
 
-更新時間：2026-12-22T23:01+08:00　今日新增 114 筆
+更新時間：2026-12-23T04:46+08:00　今日新增 0 筆
 
 ## 📍 基隆
 
@@ -4922,7 +4922,6 @@ Cx-18腕龍02/03全新未拆
 - 2026-11-26 [#售第二批現貨: CX-20鳳凰改裝套組C （ 都市傳說的J 標） BX-54凱旋巨神港版、港版（台版APP可掃QR） 注意：溢價較多,詢問前請三思，理性溝通,買賣你情我願台中潭子、烏日、南投民間台中海線可面交有意購買者請私訊](https://news.google.com/rss/articles/CBMikgFBVV95cUxQTjdBelA5NkxEclBMY3hqNEZJVjRibkhzdGQ2MlNoakhpZjd5eEtGSkhuMUVtc3BncnpzZklUdjhBWmNycnRIOG1RRWZJMWxXOXBxdG93NUlIbWVqX3B5bTFWel9hY2JXV1RUM0tBWFJIdktBSjc1THpjTDgwVU1veEw4Nnh0dGNkX05yS256eTFhdw?oc=5) — Facebook 
 - 2026-11-25 [安心店家：a007 3579 DRINK SHOP 小陀螺激脆可麗餅-南投店 天氣變涼囉 下午茶的選擇 來份起司玉米可麗餅 搭配上ㄧ杯熱熱的十榖燕麥奶茶 （新品上市） 飽足感十足 ☎️0492201357 南投市三和三路67號](https://news.google.com/rss/articles/CBMifEFVX3lxTE5mZXRTMm1UN2wxWVF1Y2xRNVVKN0JZWlNrMW5tSDB5czdsQ2JxWHVPb2J6M2l6Y3dOMEhVNFUtTEVBT3RLd1dfQkJocmJvOFAzZzlJdm54VXdKWmQ2aldOVHNTOWxqQ25aWGNON0JPWHU5a0pnZ29xYzdBNEk?oc=5) — Facebook 
 - 2026-11-23 [「出售」 UX-17 $650 BX-49 $550 UX-03 $550 CX-19 $450 BX-50 $450 BX-06 $250 交易方式：賣貨便+10、南投市面交。 以上多收優先，他團同步，要的私訊。](https://news.google.com/rss/articles/CBMie0FVX3lxTE00c1VZTzNsVnNUZHkzbGh6LWFOcUg1dEgwR0trNjl5TFppNDlwVDFQWWhZZDhmckJnS0JyMmRDZmtyMFNaZUVZOFB5UjdpSVJmQnpfTDdkWnZqR281dE1wemZTWTllaUFtNFdMTUsyXzc2dFdfX3duSjBVaw?oc=5) — Facebook 
-- 2026-11-22 [售 全新未拆 BX-52輝耀龍騎士650元（日版） UX-19子彈獅鷲750元（陸版） UX-17隕星龍騎士750（日版） 埔心、南投可面交 店到店+60，匯款後寄出](https://news.google.com/rss/articles/CBMie0FVX3lxTFA2ME5yRkJVMzdJSWE5d3FaV0tHNDVMWUF2MlZfWmVuOFZhSVhMcWJldlhKMWpPN1lCY1ROSEp4WmhVOFdwdWw5NWx2NDN2NWNhZWc0LVBvWERqbkFmc0l6RGJfSEs4NEZTN3MwLWNoODBYSDdweU42Rk1BMA?oc=5) — Facebook 
 
 ## 📍 雲林
 
