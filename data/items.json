@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T08:47+08:00",
- "updated_full": "2026-12-23T08:47+08:00",
- "new_today": 21,
+ "updated": "2026-12-23T22:24+08:00",
+ "updated_full": "2026-12-23T22:24+08:00",
+ "new_today": 50,
  "sources": [
   {
    "name": "Google 新聞：到貨",
@@ -35,13 +35,14 @@
   },
   {
    "name": "Google 新聞：BEYBLADE X",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Facebook 公開貼文：戰鬥陀螺",
    "ok": true,
-   "count": 56
+   "count": 57
   },
   {
    "name": "Facebook 公開貼文：到貨",
@@ -51,17 +52,17 @@
   {
    "name": "Facebook 玩具店",
    "ok": true,
-   "count": 57
+   "count": 56
   },
   {
    "name": "Facebook 文具店",
    "ok": true,
-   "count": 15
+   "count": 16
   },
   {
    "name": "Facebook 書局",
    "ok": true,
-   "count": 8
+   "count": 6
   },
   {
    "name": "Google 新聞：文具店",
@@ -115,62 +116,62 @@
   {
    "name": "Facebook 各縣市：基隆",
    "ok": true,
-   "count": 49
+   "count": 52
   },
   {
    "name": "Facebook 各縣市：台北",
    "ok": true,
-   "count": 66
+   "count": 64
   },
   {
    "name": "Facebook 各縣市：新北",
    "ok": true,
-   "count": 70
+   "count": 59
   },
   {
    "name": "Facebook 各縣市：桃園",
    "ok": true,
-   "count": 67
+   "count": 68
   },
   {
    "name": "Facebook 各縣市：新竹",
    "ok": true,
-   "count": 46
+   "count": 43
   },
   {
    "name": "Facebook 各縣市：苗栗",
    "ok": true,
-   "count": 31
+   "count": 33
   },
   {
    "name": "Facebook 各縣市：台中",
    "ok": true,
-   "count": 66
+   "count": 63
   },
   {
    "name": "Facebook 各縣市：彰化",
    "ok": true,
-   "count": 52
+   "count": 49
   },
   {
    "name": "Facebook 各縣市：南投",
    "ok": true,
-   "count": 31
+   "count": 34
   },
   {
    "name": "Facebook 各縣市：雲林",
    "ok": true,
-   "count": 38
+   "count": 36
   },
   {
    "name": "Facebook 各縣市：嘉義",
    "ok": true,
-   "count": 49
+   "count": 51
   },
   {
    "name": "Facebook 各縣市：台南",
    "ok": true,
-   "count": 62
+   "count": 60
   },
   {
    "name": "Facebook 各縣市：高雄",
@@ -180,7 +181,7 @@
   {
    "name": "Facebook 各縣市：屏東",
    "ok": true,
-   "count": 44
+   "count": 46
   },
   {
    "name": "Facebook 各縣市：宜蘭",
@@ -190,7 +191,7 @@
   {
    "name": "Facebook 各縣市：花蓮",
    "ok": true,
-   "count": 22
+   "count": 24
   },
   {
    "name": "Facebook 各縣市：台東",
@@ -200,12 +201,12 @@
   {
    "name": "Facebook 各縣市：澎湖",
    "ok": true,
-   "count": 14
+   "count": 17
   },
   {
    "name": "Facebook 各縣市：金門",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "name": "Facebook 各縣市：連江",
@@ -220,22 +221,22 @@
   {
    "name": "追蹤店家：玩具e哥",
    "ok": true,
-   "count": 43
+   "count": 38
   },
   {
    "name": "追蹤店家：森森文具",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "name": "追蹤店家：玩具反斗城",
    "ok": true,
-   "count": 12
+   "count": 10
   },
   {
    "name": "追蹤店家：Funbox",
    "ok": true,
-   "count": 49
+   "count": 45
   },
   {
    "name": "網店庫存：森森文具",
@@ -250,7 +251,7 @@
   {
    "name": "網店庫存：Funbox",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "name": "網店庫存：PChome 24h（Funbox 麗嬰供貨）",
@@ -259,6 +260,259 @@
   }
  ],
  "items": [
+  {
+   "id": "6354374348cf2cd9",
+   "title": "【Funbox網店補貨】BEYBLADE X 戰鬥陀螺 BX-10 極限衝擊戰鬥盤（$850）",
+   "url": "https://shop.funbox.com.tw/products/bb91059",
+   "summary": "",
+   "source": "網店｜Funbox",
+   "social": false,
+   "date": "2026-12-23T22:24+08:00",
+   "first_seen": "2026-12-23T22:24+08:00",
+   "region": [],
+   "arrival": [
+    "補貨"
+   ],
+   "stores": [],
+   "resale": false,
+   "event": false,
+   "channel": "online",
+   "sale_dates": [],
+   "shop": "Funbox",
+   "branch": null,
+   "score": 4,
+   "kind": "stock"
+  },
+  {
+   "id": "c1bd0208af522f9d",
+   "title": "［售］日版、台版、美版戰鬥陀螺全新未拆\n日版 CX-19 $360 有2\n\n日版 BX-50 $350\n\n日版 CX-17 03確認款 $400\n\n日版 CX-17 04 確認款 $180\n\n台版 CX-08 02確認款 $170\n\n美版 CX-19 $340\n\n走賣貨便+38或苗栗可面交\n\n全收有優惠加送右上2顆美版陀螺加拉條發射器一組。（以上除了美版其他QR都在）",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxek1ld09vaUN0U1FXTHh3VGZJLW5qSkI3YjdqQ0xMQi15aW84OFdiMlNSU2V1RkYyZUQ3dmxJWTFOQXRoWWFuRWIwMWVGcWEwYU9JdFhoZ1ZqLXpEVVlIQzZ3SUh1dGplWE5zd2J2MGhyMWhTM0JtcDJRUQ?oc=5",
+   "summary": "",
+   "source": "Facebook",
+   "social": true,
+   "date": "2026-12-23T21:01+08:00",
+   "first_seen": "2026-12-23T22:24+08:00",
+   "region": [
+    "苗栗"
+   ],
+   "arrival": [],
+   "stores": [],
+   "resale": true,
+   "channel": null,
+   "sale_dates": [],
+   "event": false,
+   "shop": null,
+   "branch": null,
+   "score": 2
+  },
+  {
+   "id": "25e8d30a52b64968",
+   "title": "高雄面交/賣貨便\n今年最後一批聖誕節禮物還沒準備好的爸媽快來\n\n通行證 BX-09 5 💰1,100\n\n黑手把 BX-11 21 💰400\n\n紅手把 BX-41 16 💰480\n\n發射器 BX-51 7 💰400\n\n天馬盤 BX-53 1 💰2,500\n\n巨神 BX-54 2 💰500\n\n神杖 UX-03 8 💰550\n\n雄獅 UX-06 1 💰800\n\n銀狼 UX-08 2 💰550\n\n隕星 UX-17 0 💰750\n\n女武 UX-20 3 💰800\n\n惡魔 UX-21 1 💰1,100\n\n腕龍 CX-18 2 💰750\n\n組合 CX-20 10 💰2,000(I標）\n\nBX-00異色女武神 2 💰1800",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb1l4NVVOMEw1QjVXNGRyTVRGb0ZYYkJ2ME8xcU5KVW5YWVhadUhOd1R5ejh0MlNnRlhVYjlWYTVYbWxSRHRlNHd6c3dNQU8wSkN2bmRTaTl2VmJ1OW5QOVYxS1ZIeWpBY1phTlVYb19zVm9xVTc4d1FXTjBBWVhOZWtZRzJQc2w3MFRSTzV1SWJYdw?oc=5",
+   "summary": "",
+   "source": "Facebook",
+   "social": true,
+   "date": "2026-12-23T19:08+08:00",
+   "first_seen": "2026-12-23T22:24+08:00",
+   "region": [
+    "高雄"
+   ],
+   "arrival": [],
+   "stores": [],
+   "resale": true,
+   "channel": null,
+   "sale_dates": [],
+   "event": false,
+   "shop": null,
+   "branch": null,
+   "score": 2
+  },
+  {
+   "id": "eeccddb997b7e61c",
+   "title": "售 全新正版現貨戰鬥陀螺\n剛到的滿滿現貨\n\n歡迎來店選購🤗\n\nBX53 超豪華一整組$2400\n\n小孩收到會開心瘋掉🤭\n\n還有各種陀螺&配件\n\n現貨數量有限售完為止。\n\n🎅🎄快來買送小孩聖誕禮物吧🎁🎅\n\n地址：土城區裕民路32巷4號\n\n營業時間：週二~週五 12:00~19:00（國定假日休）\n\n✔️實體店面\n\n✔️有發票",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON1RVQWo0ekRwY095OWZpNUZmYkNXZzZ1bEtmbzNQQl9ZUzlDZzlpbXNlWWR3U3Q4WmxtRk1icmdvNlZ4VzRYY3JMeGxxZ2ZJeF9oaXhhMUJYRlhiYWJGLTk2eE52Z1oxSGF4YTdaWnpzT1FuWFBNRWtKWUt4WXF6eEhWOTd0WTlYXzVIR1BoSDlVQQ?oc=5",
+   "summary": "",
+   "source": "Facebook",
+   "social": true,
+   "date": "2026-12-23T17:16+08:00",
+   "first_seen": "2026-12-23T22:24+08:00",
+   "region": [
+    "新北"
+   ],
+   "arrival": [
+    "現貨",
+    "售完"
+   ],
+   "stores": [],
+   "resale": true,
+   "channel": "store",
+   "sale_dates": [],
+   "event": false,
+   "shop": null,
+   "branch": null,
+   "score": 4
+  },
+  {
+   "id": "74971e02cdcb9771",
+   "title": "**售日版全新未拆BX-53現貨2200，僅有一組**\n\n限台北市面交",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5kR0V0M3ZEelBIS3d0bVAyZWFaOFJvWUxZcTR3VzFGRFpQZHFCWEpaY3RyN0Y0a2RINDV0QUtSUlZxV0VySjloREdmRDRuSDJQcS1qa29iMUhXMWR5MUVEaXcyYjAwRFdyQlF0Vnd4RlZNZFhqcXFpSkt2aw?oc=5",
+   "summary": "",
+   "source": "Facebook",
+   "social": true,
+   "date": "2026-12-23T16:26+08:00",
+   "first_seen": "2026-12-23T22:24+08:00",
+   "region": [
+    "台北"
+   ],
+   "arrival": [
+    "現貨"
+   ],
+   "stores": [],
+   "resale": true,
+   "channel": null,
+   "sale_dates": [],
+   "event": false,
+   "shop": null,
+   "branch": null,
+   "score": 4
+  },
+  {
+   "id": "5e7d6b756295376c",
+   "title": "大阪難波玩具反斗城有好多BX-53",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xb3NKV19YUnd3akZ5YWZlTUlkV0k2X2ZEdDVZa0FfRGVDdm54d2xMQ2tRUEd3ajh2NDZNdGtlQjRzTTNQd0dNaV9RNFJfb3A2TzVxNlpTdUllQi1pOE1zWEJabHdmNm1BMGNFOXo3UklpZF9rZ0txSmM0OA?oc=5",
+   "summary": "",
+   "source": "Facebook",
+   "social": true,
+   "date": "2026-12-23T16:20+08:00",
+   "first_seen": "2026-12-23T22:24+08:00",
+   "region": [],
+   "arrival": [],
+   "stores": [
+    "玩具反斗城"
+   ],
+   "resale": false,
+   "channel": "store",
+   "sale_dates": [],
+   "event": false,
+   "shop": "玩具反斗城",
+   "branch": null,
+   "score": 1
+  },
+  {
+   "id": "42c0f1518b0576c5",
+   "title": "便宜售比賽獎勵\nCX-11帝王組台版未拆1000元\n\nBX-35-04綠神杖已拆檢（35.25）含QR，1100元\n\nUX-00紅空力天馬台版拆檢38.55含QR，\n\n1200元\n\nUX-00紅空力天馬台版全新未拆1400元\n\nBX-54巨神台版全新未拆500元\n\n可台北木柵地區面交，或匯款+60元店到店寄出",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84bWtzNkxlTGFwUjBISi1JWHhSLWZObVBDZWpjZjdyUFU1d2loaURjQ3RpdzF0ckY3Z3ZrWGJEODNwajlYN1otbEtkbllwSTBUWHF6WDVjMHl0Sms4MXhOak5kRThSUWZHb1pFRzVnTlJuRThfR3cwVVpjSQ?oc=5",
+   "summary": "",
+   "source": "Facebook",
+   "social": true,
+   "date": "2026-12-23T16:19+08:00",
+   "first_seen": "2026-12-23T22:24+08:00",
+   "region": [
+    "台北"
+   ],
+   "arrival": [],
+   "stores": [],
+   "resale": true,
+   "channel": "store",
+   "sale_dates": [],
+   "event": true,
+   "shop": null,
+   "branch": null,
+   "score": 2
+  },
+  {
+   "id": "453ebf0238c5c13c",
+   "title": "[販售文]\nCX-20 亞版全新未拆，現貨，今天可寄出\n\n價格：2200\n\n交易方式：賣貨便+38/好賣家+39\n\n新竹市🉑面交",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LM1lWdkdDQU5Xa1k0SllUN1NGeEJsYzFUZlRTQUt6ZXQwMmF6WEtMbWZ0MVNoRUdvQmJEWHlJMC0xWXI1czhwbWNkSUs5MF83aHBvQ0FZZ3BILXNheUJ5cHpHZ3FWRjVOblNxc1pWbTRWYVlZekRqNE5vcw?oc=5",
+   "summary": "",
+   "source": "Facebook",
+   "social": true,
+   "date": "2026-12-23T13:30+08:00",
+   "first_seen": "2026-12-23T22:24+08:00",
+   "region": [
+    "新竹"
+   ],
+   "arrival": [
+    "現貨",
+    "販售"
+   ],
+   "stores": [],
+   "resale": true,
+   "channel": null,
+   "sale_dates": [],
+   "event": false,
+   "shop": null,
+   "branch": null,
+   "score": 4
+  },
+  {
+   "id": "fb6d25cd33e1549b",
+   "title": "大家好！👋\nBeyblade X 現貨供應中！\n可提供大量貨源，歡迎批發及大量採購。\n\n📍 交易方式\n・東京可現場面交\n・可寄送至台灣，約 4～7 天到貨\n\n📦 付款方式\n支援貨到付款，收貨時可直接付款給配送人員。\n\n有需要的朋友歡迎私訊詢問商品、數量及報價，謝謝大家！🙏",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSkdkU2pVaWJXVC1FbDZHNUF3RWhmSUUtd0tGdUVWTXhQWGc3N3NQSS03TmthdXJaWGhQQjJjWk1NNHI0eGphOFZDUEU4eFJ3dnU5NXA3NVdoQ3lYQ0thVC1ZdTZBQ0NEZTRpSEQ3Y3hoM1pkTERoYkdMV25mTDhINXA0OGVoMGtVaTd5cXMwWXl6Zw?oc=5",
+   "summary": "",
+   "source": "Facebook",
+   "social": true,
+   "date": "2026-12-23T12:44+08:00",
+   "first_seen": "2026-12-23T22:24+08:00",
+   "region": [],
+   "arrival": [
+    "到貨",
+    "現貨"
+   ],
+   "stores": [],
+   "resale": true,
+   "channel": "store",
+   "sale_dates": [],
+   "event": false,
+   "shop": null,
+   "branch": null,
+   "score": 2
+  },
+  {
+   "id": "0032c5952491eab9",
+   "title": "售全新未拆\n\n⠀\n\nUX-00 武士星劍 5-60K 足球藍武士 日版 650\n\nBX-50 隨機強化組 Vol.11 未拆款 日版 500\n\n⠀\n\n※ 賣貨便取貨率須達 95% 以上，未達者訂單將直接取消\n\n⠀",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBlV1pyYTZFTUgwSjFqanEtdVFVSGlweU5hNWtoVnFOQ0NleEhxX085WFJyX1VtOE1NcG1rNHdHWFQwNzN3emIySkI4MGlRYl9POUI2emNHQ0YwbldJeTBxbndnVFg4cjMySzNtbVI2dENJR1RZenRZd09vdw?oc=5",
+   "summary": "",
+   "source": "Facebook",
+   "social": true,
+   "date": "2026-12-23T11:44+08:00",
+   "first_seen": "2026-12-23T22:24+08:00",
+   "region": [],
+   "arrival": [],
+   "stores": [],
+   "resale": true,
+   "channel": null,
+   "sale_dates": [],
+   "event": false,
+   "shop": null,
+   "branch": null,
+   "score": 0
+  },
+  {
+   "id": "a7695cab003c6406",
+   "title": "售\nUX-00 藍武士\n\nUX-00 藍女武神\n\nCX-00 黑金龍王\n\nBX-23 鳳凰飛翼\n\nBX-39 飛龍庇護強化組\n\nBX-56 左旋發射器\n\n交易方式：雲林/嘉義可約面交/郵寄/先匯款店到店+60\n\n商品狀況：全新未拆\n\n備註須知：對商品有疑慮可發問，請勿擾亂賣場。他團同步販售中",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xZ2dGdUkwYWh1Z0pEMkFQd25MNVpyNnhvOHI3YUZERU1WRnE2eVBJeWR4dkJMUXBPMHpZNE9rNlgxZUJ4MFlUVjRESGJrOTc2Ml9Ic3owSTRRcWJJQnZkNVN6b2tlaTRUaG1jU2VGOFZqWTkyVzBXWWx1MA?oc=5",
+   "summary": "",
+   "source": "Facebook",
+   "social": true,
+   "date": "2026-12-23T06:43+08:00",
+   "first_seen": "2026-12-23T22:24+08:00",
+   "region": [
+    "雲林",
+    "嘉義"
+   ],
+   "arrival": [
+    "販售"
+   ],
+   "stores": [],
+   "resale": true,
+   "channel": "both",
+   "sale_dates": [],
+   "event": false,
+   "shop": null,
+   "branch": null,
+   "score": 4
+  },
   {
    "id": "6ff1a2bc46ece666",
    "title": "#出售\n日版 全新現貨\n\nBX-09 $1000\nCX-20 $1900\nBX-54 $450\nUX-16 $450\nUX-00藍女武神 $1800\nUX-00藍武士 $750\nBX-49 $500\nBX-56 $300\nBX-11 $300\n\n交易方式：匯款\n店到店+60、蘆洲可自取",
@@ -326,6 +580,100 @@
    "score": 2
   },
   {
+   "id": "dfb814ba023a3fad",
+   "title": "售日本全新未拆封\n🔥Ux-00$750 （購買2顆$1400）\n\n全新未拆封\n\n🔥CX-00柯南聯名$1500\n\n僅拆封一次性膠帶 qrcode PR卡 陀螺本體未拆封\n\n（參考圖3）\n\n🔥單售怪盜基德聯名Pr卡$200\n\n⚠️新莊可面交/賣貨便/店到店+60\n\n⚠️購買12小時內寄出\n\n⚠️賣貨便低於95以下需先匯$100訂金",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1hSUdqZDczdDhGYTNiV0k2SEhRbllJRWNCOUcxejhkeUZzSUd3Q3diSkI5QUZXa3BRZUE3Z28wdW0yQk1GWGlyXzV5ZXp4VTNuZzkzRXJuU1g4encxNjZ5MFJNNVlXbmprbnZ2bVdFanJkbmN2WmhJWVdpaw?oc=5",
+   "summary": "",
+   "source": "Facebook",
+   "social": true,
+   "date": "2026-12-23T01:51+08:00",
+   "first_seen": "2026-12-23T22:24+08:00",
+   "region": [
+    "新北"
+   ],
+   "arrival": [],
+   "stores": [],
+   "resale": true,
+   "channel": "store",
+   "sale_dates": [],
+   "event": false,
+   "shop": null,
+   "branch": null,
+   "score": 2
+  },
+  {
+   "id": "1416d00dac5900fe",
+   "title": "寶貝換新裝啦!!準備迎接新的一年囉^^~今天戰鬥陀螺G3店鋪賽不要忘記囉^^\n\n今年最後一場  📢2026年12月 BEYBLADE X 戰鬥陀螺\n#金寶貝童車玩具城 #官方 #G3店鋪賽 今日!本周三即將開打🔥\n\n12月 比賽賽程表\n\n一、12/23 星期三，13:00，公開組6歲以上\n\n⚡️賽事人數限制：#混齡16人\n (賽事當日現場報名，無後補，唱名三次未到對手直接晉級)\n⚡️報名時間：活動當天中午12點開放 \n                        #現場報名 #物品佔位無效 \n有急事離開排隊動線，請務必讓您的前後鄰居知道併同意！離開超過30分鐘其他人是有權利移開您的物品！您就喪失資格囉！\n                        #請勿再排隊時抽煙 #電子煙也是\n⚡️取前16位：報名即抽對戰籤 、無後補⚡️\n⚡️報名費用：#免費\n⚡️開賽時間：當天下午1點\n⚡️賽制規則：官方正式G3規則\n🏆賽事獎勵🏆\n🥇 冠軍｜黃金版「英仙幽冥 B」鋼鐵戰刃\n🥈 亞軍｜黃金版「W」軸心\n🥉 季軍｜黃金版「6-80」固鎖輪盤\n\n ‼️ 再次提醒‼️\n🔆 現場販售三對三戰鬥陀螺對戰盒\n🔆 參賽者請自備對戰盒(官方或自製皆可)\n🔆 比賽限用，麗嬰國際代理的陀螺及零件\n🔆 嚴禁改裝(自制)、盜版\n🔆 比賽結果依裁判判決為主\n🔆 私人物品確認後再離開，請勿留在現場\n\n#戰鬥陀螺X #戰鬥陀螺 #BX #Beyblade #CX #UX\n😍😍😍😍😍😍@追蹤者\n🎈特約停車場:#民族停車場 (平日消費滿1500可折抵1小時-假日需補差額)、#三民路另有公有停車格、#巨城也可以停好走過來哦!",
+   "url": "https://news.google.com/rss/articles/CBMiiAZBVV95cUxNeHR6RkJEUkd3X1FVWlBTdFUtdEpBaTU4M1BYUUhGZC1TNmdKTFN4NmdOLWpGemxZMmZUZDQ1M1VWdVozZEJwOUF4OUhQWmwtMF9ZMUJhUWhhYWhHalpFWmNpRm1SenNMV2lPbk92UEZvSnRfNUdxRnJ4SXhOcUNiMk1Na0R6Um5abS1UWTZFcDN2UldueGl3YWg2bmlVakpSdmJHdzN0RGpXQ3doUUNzb2pBeVlWeUdUcVQwLUJyYXAzeXZWUE9jT094bEZacUpSaVhSOUxxbmdsWDhSaUU1Yk5ySWZNSGVhNUNNc2lVak9CNC1JV1pIYkpsc2FmX0lndFRVZnhuR2VTWm9NaEplVlcyVlRXNGlkUG9OZlpEOGxrX2s2WGNmaC1yN2R5QnphclBhUWt1ZE5RX1pBSnMtZVJKQlNlbjRPR2VXcVdCaDVoX3ZZNDhNODR6LTVZMzNOZDNwUTVKQ1o0T19CcDRUQjcyLUNpOG1aQlN1SUlJc2pWV0hXWjIyU3FDV0lwZ0JyUGFKQUV1bGlQdXVRRXVRaEZTYUYwazJwQWNNdlZzWFhSNTd2cEFXUHR5NFhFRnZ6eVZsMms2OGI4YzVKY2pQcXZybXFMcFp0N1BHY3VmZkI2SHViV1lHZnVkWlcxWkduWUo1RVk0VWN4cU93aVJpd1lndTZRc3RPREZxSDhRS1VyVWswaS1YeGxkcm9lSzZCb2gtOWI3SEhuZjBfczBHaTBzUFVvQTViVDFxRnl4b2twT25ub1gyWWdXZUM3RnZjaU1obGtoV3NBQTR2VS1yQWg2U1BsZUZlUHpSaUlDOGczVzVCQkpkc2U0WFVwOUNsNE9iWWl2SkpqTnFJN3lMb1kwWVNRUXJjZWdaTWZ3NE1GNjRScTZPNWFyRWpEVEJUMDNyaTBmQmVZdWhsMzFFWFJhMFIxVGtoR3dTTDlkM3NYWldHQ09YVEJPbHVVWl9qcjM0NnhyZlFpRDVCeUh3Vk40d05ua0hnR0RCWjUzZnRfSC1BOEVubQ?oc=5",
+   "summary": "",
+   "source": "Facebook",
+   "social": true,
+   "date": "2026-12-23T00:50+08:00",
+   "first_seen": "2026-12-23T22:24+08:00",
+   "region": [
+    "新竹",
+    "高雄"
+   ],
+   "arrival": [
+    "販售",
+    "排隊"
+   ],
+   "stores": [
+    "麗嬰"
+   ],
+   "resale": false,
+   "channel": "store",
+   "sale_dates": [],
+   "event": false,
+   "shop": "Funbox",
+   "branch": null,
+   "score": 5
+  },
+  {
+   "id": "5aec2538a9140529",
+   "title": "售 台版 全新品 現貨\n\nUX-11 旋風發射器 $400（有10）\nBX-23 旋風發射器 $400（有4）\nBX-34 左迴旋風發射器 $400（有1）\n\n新莊馬上面交 或 賣貨便貨到付款",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBlbXozUURFQ2haSXhKRzIyMVNZZzZmM3VvazdRS0FqY3AxZjRlWFJDRmd6ZzRRSER2cE1tUnUxWU8zeG5LRU9YaEFhZmwzRGc4Z1ZNQjZ2WUdzS3g1Njh0bmdBN1B6bUNYek1WZW9BdThJcU5yNjVPMHpjOA?oc=5",
+   "summary": "",
+   "source": "Facebook",
+   "social": true,
+   "date": "2026-12-23T00:01+08:00",
+   "first_seen": "2026-12-23T22:24+08:00",
+   "region": [
+    "新北"
+   ],
+   "arrival": [
+    "現貨"
+   ],
+   "stores": [],
+   "resale": true,
+   "channel": null,
+   "sale_dates": [],
+   "event": false,
+   "shop": null,
+   "branch": null,
+   "score": 4
+  },
+  {
+   "id": "46a77d1f10afa224",
+   "title": "售\n隨機陀螺組  1000 +（250 二手戰鬥盤）\n\n通行證bx-09 1200(含運）\n\ncx-13龍王閃擊 （原價）500\n\n鳳凰上蓋 38.63 300\n\n鳳凰上蓋38.82 600\n\n鳳凰上蓋 38.97 800\n\n飛龍上蓋35.26（雙A2)  750\n\n重盾 35.62  1500\n\n藍天馬 38.81  1500\n\n可議  賣貨便 店到店",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBtQ3VJWGRmR3JaNm5WZzNiRTZUNWtTRm1UQ2NrWGFMb0VhN3N6NWxZZklDaEZNdUFQbTdJZlFZSmQwNTFmdE5yelRTMlh6cXhXY2NDU3hsRXFzUmN6TXRJTlNNUmNhdHNqOWlKVGpUb1JWeEIwOUE1YnJ2WQ?oc=5",
+   "summary": "",
+   "source": "Facebook",
+   "social": true,
+   "date": "2026-12-22T23:26+08:00",
+   "first_seen": "2026-12-23T22:24+08:00",
+   "region": [],
+   "arrival": [],
+   "stores": [],
+   "resale": true,
+   "channel": "store",
+   "sale_dates": [],
+   "event": false,
+   "shop": null,
+   "branch": null,
+   "score": 0
+  },
+  {
    "id": "aeef98f696bb4d35",
    "title": "售\n\nBX-49 蒼龍突擊\n台版全新拆外盒內袋沒拆 無QR\n\n只有一顆$550\n\n賣貨便自行下單，無法下單就是沒了\n勿私訊問我還有沒有，謝謝\nhttps://myship.7-11.com.tw/cart/confirm/GM2612221652446",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ncHZlbjM4WGMxcjZzcUpqak94QXkxNVRzUFhldXBDa0lVdnl6WHJUVFlJV3cwZkJwUWJ3R2NfQWt5aDMzOTNHTWsxOXZWYTNGY2hxZXRMMHFVVE9mQkFUYnRmN3g0azBuTWRYS0w3ZFZQQUhoMDVGSXhKQQ?oc=5",
@@ -348,6 +696,28 @@
    "score": 1
   },
   {
+   "id": "b28986dab5d6a2bb",
+   "title": "美版陀螺現貨 賣貨便\n美洲豹 Seize Jaguar NT$780\n巨神 Suppress Superion NT$499\n金剛 Yell Kong NT$499\n咆哮暴龍 Roar Tyranno NT$899\n木乃伊 Curse Mummy NT$599\n留言或私訊",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQWUxkZzVtMnZMMG1rbzdSNDg1ZDg2amxMVkZZbGZCSkFKZ1NmcEM5RUlSc2dMM3B1UVI2QlZZdl9hQmxpazlBV1lLUUZhTVp5Ykh1Z1dVQWFaVWlJVzdNek5CalBRLWtsMTlQdmgyLXpyZWJfaHJCcklOVQ?oc=5",
+   "summary": "",
+   "source": "Facebook",
+   "social": true,
+   "date": "2026-12-22T22:03+08:00",
+   "first_seen": "2026-12-23T22:24+08:00",
+   "region": [],
+   "arrival": [
+    "現貨"
+   ],
+   "stores": [],
+   "resale": true,
+   "channel": null,
+   "sale_dates": [],
+   "event": false,
+   "shop": null,
+   "branch": null,
+   "score": 2
+  },
+  {
    "id": "da1a3924dce99033",
    "title": "🔥 好久沒有跟大家宣傳我們的 LINE 社群了！\n\n最近又多了不少新朋友，可能還不知道我們有自己的玩具交流社群😂\n\n不知不覺也累積超過 4,500 位成員了！\n從最早的一番賞、景品、公仔，到現在的戰鬥陀螺，大家交流的內容也越來越豐富～\n\n平常群內都在聊些什麼呢？👇\n\n🎯 一番賞、景品與玩具最新情報\n📦 第一手到貨與補貨消息\n🛒 特惠商品、現貨上架通知\n🧸 收藏分享、開箱心得與評價\n🌀 戰鬥陀螺新品、配裝與賽事討論\n📺 動漫新番與作品交流\n📈 市價行情與入手價格討論\n\n不管是剛入坑的新手，還是收藏多年的老玩家，甚至只是想看看情報、潛水的朋友，都非常歡迎加入！\n\n找到一群跟自己有相同興趣的人，也是收藏的一大樂趣❤️\n\n－\n📢 模多模多線上交流客服群\n👇 點選連結加入我們\nhttps://line.me/ti/g2/W8IcN_XsEFFK6Si2pfAZnc9rEgkNIXUcRMf33w?utm_source=invitation&utm_medium=link_copy&utm_campaign=default\n\n#玩具情報 #收藏交流 #一番賞 #景品 #公仔 #戰鬥陀螺 #BEYBLADEX #動漫 #LINE社群 #模多模多 #冰凍狼",
    "url": "https://news.google.com/rss/articles/CBMilgdBVV95cUxNckVSUms2cHFXcTYxRkV2eEpyeXdqZ2RXU0l4R3VXUlpxOTlYakZmaXV4TDdEMDk0bHZCel9weExSYlc3OVBiNFBFNzBrNFpkczhXSkw5RG1NSF9tRThpbmFmSm9fYmVTYUtpWmhpNl92Y2t6U3V5WW43SkFGWmFJYTU0MkdnLVZGSEdrd0Z4aU5HR2ZZb3hQWm1kd1YzR3FsbEVPanBrLU5IdFZKaUtVeXlTbGZCalRLMFpPWDhkSFpaSzA5RXEtcGJ3bEk4M3I0QllMQWVCTW9GZ2tpVGJySHR4aVV6SzdqQnRqdXE2OHBuTFpDRE1xRTRtM1p5RWg4UXp4ejU3V1JwUUV6ajdZOExyRVFzcjg4QWhJYzhpS0lNYUFEX3RXUDdreHdWX1ZjWXFWMUVYcnByWEc4OUpTSlptRG56WFN2Ym9WN09Wa0JIU2cxMXVxQmhObDJnTzR3N3lGb1VyWmZ0dnp1LUpVU1Y1alBtNlF1NVY4YkhaRjIyVVlNc0ZDUENPX3U2QXFJeE8teU5JSU9sbW9lMTRxZENFQ0Fsckd6MHZtbXY3d0N6S2ctOVhiNUx5ZktyRW9QX3hVYXpSRS05bjc5WkJSR20tX3cyd3VIM3BmaE9HSmpFMXhiM0VIOTZZZktIUkhGRW1Ic0IzTnhxREJPVTlBY1VHaVBWem8tcHNEeEdGVlJLb2k5UWxCSDRZa0xzMVFLMkkyZ3BNc1ZpNnpsWGtFSGpURU1NRWVaYkFhR19IQk5hT1NRS3lpbV9ZTERvOEQ2QTVKSjFMNmc1Wkxrdi1jMVZMNmpYMTNvWmxIZElOeUQyVXFmODdjX183ZmlqbjRDZEN3dGhRVjNVLXE4X196RnFSRUlFQUpQZ2NVcENUT2JvQ1JuT3lVSkRSTFc1LWZjUEpfSktPaXp4SkRtbElCbkRIQjBEamt4YUc4RVpPYWpWdkRPczVrSkd2UjZ4dklad2psVVJsM2hxNVNZQzdWcjlRakRsTGlIbDhEOEVqaXFxaHdreFRTdVlhSy0zYTNrRXdLQVVNelVlZXBmQUYyakp5S2RhdHZsZFBrVHJiYmc0LUtrdTdnWVNiYWJJVUdKbjlQcG5JZGFGWHdWbllTQVRscFB1d0IyUDF4eEw0RlFEejhETE9ha083eTF2NGJoN3c0OG9Ec2pCaDZIY1ZLdkZ3M0U3aUNDUC00WXFpWThvd2lOUnc?oc=5",
@@ -368,6 +738,29 @@
    "channel": "online",
    "sale_dates": [],
    "event": true,
+   "shop": null,
+   "branch": null,
+   "score": 2
+  },
+  {
+   "id": "08d9753de13ed422",
+   "title": "12/26（六）現貨可出貨！\n\n* UX-22：890 泰銖／顆\n* BX-55：3,600 泰銖／整組（6 顆）\n\n12/26～12/28 可送到物流公司。\n現貨數量不多，依下單順序供貨，售完為止。\n商品全數為亞洲批次，有興趣歡迎私訊下單！",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1IT2hwWTlmZGdVUThScGdIUVFQMmh4cnhONUhVQXhPZXlaMFZXU1F6dVByTW44U2VuX2xPclp0d0tZT05uWWMyZzZXSi05blBMdjQtaE45SWxaQUNlT0s0TldBQU9KTjFzWV8yeE1nS1pMeEFNUS1SVjQ2bw?oc=5",
+   "summary": "",
+   "source": "Facebook",
+   "social": true,
+   "date": "2026-12-22T21:35+08:00",
+   "first_seen": "2026-12-23T22:24+08:00",
+   "region": [],
+   "arrival": [
+    "現貨",
+    "售完"
+   ],
+   "stores": [],
+   "resale": false,
+   "channel": "online",
+   "sale_dates": [],
+   "event": false,
    "shop": null,
    "branch": null,
    "score": 2
@@ -463,6 +856,26 @@
    "score": 2
   },
   {
+   "id": "dd6a156e67f7dcaa",
+   "title": "🎄🎄叮叮噹～叮叮噹🎄🎄\n拉一陀大的 平安夜重磅賽事來臨！\n\n歡迎大朋友小朋友來玩呦🧡\n\n要遊戲體驗～我們有雙敗賽制！ \n\n要趣味～我們有紅綠對抗、恩典卡\n\n要獎品～藍女武神、最後賞野牛、CX-20等你來突破！\n\n時間：12/24（四）晚上8:40\n\n地點；承德路3段125號\n\n賽制：雙敗淘制\n\n獎品：請看精美主視覺在留言⬇️⬇️⬇️\n\n趕快填表單吧！！！\n\nhttps://forms.gle/LVsLs59eiiHA6Kta6\n\n平安夜！讓我們一起團聚～\n\n享受陀螺的樂趣吧🧡❤️",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pems1TGlUbEdzRmM5TVZaWDlVbFlDbnVZSzBnX2JoV1NaUVF4WWd6RDNsaWg2TFJZRnRTMUZ4TG51UjhPZVZleDZpaFR3ekVfTVN1cERjdFMzSHl6NWlSWFdrY2sxNjhRVVBSTG1ZcXRoSl9WRHVlU0JRSQ?oc=5",
+   "summary": "",
+   "source": "Facebook",
+   "social": true,
+   "date": "2026-12-22T19:59+08:00",
+   "first_seen": "2026-12-23T22:24+08:00",
+   "region": [],
+   "arrival": [],
+   "stores": [],
+   "resale": false,
+   "channel": null,
+   "sale_dates": [],
+   "event": true,
+   "shop": null,
+   "branch": null,
+   "score": 0
+  },
+  {
    "id": "34b685fd1c2647dc",
    "title": "出售文\n【商品名稱】\n\n日版（BEYBLADE X)UX-00 藍武士（Samurai Saber 5-60K 日本代表版）\n\n全新未拆現貨\n\n共5顆\n\n日版（BEYBLADE X）「CX-00 扭動海妖 3-70O」\n\n只有1顆\n\n以上皆有日版QR\n\n【交易方式】\n\n苗栗市面交\n\n台中市假日可約面交\n\n賣貨便（運費 +38）\n\n【注意事項】\n\n商品售出後恕不退貨",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYW1tbENKdGx2MVgzNnRsN3lKckZmcDAyX2Ric3hyTFRRRThXVTNZOVROeXNMX2dlTTFrdHJJYWNYNkNvOEFKNlJZR1pGQ3hlUzNSS0o5UW9CQzcwLUFUUzFjZFEySDVDYjA4QjBjel84cVRfM0RLdmhnSmJEVlk5c0tJM3dSZGMwRXZMZUxkUENHdw?oc=5",
@@ -514,6 +927,10 @@
     {
      "source": "Facebook",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SQVpTNXYyUFdmdVp2UWoxR25xRFJxRGtkYi1HcVBWMmk2akkzaHRHR1l5YlNZbXBtYWpXejdSRDdRaWYxVnp1TXp1T2ZEcVRRZXNSOG9YLUtoT1B1RFRHTzBLRmxIM1hrT2k0XzVSVGVRVG1FdDc0bGNKMA?oc=5"
+    },
+    {
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sZXhpSVZLTENKc3QtZ2pFeVBQdl9LYVotLTdaaDhDUjJfX2dJZUh0cE03b3RUeGQ3Q2g0TXVMX1pTdVp0bzZleWNMSkNVMlRNWmdpaTIwWFlwOGgtQ1F1cEcyTkdpNVVOQ3lBYWlmTmNjNzRzcDRuR1JLOA?oc=5"
     }
    ]
   },
@@ -586,6 +1003,30 @@
    "branch": null,
    "score": 4,
    "kind": "stock"
+  },
+  {
+   "id": "febfe2f6a36af808",
+   "title": "售（現貨）\nUX-03神杖 500\n\n全新未拆 台南面交，其他地區匯款 店到店+60",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5NTjlpVUlMeS14SFlZc1RVeVdOQ1JBTkF2bGlHM0NKUVU4NW0tbXBuakhMV04yNkQ2czBBVzB0U2dieV9rVWw0ZnZPeERPQWtfTXVTd0pJazhtTU5ab2RnTVhZOGlqMGYzSHAwM191Sl9uYy0zQ19jNTVHbw?oc=5",
+   "summary": "",
+   "source": "Facebook",
+   "social": true,
+   "date": "2026-12-22T14:53+08:00",
+   "first_seen": "2026-12-23T22:24+08:00",
+   "region": [
+    "台南"
+   ],
+   "arrival": [
+    "現貨"
+   ],
+   "stores": [],
+   "resale": true,
+   "channel": "store",
+   "sale_dates": [],
+   "event": false,
+   "shop": null,
+   "branch": null,
+   "score": 4
   },
   {
    "id": "39b9068ce7c3e99c",
@@ -1013,6 +1454,14 @@
     {
      "source": "Facebook",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcFlXZWR4N1BOU0t1cXJNRndjTlpOZFNNbjVTaUZpMkxva2Vna0FFQUJ6RVpiejVEVlJzZFhCdEozVVpnaHMyaUlvQ1l6QzEycC1SdzJnSUdvSF80WF9vazRsV194NmxfRzhBMjgwcE5vYWI1OUk2WHlrRG00eEZ5b3hzU0VERS0yWEN5NjM2bVBEUQ?oc=5"
+    },
+    {
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tY3R4Z2hBSHB4bFVPMzJuRGNobkl0U1ptQTFqcDlQOXpCcVAtUkVPbU1vUVhqWlFZR0NqNXNfeWFySlNDeVA4WXE0YU5FMU1Bd2s0a3gxaXBxeS1oODJxZ0NHWnVleUdKeEVRVm5yZ3J5QWZyWlVZNlhQWQ?oc=5"
+    },
+    {
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aWFNENTloNmFRV3lmY0tKcXFyNXhxSjBhQWpqT0xUQUFEZlBuTVFBX3FDMnAtTEdsSlAxYzFjNUFDMDlidnBJQjFTMXM0emdCYVR3RzBVRTFTS0J0LWFiWFVoMEE3eFhoa01veFIyVk1fSFZvLWd0Zkl6Zw?oc=5"
     }
    ]
   },
@@ -1036,7 +1485,13 @@
    "event": false,
    "shop": null,
    "branch": null,
-   "score": 1
+   "score": 1,
+   "also": [
+    {
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRTdoS1ppYVRRbHREXzNZZmQwOU83X2JnQVQzbG85NUdHYXRfdzFrZXFYak93Tmw4Yk8zak1BeXJIRTNuc2I0aFJicDV1ejF2QXI3akJjOFRnN1VORV9vMDlyS201VDlqaFpqcUQtcUFrbW93QUkzaUhETEIzTHZENExVTWp4ZkJFREExd0w4TjNwQQ?oc=5"
+    }
+   ]
   },
   {
    "id": "a5cdd5843252e73d",
@@ -1729,7 +2184,13 @@
    "event": false,
    "shop": null,
    "branch": null,
-   "score": 1
+   "score": 1,
+   "also": [
+    {
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sWEJfNWlfN1FXVE9yRE5zYzN2aW9CbHFwQk4wVFRaZS1VdFlYMTVUcFBIbXpQQmlUaUoydHJGYU5CSG5LeFF6Q0ZMc3BSanA2c1RVN0QyQWVweUxlZ0Y3RVlDNU5fa0w2SGQ3a0JDaTBobGZtNzJ4VHFrN2E?oc=5"
+    }
+   ]
   },
   {
    "id": "e9ed0f69644f89a0",
@@ -1747,6 +2208,28 @@
    "stores": [],
    "resale": false,
    "channel": null,
+   "sale_dates": [],
+   "event": false,
+   "shop": null,
+   "branch": null,
+   "score": 2
+  },
+  {
+   "id": "994437f5ea2b4d28",
+   "title": "美版陀螺現貨 賣貨便下單 留言+1\n颶風恩利爾 Hurricane Enlil IS 7-55T $799\nCOBALT DRAKE 4-60F 透明龍神 $499\nBUSTER DRAN 5-70DB 異色爆刃 $499\nYELL KONG 3-60GB 咆哮金剛 $499\nROAR TYRANNO 9-60GF 咆哮暴龍 $899",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FdEJDU2VFS1hvSmgwOUZuTk1hV3Z1SVk1T01UOXBkUjk2cTNxbnVmNmxmZnM0UTRWUXNmeHBQVXFESTYyVWdXU0g2Q3U4eWt3OWFUUjV1cnpUeVQ5S1RBNnp4SlRXTnRoQjB4c1M2QVdSY2lXUzROTHkySQ?oc=5",
+   "summary": "",
+   "source": "Facebook",
+   "social": true,
+   "date": "2026-12-21T14:34+08:00",
+   "first_seen": "2026-12-23T22:24+08:00",
+   "region": [],
+   "arrival": [
+    "現貨"
+   ],
+   "stores": [],
+   "resale": true,
+   "channel": "online",
    "sale_dates": [],
    "event": false,
    "shop": null,
@@ -2026,6 +2509,14 @@
     {
      "source": "Facebook",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5waEZoZGdUWDBNWk9qeURlUHJ3OVZVMWVaQ1lnVWpOWDZKR0lJR19uWnRWZGRFUVJjMTgzWkQwYWFrc3RTMjdPMHdSZ2xUbzBlSWdWaU1FTm9jWG9GeW43bmpJYi1TVXUwYWI4NFRsbzM4Mnh1RlBrMnlSaw?oc=5"
+    },
+    {
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80RjEwRGZ1ZzJQTHpWTFR2eGJCZmRJZDhwanVwcHRYbXB6QXpsdkpEcFlWaTluN2p5c1lWenBBMHdrQ0VPa0FaTEJMTTdkbmRRbHpsMF8wQzhxUEltUlVlcGNGSzFQcDd3cGl5N1Z5cDdRTWJwZUR6SzlJaw?oc=5"
+    },
+    {
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPazVLTmEyRVZiT0tuUjFrM294MTJudl9iamtTdF84elNsSVBsc1lEbE9oLXFFcTdrU056UVFqM1g4SEFQbElHbS05aW05STJYd2J5aDJmTzNRWVA0Q2sza1ZRN1hQdWlJRkFYdmZCVHpFSU1uVnFvN2ZQU0kweGVORmVsNm9XUklqX05sbXo0Z0VEZw?oc=5"
     }
    ]
   },
@@ -2064,6 +2555,10 @@
     {
      "source": "Facebook",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY0NTaElIUUFmMW94QWNuVTd5M1ZqQy1zcUVkZjdkOWo5bXhoLUVGVkVvWW5RcXMtQzEtS1lVX3BTcThpX0tabXJReVRtZWJCa1hxVXEzaG9qc1F4YTl0QS1fdFVUVkQ0aWtWX2dFS09EMDBWREFpbVpoaW95clVfRC1lRDZheF83XzJsQS1OV09NZw?oc=5"
+    },
+    {
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYVlUVTliTjRiMXRLWDl3VldpaGQxU0Z1SXZkQTRMV1h6UEtOdjNSdU84eTZCd3phMF9LOGNfc0xmbHRGVGdIMnl6ZThZVmg5RXZGRVIzUjNwV0dxRHQzNUJuUk8yLXBNOFFGbEl5bUhCeFkzaEdveTR6Mmc0bmdJQk85OFFCRWxUaVJkNllSb0w0eUk?oc=5"
     }
    ]
   },
@@ -2130,6 +2625,10 @@
     {
      "source": "Facebook",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1EV25ueERoOEZnTHdIZU5FNGVHOFQyeHhCa2s2QTVQZ1FTS2xvbHJucWhacjRMdVU0cG1TYlZWVmxKN2FZcnlVZ05WaG5TVHZPeTMtTFdsRTdPa2x4MXR5cS16OFdFcXFTY3VPNjRvRGNBM3RORWF4ZHVHdw?oc=5"
+    },
+    {
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5VWDJHWmllSWRQSUloZVZqa2lTUFhKbzlrRTctZjJ5ZmxDNWhGZkR3YmZNRDZrdndNQWpXMWUtNk1iRXE4Mm45WDZUWmlvNi1Na0RUUGNjSGhUVmoxcnNLUE94c1ViU0hBMzRISmN1ZDZzREoxMTdZbG51OA?oc=5"
     }
    ]
   },
@@ -3320,6 +3819,14 @@
     {
      "source": "Facebook",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12dXJHVzBuLUJuLWM3d01LVG04Y3BYaXVYcDRpa3MtRVNaWnVwdW8ySFlVUEZlTVVuajBwazVUbEJhOUJGN3A0U3ZkcUl2c0cxS01zcVpENm1kZ1RTLURhaGhQSkdkdzl2TDJOTWZ6aVJBYzd3cndRenIxQQ?oc=5"
+    },
+    {
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VNTAteTVaLUY4Rzl3RUVVMVlJOEMwZ0pvbzl0bFc1SjA0TFJkTmJ5b2hHejhEekNNNHQzdEhUSTR6ZzlfeW9lMzc2d1Nhejdsc1FGQWJGTlFmMlpUeFpKYTh0Q3ktdTUySVVZTE1ZdDJ5OFlaVXVMUU9nWQ?oc=5"
+    },
+    {
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ud0ZtSmx1UEFYOXBSblV1N1NtVjBPMjFBZkJnZFZHTFRPYTBRWUlKWnlKa21kUnVSYnVrSUkxX0dqaUJoNHJJNnRsLUl5NG8xX2Nla0wtdnUweDd3bngxZnFQX1Zsd0FCTHlLTTdfS1A0Mnd1OUZlSEFzdw?oc=5"
     }
    ]
   },
@@ -3604,6 +4111,10 @@
     {
      "source": "Facebook",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNHRXeU5xZVdzQ2FBVFhTaFFEVnM3VFJYQTBkSVpyX19yMnZDT2VRRkVtZi1WS2JPX3pKS2FXUGNJOG5sci1uaFluVGhIUGdFajJaVXBzWnk1SGFNTi1TU3ZrVVdBaE1uWXR6RFNySUVvcC1qcVpOcnhjeDZPbVBuQTQzZzlvU1ZpZ1hhVXFPQzROZw?oc=5"
+    },
+    {
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbmhXbGkxanV5dW1TQWVack5XVmh3MEFFTHJ0UmhLejVTenBVeFlOcUhya2dFam5fcWs0OGpSTkpxQkxhUUc5VEZRWU1xdDJPVTFCS05mUV9sSnFhVWhPdENaVktDcXp4OUZYVWg1LWNraEZJQUpoNkNqRGM0ZTZEOHc2SjJ2V05FZEZMNVE0RkFiZw?oc=5"
     }
    ]
   },
@@ -4543,6 +5054,28 @@
    "score": 0
   },
   {
+   "id": "880fc9aef1476a2c",
+   "title": "—— 0元 競標 請點開所有留言——\n競標文  ❗️❗️❗️0元起標❗️❗️❗️\n\n【商品名稱】：\n\n1. Cx-20 全新！（無藍神杖上蓋）！，土鯊拆檢37.51，其他皆全新未拆\n\n————————————————————\n\n【結標時間】：12/21 23:30結標\n\n （無限防尾5分鐘）\n\n❇️最後出價延長5分鐘 至無人出價 統一結標\n\n【起標】：\n\n0元起標\n\n【增額】：50的倍數\n\n【交易方式】新北面交 or 賣便貨+38\n\n匯款711店到店+60 郵寄 +100\n\n備註： \n\n以上皆為全新日版\n\n請大家下標前想清楚再下標\n\n得標後24小時內完成交易、禁止刪標謝謝各位。",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tRm1qbkR0ajkxcGVrdjBFOFl3MnMyWHhabDl1YzdSVnAyYVlWVVRLcnF6eS03Q25yUEN4Vm14YkQ4aThVaGlmdEV2bjY1Uy1DSkVaYllOdFo0UlM5UDVDQlZLYXB4NW5hd2gwQXhBT195a1ZSN09RSXFCMA?oc=5",
+   "summary": "",
+   "source": "Facebook",
+   "social": true,
+   "date": "2026-12-19T18:49+08:00",
+   "first_seen": "2026-12-23T22:24+08:00",
+   "region": [
+    "新北"
+   ],
+   "arrival": [],
+   "stores": [],
+   "resale": true,
+   "channel": "store",
+   "sale_dates": [],
+   "event": false,
+   "shop": null,
+   "branch": null,
+   "score": 2
+  },
+  {
    "id": "6f20a7be621b3fb7",
    "title": "UX-20女武神 售700\n高雄面交",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMmdrUHU2cFhQSncwR2FudkJ1RUk5SU0zd3NISmRyZ3VoNktzOGgwNkw3U0tFTTFVOTQyN3hJSWROMEc1ZDJPQjdLOVV0ekV1SFUyM21ZYzd6VXQ0dmVhbTFhTEYxcXhZTnd4amJSdGV3N0VZWS11U0UwaGk3SzByRXd2X0lLcnpvcm5VaV9rRHk?oc=5",
@@ -5368,6 +5901,10 @@
     {
      "source": "Facebook",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVR6cmFmQlpIWHhvQVBZR3VhanFrekZwZVdfMWFDQk9JeUc1Um5aX2tOUVU4V216RjRSSmFsTEFmZEJNblhlT3RjSmtJNmQ5aG5aTjRrdkQ3UHhpQ3BqZjJPRlBva3VJbUoyNjJaUTFDTGc4TnYwd0Q4emFnM1JIX3ltRkxxcE9hNTV3dC10MmtpQkU?oc=5"
+    },
+    {
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQXdZRXdZMWRuNzBnWHF6S3FsSEp0XzBZMzVOUzNObkxxbFB0UUNscU9BeHl1UXRxeUtwWTdWdUJGUnA4dDJ1ZUExZF9XVmJFQk1CUGhaVURnQVE4VkU0b0V6LTNSbmRlRUVaUTNjYlR3bjBKTTNKOUFSUWw3Rm81aFhOZUppUzVCaTNzWVRhd0hiUQ?oc=5"
     }
    ]
   },
@@ -7055,6 +7592,10 @@
     {
      "source": "Facebook",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xZ3FnQ3lLMnVwc0VTZVZyREM2enI2SnB3OGE2am84T3NoTWM3UjRPVWg1RWY0bDNEQXhaT29OaWUzM2dwX002c01hUldhTjlMMmRDaWlUMGF4RkNrdm9zSThraDBocGpFVldJdzJaOUFxU3lya1NveXNISQ?oc=5"
+    },
+    {
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tUWNEOHBXOXp6Sm1hRTN3RmVSS0dTdFhDUzlHbUdfeE1zUHlNdUtqR3pJM2lJM1lLSU5UMW9QRVQwcGpsQjFaS0tSSC1rMmlyd2p4NXJsa1NSd3d1cWJXMjZLNXh2NUpWWDYwak0zNFgwNDAwWnA2R3FUUQ?oc=5"
     }
    ]
   },
@@ -7426,6 +7967,28 @@
    "first_seen": "2026-12-18T10:00+08:00",
    "region": [
     "彰化"
+   ],
+   "arrival": [],
+   "stores": [],
+   "resale": true,
+   "channel": null,
+   "sale_dates": [],
+   "event": false,
+   "shop": null,
+   "branch": null,
+   "score": 2
+  },
+  {
+   "id": "105538f508e75477",
+   "title": "#已售出\n全新日版未拆有QR  BX-53\n\n汐止自取$2400\n\n+$80 可郵寄",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UQXpLa1BrUm85ai1mQ2tBYzE5MXQ5Z25jR2RuMWFaWDZjbW5TOERlNnRXWXV6ZC1MZkY2d1JtdkV1ZWl4TG1FY0hWZ0tURnZFNUlLZnh3R3B2Q0U5d3p1ZjJJd1pjbGVlbkZkUVp0Zl83YlpMLVhZeUpwNA?oc=5",
+   "summary": "",
+   "source": "Facebook",
+   "social": true,
+   "date": "2026-12-18T09:01+08:00",
+   "first_seen": "2026-12-23T22:24+08:00",
+   "region": [
+    "新北"
    ],
    "arrival": [],
    "stores": [],
@@ -7965,6 +8528,10 @@
     {
      "source": "Facebook",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjdmhFN2R6Sktrb3liSVllSkJVVkRhV0x2QkxJdnUyYXE3LXAyakZ1cTNUc282YlQydUdNbnNYZGxzcnBjQW9WU3BSWThtdXJuLTJqZXdfNzk5bTNxZ1UyZDl4SElEOFVRR3pSS0RrcXVyTEhPdzQzYWgxdw?oc=5"
+    },
+    {
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pbjh1WFNmVFpDcFJ6bzM0eFJuZGg2MUt2VGNfazkzRm1lcTdnWFNJMnQxekdRbmlVSUFDMGVROEp6LXhlZUtGaEYtTFd6N0NfOTJlMFlySHF6LXlDY3pMNUl2LUdHWHR0SWlOb3QxMktla2lqUzhMQ2Y3WQ?oc=5"
     }
    ]
   },
@@ -8487,6 +9054,28 @@
    "stores": [],
    "resale": true,
    "channel": "store",
+   "sale_dates": [],
+   "event": false,
+   "shop": null,
+   "branch": null,
+   "score": 2
+  },
+  {
+   "id": "12e91ed74c75d190",
+   "title": "# 售\n\nUX-00 時鐘幻影 命運倒帶士 Ver. 1650\nUX-00 武士星劍5-60K 金屬塗層：武士藍足球日本代表版 900\n\nCX-00 雄鹿鹿角 B2-60D 金屬塗層:橘色 550\nCX-00 扭動海妖 S3-70O 金屬塗層:藍色 550\n\nBX-09 日版通行證 1100，3盒 3200\nUX-16 時鐘幻象隨機強化組 550，3盒 1500\n\n以上皆為日版全新未拆，大部分都有數盒\n台南市區可面交或賣貨便+38",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xc09RczhudkJlNUVleFBfZWRhZzRxbXplRk9xRjF6ZUZycXJaRVdRLVVvQjFTeDRDMEtydV9WdExRSVZqM2s1ckFMNTIwNTFndHloV0hDbUo5ajE0ZFQ1Nl91Y0hkb2swWEo4ak1MYmp6LVRvRGpqU0JhQzV1Zw?oc=5",
+   "summary": "",
+   "source": "Facebook",
+   "social": true,
+   "date": "2026-12-17T18:41+08:00",
+   "first_seen": "2026-12-23T22:24+08:00",
+   "region": [
+    "台南"
+   ],
+   "arrival": [],
+   "stores": [],
+   "resale": true,
+   "channel": null,
    "sale_dates": [],
    "event": false,
    "shop": null,
@@ -9573,6 +10162,28 @@
    "channel": null,
    "sale_dates": [],
    "event": false,
+   "shop": null,
+   "branch": null,
+   "score": 2
+  },
+  {
+   "id": "d5484e5e28d4ebe7",
+   "title": "⚔️ 戰鬥陀螺 X 對戰賽｜本週日確定開賽！\n📅 日期｜12/20（日）\n\n📍 地點｜臺北市士林區德行東路143號\n\n🕐 報到｜12:40－13:00\n\n🔥 開賽｜13:10 準時開始\n\n💰 報名費｜NT$300／人\n\n👥 人數｜24 人開賽，48 人滿額\n\n🏆 比賽獎項\n\n【24 人開賽】\n\n🥇 第一名：CX-20 鳳凰原力\n\n🥈 第二名：CX-20 鳳凰原力\n\n🥉 第三名：BX-54 巨神\n\n【48 人滿額】\n\n🥇🥈🥉 前三名各獲得 CX-20 鳳凰原力一盒！\n\n🎁 第一輪淘汰抽獎\n\n從第一輪淘汰選手中抽出一位幸運得主，贈送主辦單位準備的獎品！\n\n⚔️ 官方規則｜標準戰鬥盤｜3on3 賽制\n\n📢 重要提醒\n\n本週日確定正常開賽！凡已填寫 Google 報名表單者，皆已列入參賽名單，請大家提前安排時間，準時到場。\n\n📩 報名表單：\n\nhttps://docs.google.com/forms/d/e/1FAIpQLSebC0MW-itQ22Rm4AC-0vzRlbNzl-jApwJ6vZkIj--TcRNpbw/viewform?usp=dialog\n\n💬 比賽 LINE 社群：\n\nhttps://line.me/ti/g2/T7ICrPD64d5Jf4KS6EdRlYuoTXX54hxVCpNknQ?utm_source=invitation&utm_medium=link_copy&utm_campaign=default\n\n歡迎各位玩家及有興趣的家長帶小朋友一起來同樂！期待週日與大家見面，祝大家玩得開心、拿下好成績！⚔️",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EUzlyb1R5bnV4RTFEU2M5anZvRlpGRlpsS1MwTWV3SzU5WDNqX2VfczJlSUNQMDhYa1hMVm1PU214cHhKWmhmRmx6NFg5eEFRZDJ2NktldENHakN1WUJCMmphdzBSMGZCaTFBZ2szXzFwbjdsd1E?oc=5",
+   "summary": "",
+   "source": "Facebook",
+   "social": true,
+   "date": "2026-12-17T01:49+08:00",
+   "first_seen": "2026-12-23T22:24+08:00",
+   "region": [
+    "台北"
+   ],
+   "arrival": [],
+   "stores": [],
+   "resale": false,
+   "channel": null,
+   "sale_dates": [],
+   "event": true,
    "shop": null,
    "branch": null,
    "score": 2
@@ -12975,6 +13586,10 @@
     {
      "source": "Facebook",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBscWlaemVsZXU4QmxTZTdPbmlIWW5rN2lpOHNDZlBoNWVOaUpJd0RjZUdUQzMtT0dZejhPRUwzckpsS2tFYkNSZjZXeUZwbFBnaFdVZG03TllMdjBpM053UWF1dzN6VmE0enAzRFR0anlkVmo0N1Rad0Uybw?oc=5"
+    },
+    {
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92U0Zic0ZqNENzMkQtSlMyTUxCai1ZZGwtT2x1clB3eUtzOTN2TG11M1RTNkRZOHAxYTZ0UnNzanhhNXU1c2x2LXhDVlFTQWpDM2RUSzNNZm9TQmdwOFZaN0JDODBLeUYzbV9WWjRBbTlRZlZoTVBmSS0xRQ?oc=5"
     }
    ]
   },
@@ -13185,6 +13800,10 @@
     {
      "source": "Facebook",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41MGtla2N0ZzF4bjlsbEh1aXoyX1N0UFpMenBlT283NmJVcVFSVVRfb3cyMWtaTzdBenVFZEl3OHNOdmctNjVFcHN1N3RRRF9RdUZpeHlOYU9PVVVEOXVKUDF2NGdsMTNkbTkxcVJvREhyWHRGTVhBa2lTVQ?oc=5"
+    },
+    {
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE45di1uak9UNmZiSld0ZFdjSHE4NklMUlUzYWJIU1VOLTR0dlRwMzBhbWVjeVV4T216UHBkbVlUdFZWV3ZtQmczRlVFS1dXS0pwYXlMLU55RDM3ME1tdDRMMG9xejF1X1kzUnFBOWtveVZESUZDT2VLT000aw?oc=5"
     }
    ]
   },
@@ -13455,6 +14074,10 @@
     {
      "source": "Facebook",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VNFU2OG1kNHVkb0dFWUVzR2ZSNmtvWHdaTVZXZVJzSlJURjVjLWd2VXFxd0VvRzFabGlKcUctbkFEZWRna0w2TVdUTUtRbnRRdC1KTGtTTUNlX1ExbVlBejZzMVVDQUowel9xWFVncUN6bnktbk9qNmlWaw?oc=5"
+    },
+    {
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5Y0tqSHFHRENGUDF3c0p2b3hBYUFPcm9vWVVlQnlTNUZWRk1jeXM4X2dXS3J1NUQzRU5lM1RkXzgxdzZhZW4xbV84TXNRWkpZYk9yU1JvSVZqRzJ1N2k4WHhsdjVlM2NDbkJQU3l0clJfcElRdS1uT01hZw?oc=5"
     }
    ]
   },
@@ -15189,6 +15812,10 @@
     {
      "source": "Facebook",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WYmhsalVyY2hMSXpiNWdINFVWUWIyZXhGbHpQM2c2NFdlMUdkMkxiYzMzdmFxaHBDZVNFbWNjSmd3VlRrRkdnT1ZxNmJVSEFMc3RXRElOWkhxZmg2M0NJUlY0MW9FRG5WZEhWc1dqMEd3QVp0bmdqdGRmaw?oc=5"
+    },
+    {
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oODBRUUhydlRCM3M2V29HRWRJVVU1Wk0wSFJNMG8yWFZpcGU1N1NjOTBKbVozcVpXMGtQbEFIdWMtaHV2Z1NTTU5zLV80Ym9xWUdfNFBNUVI0QXNaVUpJU1h5ZzJkWU03Ml9UTndnRUNtNFZYYkdpMTVmSQ?oc=5"
     }
    ]
   },
@@ -16076,6 +16703,10 @@
     {
      "source": "Facebook",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WbFBFaFRFMHdMUHRkczZSMG4xN2o2dGluSVdnOGI3ZVYxNXlycGJqbFMyaEhhb1lNTmZTTm1wSEo3MTFsRGdnZzkzYmdmMklVSmFndlN3NlF3RmFoVU1MNXNWVktMaW03ZmdJTkZEQUdFU3NZRjdfeDVIWQ?oc=5"
+    },
+    {
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JVnZ1X0VTOVVQY0FlWno3ODVyN2lGOFZSNVBRN25kamZJOVhsa3RiTzdnRXhRckV1d24wUFRxZndkNDYxUU9vRmN2TG5BUXgwUDkyakQxTE9ZRUh6MWJLUmJiU0o5V2F3U0g3ODVWQU5kLXBnVnloNm82Yw?oc=5"
     }
    ]
   },
@@ -17904,6 +18535,30 @@
    "score": 2
   },
   {
+   "id": "92934e95b11b04e0",
+   "title": "日版全新未拆\n\nBX-34 $500\n\nCX-01 $500\n\n全收$900\n\n新北永和可以自取\n\n匯款後留最低金額20開賣貨便",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MN3J0S2tlQTFyOGg4ejlPT1FVUGNTZkg1Mk9ILTVVd1BDTWRlcXFfYUZTQjNBWmQxYW41N1haWDdpQmlqM2hCYndpZXAzMzNjMmZlNXpNZE1iZkc1dURMTGRycU10cWxTYUJBVmpGVHZURTdjSzVaME1rMA?oc=5",
+   "summary": "",
+   "source": "Facebook",
+   "social": true,
+   "date": "2026-12-12T16:00+08:00",
+   "first_seen": "2026-12-23T22:24+08:00",
+   "region": [
+    "新北"
+   ],
+   "arrival": [
+    "開賣"
+   ],
+   "stores": [],
+   "resale": true,
+   "channel": null,
+   "sale_dates": [],
+   "event": false,
+   "shop": null,
+   "branch": null,
+   "score": 4
+  },
+  {
    "id": "afdf4e4c0f47cf3e",
    "title": "售\nBX-54凱旋極神 $450\n\n台版 可掃QR\n\n限三重面交",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4xbG50VlZGanlPdjM1M2VNRGg3SkF3SGZKZDJ3QVAzVDA0ZDlEU0xHbDBpa2tNOTg4eTJVeEI4bWtyTm85VWRjQ3BtSUZac2w1bWRlcllyTnBXSm9Ib1c3a0dMWnE5LVFtMWF5Q3dTREJXam01UUktUi1IZw?oc=5",
@@ -18809,6 +19464,10 @@
     {
      "source": "Facebook",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kWndTUXRnaE51VDF1LVBXcXNjODk1NnhkNDNENUk5clFHbEpYUTA5M3NqX18zNnlLTVZVYmVVMW5hMFc0MHpxTWp6LS02SzMwRkZBZjJHWTR4ZDA4SkJOVmp0WjdPZG8xTjZPWnJmVnNtc0VtbTFrYzVZOA?oc=5"
+    },
+    {
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Tc0tmMC0tTUFhalFXZkZrVzFTZjlZNnpicEpNRU5sNkVsTFFFbk1fYWZjMEJuMzdnb1ktYWwzOEtlQlo1YTlZQlpKcXZpd0JwcU1hVkF0cmphUGNGNE1qY1U0ampiZllBS2swMTlSMGJsaG1EQ2dyNm9SSQ?oc=5"
     }
    ]
   },
@@ -18950,6 +19609,30 @@
    "score": 0
   },
   {
+   "id": "67bfad07cc2bc35c",
+   "title": "想請教下UX-19大約咩價錢同邊到有貨?\n深水埗、玩具站、玩具反斗城同Aeon都唔見有。",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54bGRfU2psUE1pNDBLeU8xWE41V050aVBhWWJXdi1xbjI4VDM1Q2Vrbjk2c09JZmJIT1loaERqcllfRkM1cHF1Vm01WGVRcC12QXV0WUdjZm5DaWdubnVwZFcyckV0ODFrelRIZFJ2NTBhU1Mtb19YWkdUUQ?oc=5",
+   "summary": "",
+   "source": "Facebook",
+   "social": true,
+   "date": "2026-12-11T23:11+08:00",
+   "first_seen": "2026-12-23T22:24+08:00",
+   "region": [],
+   "arrival": [
+    "有貨"
+   ],
+   "stores": [
+    "玩具反斗城"
+   ],
+   "resale": false,
+   "channel": "store",
+   "sale_dates": [],
+   "event": false,
+   "shop": "玩具反斗城",
+   "branch": null,
+   "score": 3
+  },
+  {
    "id": "772cf4035cae0913",
    "title": "泰國陀螺第一批已完售\n第二批接著來！！\n\n預計12/22到貨\n\n金龍王閃擊1200\n\n十顆10000\n\n紅戰神1500\n\n（有可能量不夠會依照下單順序出貨）\n\n私訊收訂200元後給賣貨便",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLaDdQSW1HWHNfRmZsR3NvREhRUHh6Y1M2MzZ6bU1UT3NaZmI4RUwtX2s2NWx2c1pyX1NING5tTWNkTlptUmpPUm9SUlUzcVdGYTRsTDFGai1VMWdGc0hHcWx1dzBwNklMZm5IZzdUNU1uN2UzLVhkM055OA?oc=5",
@@ -19048,6 +19731,30 @@
    "shop": null,
    "branch": null,
    "score": 2
+  },
+  {
+   "id": "9676163ea4fe2253",
+   "title": "【售】台版CX-20\nCX20．2200、台版QR\n\n被棄單，重新開賣\n\n高雄可面交\n\n外縣市匯款後店到店+60",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzcENRWE11cGRETElnU1pWTzR2UjhaR3RXU0M2c2d5V0lwRnN6RDlxM2FYLVQ2SDFVT3pEZm5zYTNJMXU3NG9zeEdCU2pYRF82SXZ3bGl2ZmxoMUlXZkJGNVRLUkNxTmpLRThHa3FiSkNsTUNtRVBjRFNaNA?oc=5",
+   "summary": "",
+   "source": "Facebook",
+   "social": true,
+   "date": "2026-12-11T21:52+08:00",
+   "first_seen": "2026-12-23T22:24+08:00",
+   "region": [
+    "高雄"
+   ],
+   "arrival": [
+    "開賣"
+   ],
+   "stores": [],
+   "resale": true,
+   "channel": "store",
+   "sale_dates": [],
+   "event": false,
+   "shop": null,
+   "branch": null,
+   "score": 4
   },
   {
    "id": "2619ae285c80bbe2",
@@ -19751,6 +20458,51 @@
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91anlzNll2NUJzendGb3dYSTVJSkJwWi1USmxVdnpETEJuSFc4ZExyN1ZQb3h6alJialhfZzZJSmg4eUJJUjhmS3R5eWx3cWVxNEpJWGdST1JVZjZjZnlFaVdfQ01jWHdZdmlOOVJVMEpIUms3TndvY0dVbw?oc=5"
     }
    ]
+  },
+  {
+   "id": "a90d0a9c3d11add4",
+   "title": "🔥出售出清陀螺🔥\n商品如下：\n\n●1.二手賽場T0固鎖軸心組，\n\n黑鯊魚160.大象紫760\n\n170.360.370.960.965.880，\n\n加全新B軸x2、R軸、LR軸，\n\n紅K 9.5成新（用不到五次）\n\n全部只售：2500元，（都代理日版可比賽放心）\n\n歡迎比價，2500應該很佛了吧😂\n\n2.UX-04異色爆刃全新整條，\n\n售：800元，有機會緊異色160喔，\n\n竹南頭份可面交，可以匯款店到店，\n\n新竹配合我面交，有興趣歡迎私訊討論，\n\n也可以用稀有陀螺貼換。\n\n不拆不拆不拆。\n\n你可以賣掉不要的我沒差，\n\n反正你都賺😂😂😂😂",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93dm84aURxRzVTZ19saEVKUzIyYVRKcElRbXVGRGpkOEtKb0dkbHB5U1lxMm9mc18yaTB1ckVlVTlGLXM3b3k1cEdmeS1WVHlvNUJLcFloZUIxcXl3c2RWaVZXTUhwTlJJVmVEXy14Q204LURITW9IYWVHZw?oc=5",
+   "summary": "",
+   "source": "Facebook",
+   "social": true,
+   "date": "2026-12-11T16:00+08:00",
+   "first_seen": "2026-12-23T22:24+08:00",
+   "region": [
+    "新竹",
+    "苗栗"
+   ],
+   "arrival": [],
+   "stores": [],
+   "resale": true,
+   "channel": "store",
+   "sale_dates": [],
+   "event": true,
+   "shop": null,
+   "branch": null,
+   "score": 2
+  },
+  {
+   "id": "6b57bcbf81f52194",
+   "title": "售。全新。日版\nUX-01 蒼龍爆刃 $550-售完\n\nUX-08 雙灰銀狼 $580\n\nBX-34 蒼穹龍騎士 $600\n\nBX-54 凱旋極神 $500售完\n\nBX-49 蒼龍突襲 $600-售完\n\nUX-11 衝擊龍神 $650-售完\n\nBX-09 通行證 $1100\n\n賣貨便",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxMExQOVU0TndoelFROF9rZ0xDdE9HYVlObHNCSWNxdHR2T0NOaGtwVG56ZEI0Znoxb0pWRVJuUzNtSWFfa1ZGbTBUUjMxTUN2UWtoV1p6dmdZcDdaaWlldE5nOGxyZkVsazJpVjB0enhIUUgtY2ZYb1lNZw?oc=5",
+   "summary": "",
+   "source": "Facebook",
+   "social": true,
+   "date": "2026-12-11T16:00+08:00",
+   "first_seen": "2026-12-23T22:24+08:00",
+   "region": [],
+   "arrival": [
+    "售完"
+   ],
+   "stores": [],
+   "resale": true,
+   "channel": null,
+   "sale_dates": [],
+   "event": false,
+   "shop": null,
+   "branch": null,
+   "score": 2
   },
   {
    "id": "364b941235c0b5ca",
@@ -20698,7 +21450,13 @@
    "event": false,
    "shop": null,
    "branch": null,
-   "score": 2
+   "score": 2,
+   "also": [
+    {
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMi3wdBVV95cUxOMEhFVnRHbzhDVE4tUzdqMWp2STkxYklacHN6Y25VdDZZVWlpMHQ5RGlZb2hmUVlvdkMzU25wZFhRRUZSOWNJY0Q2OXF5Z2hTcXhXa3NsdFh4MENWNDNwYnlwTmdLLS1FQXRQRWJOTTMzM1lQd0laOTZxSndpSjlMZGNMVHVLYklJeEtnSGdUMDNhcUZ0cVVJczhSRkZUOGlaUWpJNnhpbGktRWIxYXEwV0xycjU4ZWZ6TnFQLXRaM3pueFJiMWVRWXV4eDNxWVRVUHdHTlRUWi1PQU5ZTmhMZU56VDFHQVY3R3gwX3JyWEtVNk5VZFRFb3RZSDJPQTlVRUdMOTdFNjhiZDJGMGRUZnpsT0pTbGVPcndfVlNlRjFUS3Bmelkza1BiTDFoWDJaNXBMN1JlQUdzSC1oZnRPWEZ2eWh1aWY2SnBEZ1pMc052LVZiYUdnc3hYTmVJZ0l1aTI0aktPeFA3NnV1ZExsMGdZNVJFOWd3cHNnUTJxd0xXVVVtU0tqUVR3RmE4S2JSb1N6SU9Jc2hqTmZMdUg0bFJKNDRURGJuUUhXSlM2UG1MTzV4ajlWS0ZiUlloUWFtSnY1T29pUHJ2Q1pVNEFFUXN0M25DaDhYWWJXdmlKd3NBc0FKV2RfTFdYWHR5TGFZai1QX1lXd0FaQk55aTBxZGFhdEJVYjg5QWE4ZHE4Vm9CVVo5SU5ROVBfZ1ZwMkl6WU1JTlgyVlNPODZidDRtc05rdHU2Tk1TWHZpYy1yclctV2duLWxJLV8yYTBRSGZKdWkzYjRpNFJIZnVIMmpQMjRlQjMwVE9oODRFdWhwcDdxdl9vdzR6UWhjS2dCdXdwLW0tMHY3dnZKLUh1NTVuMlhqbE05cFFMOFc3WXBaWjRHWVEtc185R2d5d1dvNVhPb01LOFZXb1NhbHFBRE5XTXE2MzZEWEQ1c1lRa2lIVGJoQml6bTJIc2d1V1lSS08yc0FoMVhRM1A0bFBPUFhTNXIzbWtlbU15bC1tTi10V244d2lTMVRGV2ZhTHlmQ1lRWUMtZUI4ZU1FaTlGMkVfd0Z4SjdXakdQQmlUZmg1Wng0M1Z3WU5ZYkdvSGhibUFKSHlRZXBEOVBES1F0UGFUVWpfaURmcHFNcU1Nb0M3Q0w2WVl0VUZnUk5vc0pDeXh3QjcxZUM5TzFGSHhqTVZqX19QZ0liQWxDTnoxaFVxR0lmRjZVSXpCVDRaWHJueXhBZE5pOGFvbGV2VVI3d0RZRjgwa25PbWoyaTM0a0ZkdnlaYVRGM1lCMWRvOS1SV3pPQkJSNmZlMHRRbVFsN1F3?oc=5"
+    }
+   ]
   },
   {
    "id": "ccf01a3bd5ff1181",
@@ -24153,6 +24911,10 @@
     {
      "source": "Facebook",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwbnZMSU0yOHU1Q3Bwdi1CTmxTOHJkVVlvaHBSeGtnOXpZY1hzWklIZTYwcDJrTHFWU0RIYmtxT1F0cnhtMzRIbzQxd2Y3N3Zsa2xRNUxYZnFZR19xUnY3LU9VN3BTUmQ2LTlFemFmWTN2TVo2TmdOMHkxWQ?oc=5"
+    },
+    {
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9IbnRSTEdpdnlFSkdWbkFGTmRkS1dlRkRCN20wTFhrRFJwemVlRXItNXY2QnVBY0lMU094T2JwYjVsajVrbEhwWmxsQ1pPVldtODhvdUJxcFBuRHgxLUhCdi1uYkgyNTZBNTVzSmtxaE1qVnFkRkNpaHhIOA?oc=5"
     }
    ]
   },
@@ -25641,6 +26403,10 @@
     {
      "source": "Facebook",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84NlJtSnU2ZGpuVkNlNHJpX2RFYlZBbVREajJBTE4xYUtFYTR2Tk51SUlBOFpWeEJDV1NHbWVLVDVkVnVNalRjTTdDZUh2UzQxejFiTGFaYjNsZi1XRDBzamVnUk9sS3pVWmVEUzVESEw4ckJuUVFvcVZyUQ?oc=5"
+    },
+    {
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5RnFKa203N3I0SzA4ajU1ZTl0X1dVZThSV3hfcjNXTklqeG9zbEdIRXg1RlBHVGVhWEtMLXI2X3hwblhNWlRtYzdpdjcwS0VGZy1RZzZVaUlsRE83amFmeFVQU2pZQzNxbDhiUzVfUmxoWmlMcXhvMVRHbw?oc=5"
     }
    ]
   },
@@ -28860,6 +29626,10 @@
     {
      "source": "Facebook",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5KNGozOVd2Tm9rV19tbElXMU0xajVfOEZ0M3lqSFB4eFE0T1gxMVBMbVN3QVBiekdiaGlhdXJyZm1EcG1ld2FRLWFVT293YU5sNXdiNWVja0JVb0tIbFFFNmJmWG5MUTk3My1FNlUtVDBycG5ybmtKNmR6UQ?oc=5"
+    },
+    {
+     "source": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tRnYxN1ZhSVJHRHJZVVM0dDZvdDQySDEzbG5kaFNqM09paWZRZ2dTeEdQd0JDc3ZwTGZUT3Y1d1N2Um0yLUVWY3pJazZVc204ZGY5TnotaUJROWhLYmgzaDBnRUFoWDFsdWl6N0hyb0pnYVVxYTRZQ3N5cw?oc=5"
     }
    ]
   },
@@ -57749,1535 +58519,6 @@
    ]
   },
   {
-   "id": "e040d55b7e0b4493",
-   "title": "「PANZO」CX-20淑女盃 比賽日期： 11 / 25（三） 晚上20:30-22:00 報名時間: 晚上19:30~20:00 地址:PANZO玩具店 【台北市士林區德行東路261號】 賽制：單淘汰制 報名費：$250元（現場付款） 女生免報名費!!!!! 女生免報名費!!!!! 女生免報名費!!!!! 報名方式：填Google表單",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xVW9nYmU5dXVDbnhkXzltZ05MalRRRDdWR0FYSWxobllsVVNXeEVRWlBGMmdFaXA4OEMtRnZYODFjZVc0S0tGY1kzVEx5UjlZSTU2a3UxTGpwcU9DNEFmdHNSZUMtR1FxVHJtWnV2VUhrSzJTMi14LW9NYw?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T21:52+08:00",
-   "first_seen": "2026-11-24T07:56+08:00",
-   "region": [
-    "台北"
-   ],
-   "arrival": [],
-   "stores": [],
-   "resale": false,
-   "channel": "store",
-   "sale_dates": [],
-   "event": true,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "5b84dfc5dac73dd9",
-   "title": "售售售！熱騰騰現貨！ 圖一工具系列1:250 數量如圖 全收1:200 圖二 戰斗陀螺盤 底座 500 竹南頭份苗栗市面交",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBtRTNPNE40cUlMYTROMjlHOFFlR3NtSHhBRlFkUl9BVXhzS3JSdE5CYVpsa3dxY1FHNnE2ZVBaU04tTWdCMGhKNnY1M3AtRFJLVmV3bXQ0YTVtQzlFdjdZaGI2Mm85TDJiai1UTEE1dVd4LTh6aURha2lfYw?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T21:29+08:00",
-   "first_seen": "2026-11-26T12:27+08:00",
-   "region": [
-    "苗栗"
-   ],
-   "arrival": [
-    "現貨"
-   ],
-   "stores": [],
-   "resale": true,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 4
-  },
-  {
-   "id": "98830eee24318fb0",
-   "title": "#競標文 #一日短標 #全新品 #戰鬥陀螺 CX-13 龍王閃擊 UX-03 魔導神杖(僅拆檢) UX-17 隕星龍騎士上蓋+左旋拉條發射器 UX-20 女武神旋風發射器 UX-21 惡魔冥界Z 整條 UX-15 小暴龍上蓋 固鎖 M-85 5-70 1-70(僅拆檢) 軸心 UF/LF/HN 全部一起標 0元起標 一刀10",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90QXptWnR2d0gtRHdrX3FILVhGZVVodW9ETlEzZ2p1ZzNLZlRJenRGN1BSTWppRXhhVG15VmtpTUpkamxMTHV0bkJiMzVMcXVWRHJ5SGNxODNnbGhoemRCUmNKZHpxdmNzU0I1UXJhdUJtM0FFWlZjUlhSaw?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T21:09+08:00",
-   "first_seen": "2026-11-24T07:56+08:00",
-   "region": [],
-   "arrival": [],
-   "stores": [],
-   "resale": true,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 0
-  },
-  {
-   "id": "3cd619a91322eb06",
-   "title": "📢 【售】戰鬥陀螺 X 專業比賽／外出裝備周邊 & 美版全新陀螺！ 各位陀螺好手看過來！想要出門對戰裝備整齊帥氣，或是補充強力的美版陀螺嗎？精選專業收納槍箱、對戰盒、外出硬殼包與各式🌀 美版陀螺專區（全新現貨） 美版巨神鎮魂 獨眼巨人755FB軸 美杜莎960 巨",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1HN2tVNHFuMTliNlVZcTdfLV93NGoxS0JqSm80bGFUQ05PRnplMk1ZYzQtLWdjbjljQlFDOHktNkotU3FvWXFvVG9lcXlaa0RhZmZ0UWNXdFJvOTJGcmVhbUh5SnoxR0tBUnRlY3p1anM3ODduTk5yM1VBaw?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T21:06+08:00",
-   "first_seen": "2026-11-28T12:46+08:00",
-   "region": [],
-   "arrival": [
-    "現貨"
-   ],
-   "stores": [],
-   "resale": true,
-   "channel": null,
-   "sale_dates": [],
-   "event": true,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "03ddb00bec0929d3",
-   "title": "**售 全新未拆陀螺** 1.UX03 UX-03魔導神杖5-70DB 2.CX13 CX-13龍王閃擊BK1-50I 3.CX18 CX-18腕龍鞭打OW5-70Nr 4.BX-35-04 綠神杖1-60R 5.BX-35-05藍鳳凰5-80H 6.BX23 BX-23鳳凰飛翼9-60GF 7.BX50-06魔犬獵魂B0-80WB 8.BX50-04幽靈元魂M-85DS",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QTFZOQkdGdWF2OTRnSEtSRzlfMU5MN19ZZUhiZ2ZCdzlBQkVuRHF5LVJSR050T2U2RVpFeXRMcDFiNW5DMUFCZlJrci16X0RZcmhHY0R5dXBZaVZiMTI0RXpWN3p1LUlSSUxic1NoU0NKVzNETzk4QUJaTQ?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T21:02+08:00",
-   "first_seen": "2026-11-25T21:33+08:00",
-   "region": [],
-   "arrival": [],
-   "stores": [],
-   "resale": false,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 0
-  },
-  {
-   "id": "5b31fb9cd40ee818",
-   "title": "徵： BX-29 、BX-41 全新或二手 把手 希望狀況新 感謝🙏",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWlp5azJSSi1LejkxSlR6YjZoUGZNeGxGUm5Oek9xNFRXcVd5SDRiUUhoRktkejBWVDRwWHF2WFdjZGRwOGp3Z0dneHFxb1dxSXFWeC10ck9nM25HRlA0Z2YtS3JOYkVTR0dGZERhQ1RrTWNPaTdIZDRDWGY2SnJsNHdBVUZHdlltdlFtV1k1RVFnUQ?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T20:58+08:00",
-   "first_seen": "2026-11-24T07:56+08:00",
-   "region": [],
-   "arrival": [],
-   "stores": [],
-   "resale": true,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 0
-  },
-  {
-   "id": "5e7fa5bb779c176d",
-   "title": "★皆全新未拆現貨★ ★全館滿$1200免運費★下單當天出貨★ 美版恐龍2入包 $850（粉色K軸!） 紅鳳凰+左龍組包 $1200（陀螺*2+左右旋風+超緊960） 美版鱷魚 $800 (超緊550) 美版金剛 $520 (超緊360!!) 美版大補包 $1800（兩個超緊760+超粗FB/U/T軸 ） 變形金剛組",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBIS01qWWZiQ2hjajVQYjItcFduSVd6QnpCUXpIT2Z5LWE2TjhlUWZjR1VOUTZtd2hwM2xBWWdsbFJvaTRIS1RSRzh2elhqcmIwWnFLMVBlTWhsNTBUbVpnQnhuOHRKWXpmaUhxS0NsWmpxZXhza1FLdVdOVQ?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T20:49+08:00",
-   "first_seen": "2026-11-25T04:18+08:00",
-   "region": [],
-   "arrival": [
-    "現貨"
-   ],
-   "stores": [],
-   "resale": false,
-   "channel": "online",
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "0dcf7a2c100a32a4",
-   "title": "售全新日版UX-15 + CX-19（01）",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNlJqNTZRVTktNEpFbkw2dVNuaXNPR1JWRXh2aWlwQjh1cjBQUDZQWHVPbmd5SmZzMVpPZmp6aDZLZWZrVGNxTVFpMHBDRHRKMVI1X2JoT0VBT0tYbmJKeGdRYWRkLWtqLVBkM2xCS1hFUGlNd09TemdPS1ZQT3RzMVBGWWpqSnA2a2VxSTRsWHo?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T20:42+08:00",
-   "first_seen": "2026-11-24T07:56+08:00",
-   "region": [],
-   "arrival": [],
-   "stores": [],
-   "resale": true,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 0,
-   "also": [
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QM1dTSmRyRXJyU0FLeHJCc2k4T1JWbWlxODgxSU9wN0ZCV1dnTFBjejZDcXBuc2dkMjJNWkxrRDAxMDZUcnM3SUItNVdlRmVHZEcyWGpfN184endkX0d4NzY0VU9IQXRWd19tSk9CTE81elBHd0gyQXVtcw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "79c5623b3aa804cc",
-   "title": "戰鬥陀螺CX-00 紅色 紅天馬爆擊 台版app可刷 現貨1個",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVDYyU1Radl9qVkRQTXRTSGtTRXUxN3Q4dDdtU2ZySXQyV2F6ZUUxaGxEa2hNcnZ5dFZjV0ZrQ0liVXVRVUdiMk5fZ3p5OFlSZUNFQ2MwZDFQMFpSU3ZtbmRscDJvQm9xcGtnV0pUcHhsckpzTmlacGpETVNWU3BpSWxQZXFxVWhCVjlNVm9RNF9TQQ?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T20:23+08:00",
-   "first_seen": "2026-11-24T07:56+08:00",
-   "region": [],
-   "arrival": [
-    "現貨"
-   ],
-   "stores": [],
-   "resale": false,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "58968b925b229a26",
-   "title": "Bx-23鳳凰飛翼的正確開箱方式 #戰鬥陀螺x #戰鬥陀螺 #beyblade #beybladex",
-   "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQc2t1RHhwQVNhRzRpVGx1M25UcUhrblZFd1ZFY0tSdlNkZFc1T0dfOXNrU2pFdmh1T0c4Y3pVb1hvclMxQUN3S3lKdnVsUEs2N2l6MkFSc1lNcmdsOHJoTnIxNklNNGhFelF2d0tVaVMxVUZIeUFndmZNRUtpQVNHOEhJYk5oMzV5bTdiR2JpZmJXdTFjcUY2RElySTUyNHVBXzFxbXpZQkZTRUFnYXd5ZnJsM1pVZUVtNnNsUHkxRFk3ZVhHMGpXamZiNVdJalcyNjZyX3RaRWlkSGJsYlpicGRlblRuT0Q2eFVJdXZjMjNKMGdmZE11NDZEdEhwVEpicE5yRElaakZKNnNCLXhJVk8xM3BKdzNzTzV6LVpqcmp3bk95S3NEcmg2RUh0U25rZXNaVWFoQjJ5ZVB0NXNla3pNMkxLVk1WVkZQMXU5VHJUSkJ2RUhaWk44WGRNcHRnaEdJRjE1dFJMdDJfMXFTVDZzS2FvUTA?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T20:23+08:00",
-   "first_seen": "2026-11-25T21:33+08:00",
-   "region": [],
-   "arrival": [],
-   "stores": [],
-   "resale": false,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 0
-  },
-  {
-   "id": "a8708031e228d5ac",
-   "title": "【Funbox網店新上架】BEYBLADE X 戰鬥陀螺 UX-20 榮耀武神LF（$595）　目前還沒開賣／已售完",
-   "url": "https://shop.funbox.com.tw/products/bb09613",
-   "summary": "",
-   "source": "網店｜Funbox",
-   "social": false,
-   "date": "2026-11-23T20:04+08:00",
-   "first_seen": "2026-11-23T20:04+08:00",
-   "region": [],
-   "arrival": [
-    "新上架"
-   ],
-   "stores": [],
-   "resale": false,
-   "event": false,
-   "channel": "online",
-   "sale_dates": [],
-   "shop": "Funbox",
-   "branch": null,
-   "score": 4,
-   "kind": "stock"
-  },
-  {
-   "id": "18200b5345eff309",
-   "title": "【Funbox網店新上架】BEYBLADE X 戰鬥陀螺 BX-50 天堂日輪 隨機強化組（$350）　目前還沒開賣／已售完",
-   "url": "https://shop.funbox.com.tw/products/bb08417",
-   "summary": "",
-   "source": "網店｜Funbox",
-   "social": false,
-   "date": "2026-11-23T20:04+08:00",
-   "first_seen": "2026-11-23T20:04+08:00",
-   "region": [],
-   "arrival": [
-    "新上架"
-   ],
-   "stores": [],
-   "resale": false,
-   "event": false,
-   "channel": "online",
-   "sale_dates": [],
-   "shop": "Funbox",
-   "branch": null,
-   "score": 4,
-   "kind": "stock"
-  },
-  {
-   "id": "90caa1cd49c695ab",
-   "title": "售 UX-17 星龍騎士（6~7成新） UX-19 子彈獅鷲（8～9成新） CX-19 02鱷魚裂甲（全新） UX-15惡魔勇氣（全新未拆）X2 暴龍咆哮（全新未拆）X2 魔導幻劍V2(全新未拆） 固鎖 3-80（全新未拆） 4-50（全新未拆） 4-80 (全新未拆） 5-70（8~9成新）X2 7-55（全新未拆黑袋） 8-70（",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pUHZ4Y3ZiaVZIb1lRNF9zeVA4YWt4MjJQbGNMVWgwX0pZZldza1RWRWxqbktPeXlLOGQtUmQ2b1JWMFlXeExZbXBocDBtRWFmX25Fb0M2Rl9Bd0dNZkhKWW5MbGVYZU5uM3FDMTh0TzN1THBWU0hiTTdKWQ?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T19:54+08:00",
-   "first_seen": "2026-11-24T07:56+08:00",
-   "region": [],
-   "arrival": [],
-   "stores": [],
-   "resale": true,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 0
-  },
-  {
-   "id": "a2d8a8333e2d1caf",
-   "title": "港版CX-20+BX-54\n兩盒一起售3800本週五到貨\n\n匯款店到店免運費",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9EcW5SQlhMaE9OTjA4ZlR1MTBYa2YtdThQUVlpdDBLX01IbWJmMUJKbVUyX3NFNThMRXBxaHNOVUQyNWtqa3B0d2MxMTdlUU9DWDhoWVl6WFhDa05EOTlyWWxKVFQxQUJXVTIxbDRBV1FSYjBSR1VIU1FpTQ?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T19:50+08:00",
-   "first_seen": "2026-11-28T12:46+08:00",
-   "region": [],
-   "arrival": [
-    "到貨"
-   ],
-   "stores": [],
-   "resale": false,
-   "channel": "store",
-   "sale_dates": [
-    "2026-11-27"
-   ],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "17dd2a0d326e4b0f",
-   "title": "BX-16售300元。 限台中市烏日區、南屯區、南區面交，不寄送。",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40a19DUFkxenZ3a2w1bk5sT25wMUZKTHR2ZFR1SEFpaWFLeWo5dERXWHdCcWtQV2JUZ1hvOFpLTnJzdy1XbzlRaHpVanljLXZ0bjJ1aVpjZTlQNUNHTGJfNWNRWWZ5YTlBTzlOd1c5c29MUWtFU1VTRGdwWQ?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T19:37+08:00",
-   "first_seen": "2026-11-23T20:04+08:00",
-   "region": [
-    "台中"
-   ],
-   "arrival": [],
-   "stores": [],
-   "resale": true,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "af6c665fc9f048bb",
-   "title": "販售亞洲版（泰）CX-20 明日週二抵台 週三可出貨賣貨便寄出/台北市大安（忠孝復興捷運面交) 1盒含QR販售2650元（無外盒!、無外盒!、無外盒!，其餘內袋都未拆） 只有16盒 [https://myship.7-11.com.tw/general/detail/GM2609236871407](https://myship.7-11.com.tw/ge",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1cWg2aGphdWc5bHlMSnRTdXlhTXY4blFucEplTE04WW05SUNCV0c1a3lsZzJzNUlDbUxRdWtSUDJ5dURFY3dVQmxmVHItaktZdkxXdlVKVlBSTlVFT216WVlQZ255NWw4UV9oQ0pOczdNRElqTGxqamJEUQ?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T19:22+08:00",
-   "first_seen": "2026-11-23T20:04+08:00",
-   "region": [
-    "台北"
-   ],
-   "arrival": [
-    "販售"
-   ],
-   "stores": [
-    "7-11"
-   ],
-   "resale": true,
-   "channel": "store",
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 5,
-   "also": [
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5lcU1lS0kxOWN4RGZHUTlrMEdncVFiQ0hiQWYzQmI0dXVRM0ZqcVJYY1JWUDBLMW9UdHlRYl9kaHJRemxzSlg5RENkMEVNNlJhYWhpZ2t6YUNJWWQtRzc5NVFsWjJKclFQRU95SDVONXVZVXpUQVVNTUEwQQ?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdGZyTHktQXNmSEExOTEwa2JONUpQTEp2SmNMQzhIUzg2a0xVdC13OUNnb19TSUJsYWNUTFltbC1wVmU3MXhMUW9laHhQMlNpcmw1UklaTWpqSGQ5b0ZRUXViTkNpMzhWNzlwdzhiX3B5cHlMQmRiNWtaV2RQNGF6SVY1bE5idEVheGxFUUVKbFVCdw?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40dzRfRVE2bEoxVUVLc082WHVtVWFtdk5QYkw5YURwdk5JRFhGdUFlWTFmQmZyWjBqQWhKWlF5aEV2UEI1eGNqTlRXMXpVM3Q0YURRbkZoWVhiMW9OazFvZjVpdUhHU3ZJNUkxdDc0dUtsSUpLcFNZZlZnZw?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jdWdOcXpIV2lOZ2l2UmtwVVpLMFpZVktFNXU0N21BdF9aSFljRFluSFB3WHRmc3B4c3VtR0s2X2JhVldRZmpKRkxyWWxGakpLTm5XT3Y0czVmUnR6bjFuUEZlWFVkLXFYWjJGd0lxZ01nb0Nsc1FRWkFtSQ?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81bVVIeFZ3SEd0dHdjYWVOLUNDSl9VWUZwWUFTejg4cFdEUG5WUmE1ZDR5a2tnYlJJVGY5bzdWbF9qMzRpQzYzYWZ1bzU0Q1RLTHI1WjR1bE1EbUFLZnhHYmZPUXNvNWVUOVVzYWJVZG9YNm5qa3M3aUpSUQ?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE42ckU2Qml2akxtVm9UQTk0QVk2UXlhYWhLaUFyU0tvOXlzbmtad3dCWFpSYTBLekVEWVJqRVFMcnQ0SDhLSUY0WVYwWlpBZnFtYkxJNVZremcxbnpacWtFYzNydHJ4ODh4cVNkYVZ3djdLQ1lwVWhLMHJzaw?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYUlFTUIxaGVPT056YVBiOHVUVUdPdUY2X01qQVpsM21lMkI2NVJheUl1VHp4NmR3VVh0N2UycEJWZmJ4VTMwM1U1c05XRVVyeTB2dWc0S3JXSEdqRUt3Q0FpU09Ta0VkNl9sMUpXdlMyUWdrYWltNWhCMGMtTjVlWVV1QnFaNXNHSmJkcmlFdDZxQQ?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5CczNSUFRqN2xUQWppanBvM05yZzVSRGpYMTB2Qkh6TnoxTVQ0bzlRNjdzelhGSms1ckxwMzdjWEdHY2lrTzYxWl9NZWU4N1hjaWNCMTZUR3NOUWtjalVKUXJjclJjRDAxSEQ2T0lQUnFXWm1BQkh4LUNBYw?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSUFnLWVFZWlvcEswZ3NMYzMwTXNTeHM2Y0pKZS1wTDl5MDlmTTBJNDJuY3Z6TnBsczNGVHZRRlcxS1ZwZnlnYXdGZ0lfN2N6R2tzSWVLSEcxeWlOR3J4bUowUmloa3d1ZWk2alBoUDB3ZkRLSzNKUmtsYW9zcC1tbjE3SUU0OENOWHNBMWNEQVFuQQ?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13aXpxWUNkUTJmbVBGSmZUamxNeXlDdFJlRDlfcXB5N0xKNVc1S21YcmU5NWcyRUYxUGtuQlZ5QXlQQ3A3eU11VXFYU1JaQ1MtREtpdjJ2QUFQQWlCeFJEVDFMOGFZalJzMjc1ZzBHRTNvcWwtSXc5SW14Yw?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0yOXVCU3FfUFBtMzdDTHd5TkNSTEVVNlJZcHhqbFJQSktYVHRaVWRzVEZjMzVBOGFmNUExc1J2NzlPSWJDeDNkbVJhRHZ6QVoyYVF5XzdzLWxOc1BLcU4zeklDQ3hXZWdMSUItenozaG9VV3NkbVp3eEpSRQ?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80NHV3emh3TDJtMXZOOElkWFZUYUdhSUlUV01Gc2lnRllXaUtGT3RvNlRPSmJjLVFhTjM0RXlMU3RFSFdOUWh0VWQ1QzEyWGJkQTFVZHJCZ1Zxa1ZrOE51NmJsbjFEaHpDVTd1b2Y4RmNseGZmcWstMlJDMA?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85dGQ5MU52Q3VLWHd6UVdqZUpWUXpzdWRMZDJZZTBWSWJVcmZZQVNfa25EVUkwcFhHWFJjamcwSjdJOFIxYnMzX3IzYjhGbE5DNWdReFNMYVZtV3NxcmZFRUc2d1hIWFp1dWhScGxvT3otbzFnLUJCVkhydw?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS3gzVU14dzA1a1pLRUtMUGVVeDBWOUZwQ19FQ3BPOHBxN2NOTTdZSlgweU5MZXBadE9aZnQ4NU1zcFdOYk94XzRxMk1EU3RwekxHejBIWkhuX0pIcWdlMVBxT0NhMTZHMW10TEVQVjhBSjAxSFVjOFlrRkM1Tld4c1ItcXVlbzIwRFNNUmk3YjM?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XLXloSzVnT0tuOTk3SHk0OUtBckhMUFhtUy16QjdrNWEwRWlKWmJRLVgzRzRUUFQ5NktYZjA4dW1vazUzeFJrYkg0aWY0WGo5aWR6ZDdnTENhUVVWSEhpWC1fcE1LTXJwa0Y2YlJHMzExMUhNTzlpbV9aTQ?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdVVrc2l6SmcyRTRtU3l6Q3pxN2h2R2dwMF9LYUpYUHNpYm5mR0NIdUM2QTZvaUpxUlpzczN3aHg5Y3k4R1dSU2RTNTRVcDJWR1oweDNMc0dSSk53bThvM1FDbmk2TjlkM3pIRVUzRFIxOENZbFNWam5ITDFSUjlaUmpXYll4UDRPd2prNlFVWW9HNUk?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "538d833162c9c42e",
-   "title": "【目的】：出售 【商品名稱】：UX-10、CX-18 【商品狀況】：全新未拆一次膠 【商品價格】 ：1300、700 #台中大雅面交",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tTVlVX3k3eDg2RWJ3aGNqOVNDeGl6cXNneHFnUmhSUkI1bVBVTms2VmUxbnlRRVI5TEFOTzQxRS1rRThiaGJoc1IxQXgxSkZPb29POGVTQkRWM2hGUHJMMmtjd0xjMFMzS3hCQUQ2Z1dLNU9CY09MNFFVQQ?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T19:03+08:00",
-   "first_seen": "2026-11-23T20:04+08:00",
-   "region": [
-    "台中"
-   ],
-   "arrival": [],
-   "stores": [],
-   "resale": true,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "032d82330336a0b6",
-   "title": "台中嶺東面交、賣貨便日版UX-04 神杖爆刃盤2300元僅04盤 750元 UX-21 惡魔冥界改造組1100元 BX-52 光輝龍騎士650元 CX-00 戰神伏特（紅灰） 2600元會員限定紋章+加通行證skin 700元龍王上蓋+I軸 300元",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcDBlb2JMLWtReEtIVXdBejNNTFFsUUU3ZW11RkRZQ3J2d211QjRKSVo3c1ZQc0I5cFkySy1peENYcWhzYjhHazBaTWEycThlX3VUSElsWnlvMmdCOERVTkZXXzFFTXF6Ynd5M2ZiZ0YxWVdDd0U4dlNyNmFSekx3aWE4M1g4UzEyeG43eVRjU3Q?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T18:45+08:00",
-   "first_seen": "2026-11-23T20:04+08:00",
-   "region": [
-    "台中"
-   ],
-   "arrival": [],
-   "stores": [],
-   "resale": true,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "18eebf73a3340262",
-   "title": "【出售｜日版 BEYBLADE X 戰鬥陀螺・配件】 🇯🇵 日本正版・日本購入 全新未拆 以下皆為單件售價，運費另計。 【陀螺商品】 ・BX-51 拉線發射器（黑×綠）｜NT$400 (剩1) ・BX-56 左迴旋拉線發射器（白×紫）｜NT$300 (剩1) 【交易方式】 ① 彰化縣和美鎮面交 ② 匯款後以 7-",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBNWWcxWEtJX1JRcmNTUEYteFJzeVdTVWdMdXh3ZzRVNmtTLW5yU0ZMNU8zQ0lPcTVUeC1FUzNRekt1SUFvM3NFNGx0NGk3empUVDhQQXF2Z285QzRHbkRIMGNKLUlpWTh0REo3VlgtYnBhMXpSTmZMTGFFVQ?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T18:27+08:00",
-   "first_seen": "2026-11-23T20:04+08:00",
-   "region": [
-    "彰化"
-   ],
-   "arrival": [],
-   "stores": [],
-   "resale": true,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2,
-   "also": [
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHbjBtLW9VVmJ5V1FDcUhFZnlmUDlYQ18xVlBoNGRtRngwOC1tWUREb3NFZktDU1QyYjZQRHBGOTNjVk4yNk5xUU55ZFNNemsxal9qN2trbUhicUhjcWd6TGpVZUhibF9tQmFONVFzcTdySXVnNWZyWE1lcw?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PNk95NnVsSTN1czNpNmVXYWtTNThHNnNIdkxranBQZW9abm1mZHBxOTl1TGtJWmZZUmtEY3NyVE5Hc3NMYUtJTTJMczFXcVJRZ2pRRVhsWEhwdjFacVR1c1hVZ1ctWVRNTlRKRmtzY1BVaHdaQURCVVI2TQ?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "f7beec5fa7355c25",
-   "title": "11/29 陀螺比賽 老闆加碼活動!!!!! 還沒有參加比賽的朋友們 趕快報名比賽喔~~~~~ 獎品內容如下： 報名人數30人加碼商品 UX-08*1 CX-10*1 BX-34*1 報名人數40人再加碼 BX-23*1 報名人數48人再加碼 UX-11*1 報名人數55人再加碼 UX-15*1 報名人數64人滿 再加碼",
-   "url": "https://news.google.com/rss/articles/CBMi_AVBVV95cUxNZ0tGbGQ0NUZmQkVnZzlCbFdlZUVqRWhraEJtanM3NW5FYTlZWmxCcVlDMEV0cmN2NFBjcUN5dk1sckxvMjdGMFg2ZTNiZFE3QUJKUkhLTU1SeW5lNTNqN1ExejU2TnpJVTlRR3NOWHRtbnhWNGlNVWtDUkRnVGY0Mnd6REtNb0poVG9TNDVkWFRMY213RXNzZ2t3dkpDbE5OWm9vLVVWTFRmcU9yWVF3dUxyT0NKY2k3QUVXTDhBeEI0OXh1MXFzdnlsRDFac2xlU21fQm1VOURyOVN4aWdtZU92SkxUM2NBYi05Mm5lSUVMMVJxTGVLQjdoUkp2bG1NeFVkbGkyLTNvZXZSQWRSdklBTUQzWFZKUnRmX1B3OW1vNmJSNk5SNDlEX1ZiLUttOU9xWk9OVk51ZXdWWjV6VEMyb0tndGRrRGhjTXpoLW1UWnhzREhCOW1SMG13NWdVZ0lDVlFfWFRiMWJpTW5xQXpNR3ZHV2pVZWllVjBod2tPTjYyVEZTOU5sZWVDNEwtWnhNZmc4Vzdmdy1BLUZPakdhb2FpN01iNHF3bkdwVTR6RHU3aTNMR2FHNVg1clBHSW9VX1dGaHN3S0JxTm5lNmlic3lPOV92dEpndW5zMHVjTFVCR2dWeHdfNnJuUDhaVHZNNzc0OVJFM1k5QmtpTTN5YXdMR3ZqQ1FMMXdVRkZ1clVJZHpkbldzZ0hUN2doZ2dHZ2pvRUlIVTVNWUpVLWJIVUl6RnNWX1hxbDdnUUhYRHBaNFc2MEt6Sy0zaFk0Y3RhMXBsY0FFZkZfOVdwX3MyTUNiWF9mUU8wMm4xYk9VX25aNjBndVE0Ym9CRlR1M0VyQldvWTVQcVRhbjFjcFNFLWI3SVRubmxIREQ4aGJNMzYyZENTZGZvZU5iVFNjb2VIbDJfOGZVTFhZZDd6c2tKdHR2UWprLTJnZC1mRlN4U3RLRElOaW5MVGtrZk9VTFowUTRyS25uYV93LTd6WTlsZndfYlN2SVA0bw?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T18:24+08:00",
-   "first_seen": "2026-11-28T12:46+08:00",
-   "region": [],
-   "arrival": [],
-   "stores": [],
-   "resale": false,
-   "channel": null,
-   "sale_dates": [],
-   "event": true,
-   "shop": null,
-   "branch": null,
-   "score": 0
-  },
-  {
-   "id": "a1988c6afe221f05",
-   "title": "售CX-20亞洲版 全新一盒2500 12月初到貨 店到店或板橋面交",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UenJLT3ZyMy1NOXh6MlRuaEFmREUtcXo2b0d5dDU2WmlQQ1ZLYk5PSnBPYk1EdlNXSnVFMDdPdUMxcnhPbHRlRjNHUjh6dzVnMl9SaWNfeWl6bkFLdHhRUzNnY3lVb2dMSndINTFfRTdTZVhCczF4Ql91QQ?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T18:23+08:00",
-   "first_seen": "2026-11-30T18:26+08:00",
-   "region": [
-    "新北"
-   ],
-   "arrival": [
-    "到貨"
-   ],
-   "stores": [],
-   "resale": true,
-   "channel": "store",
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 4
-  },
-  {
-   "id": "3459814df29f34dc",
-   "title": "❗️競標❗️ CX-20 1.軸心整條 （MT、UF 、K、LR 、LO、HN） 2.鳳凰武力 WH 3.絞鯊狂鱗 4.魔導神杖 5.惡魔紅鐮2.0 6.M-65固鎖 、8-80固鎖、1-70固鎖（3顆一起） 【競拍規則】 • 起標價： 0 • 增標金額： 100元的倍數 • 出價方式： 請於留言區之「競標區」加價。 • 防尾刀機制：",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iYWpCc2JzY1YzR0hBM0ZLUnNOTGRJUUxaczVEeTZBZy1UUGgzbEJNU2xEZkdEblZqNk03VXhKWl80U1FxVk5mV3VnSjFTMS14UGwzc2FNamZzY09vdW1HQ09aN0pmWlhmczM2a1lsTUQ0RDhmelZnb1BBdw?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T18:16+08:00",
-   "first_seen": "2026-11-23T20:04+08:00",
-   "region": [],
-   "arrival": [],
-   "stores": [],
-   "resale": true,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 0
-  },
-  {
-   "id": "658a699427e3e8f0",
-   "title": "[預購-WS英文版] 戰鬥陀螺 X BEYBLADE X 預計發售日：2027/05/07 預購結單日：2026/12/17 預購價格：預組 650/個，補充包 1700/盒 補充包規格： 每包8張，每盒10包，每箱12盒",
-   "url": "https://news.google.com/rss/articles/CBMiwARBVV95cUxQbHJjNVpkYWRURkg2Vll3Z1h3UkRmN1Fham5VckFOZ3VNVUgyTUpQd0ZVemZwWXNxckstMXMtaEJBZE9xSHY5Wm44S2ZCRVUzdFhLYzlrRWx2TkFhajVpYkxmV3hkZ3JUczktVnFOSnRHZ2dNc3dYd3pjdXVjTTRmSDhnbUpKSURSdFhKOHBrNG5HMnFIVkswMnVqRzFNWnoweWxpZ3RmV2djODR1OHVLR2pWS01hZC0wQ3ZVNkN5LUpBVngwa1VBUnNKRTFiLTE5Y0F5QkJJSTMzcVIyY0g1dVhHOFhKS3NfS3l4NTdMLWdVSEpST0l2MVBJYTBWcjVxTUdMUVRuSGFfYXVnVmpPeWN3NjMteUF6LUlDbWlGN1RJbGZnNUMzajVaS1RycXNXQ25ZZXFqYTJLVTVEVS1vblNIRmpwVnpURnR6a1AxT2xCQ3E0b01YOHpULU9JWVZYVVU4VVAzamt2Zi0tMkFnYnc2VGJySUVwUUV5WVFxM0tpMVdEbWNqWUhNajVFU0tLblZab295RUVfTjdBaUZxYV9fTGJaTkJpbFExZW9kZzB1alRWVVl2bEYweXh3eUJGcWp4SjFZekpHb2xJYXVPdXg3VDJ1Z3NUY0w4LWRnTW1JV2Flc3ZxY3VzbkNQaS12TlZ4VXh1TkVrdTB3QXNtbVZPZXhGS0pEVFhtN2tnbVpSSWQwQmg4SXRicWl5a0cxWDk1SFFKa1FCa1JhNXhEMUVsOXY3RTJrU2ZuUU1QcEc?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T18:05+08:00",
-   "first_seen": "2026-11-24T07:56+08:00",
-   "region": [],
-   "arrival": [
-    "發售",
-    "預購"
-   ],
-   "stores": [],
-   "resale": false,
-   "channel": null,
-   "sale_dates": [
-    "2026-12-17"
-   ],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "1b6c1fd921398df3",
-   "title": "售 BX-09通行證 全新台版可掃QR $1300 高雄可面交 or 店到店",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqb1J6Z3ZxNmtQQ0d1MEZtbGlUSHFpa0tQLTMxTG9SNldQblRxbXI5OWQ5Zm16WG1fTTZtNWd3QWxyNWxfN05KRkJISnp0UTY3c2trdW55WjEtYTJzMVZvWW13LUt6VFdLMHRsUEpUeHlLdUJNS2ZlbHhzVQ?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T18:04+08:00",
-   "first_seen": "2026-11-23T20:04+08:00",
-   "region": [
-    "高雄"
-   ],
-   "arrival": [],
-   "stores": [],
-   "resale": true,
-   "channel": "store",
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "43544591f52d05fd",
-   "title": "UX-07 鳳凰尾翼改造組戰鬥陀螺X 售價760元賣貨便+38 或永春捷運站可面交（時間須配合我) 。 多平台販售感謝大家!",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWRnWnBxVjVPSkU4eTI2b2oxUFhzWlA3RllTa1pSM2huN1VYRnVaeURWS3FDMzFLZERXanctemQ1dHBzNF9rMEx5RU9VLW5uTDV1bGRZRTMtSEFNdWpZNXNBZXg2SlZkYVhlX0djVk9IdjlLa2F4OUo5UXpDSFlod1JoZjJINlBsb1ZqbVdZRHpEdw?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T17:57+08:00",
-   "first_seen": "2026-11-23T20:04+08:00",
-   "region": [],
-   "arrival": [
-    "販售"
-   ],
-   "stores": [],
-   "resale": true,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "cafd24d70ae8a44d",
-   "title": "Yu Sammy - 正版陀螺現貨全新未拆封現貨陀螺正版日本代購UX01蒼龍爆刃CX16極限對戰組C...",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zMmkwWXpOT0ZTWmV0SU1tcUZaZ3NVdG1IT3czSVpYc2l0ZkNBU3l2Z1l5RmtjNGhFYTdlSVNtVnQzaFVmTS00bXBwLXZaSHIzMHhhOGJwZG9RUkEwZzN3bDZ3NTVvZXhvdElWbHJscjBLZ3RY?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T17:56+08:00",
-   "first_seen": "2026-11-27T07:03+08:00",
-   "region": [],
-   "arrival": [
-    "現貨"
-   ],
-   "stores": [],
-   "resale": false,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "d8323b1a1cb5352d",
-   "title": "出售此圖商品 意者歡迎詢問 TAKARA TOMY BEYBL イプレードエックス BEYBLADEX X 対象年糖 6才以上 セットレード： セット ベイプレード： 3 UXX ヘ黒ズタザー屋 1000 UX UX SAK-0679-70R 70R ワイバーン産バ・品・8０量 -50B DECK SET UX-21 HELLSNETHER ヘ",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3R2ZXhhZ0l4OVdwRzdwVDZrWTkzR29jRE9rejM3ZU5jWmZQV29hOU5iRGRyWjFhV0JsYkNIbzMtOTVlLTFZSzl2VTVuMi1lTTBqaDdRbFZTanUzNzFIaU5MVEx5MTVkM0FGZGFka0htdDd0cG5GSUdxYUQ4M1d1RHRTSV9KU3VJSkFELWJMQk8?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T16:54+08:00",
-   "first_seen": "2026-11-23T20:04+08:00",
-   "region": [],
-   "arrival": [],
-   "stores": [
-    "TAKARA"
-   ],
-   "resale": true,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 1
-  },
-  {
-   "id": "1421b02cf0ad63ea",
-   "title": "五盒加戰鬥盒 福音二盒 ux21一盒 天馬一盒 Bx-36一盒 三千帶走 台南可面 店到店加60 售出",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4aEJLLXBSN0hVZ2NmMWtjOUJ2MFNVcldYU3hmZF9kd2QtNGNwT3dLZzZ3bXRaS2dDdUlrZFFiNm5nMmVGVG1uNjR1c1BTcFVIdVJzVktqdkwwbUxNb2tXdFEwOGl5Q1pwNlBCeDdqZjdESUNnaE0yX1A1TQ?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T16:39+08:00",
-   "first_seen": "2026-11-24T07:56+08:00",
-   "region": [
-    "台南"
-   ],
-   "arrival": [],
-   "stores": [],
-   "resale": false,
-   "channel": "store",
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "b36b1dcbe5fb7007",
-   "title": "賣貨便售 CX-03$450 ΛΡΝΘΚΡΟΝ 対象生齢 6才以上 พอ",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTnFfaEJHeWZuaVkxd0lBV3Q5dWdMczRoeTJyYl9CbzlLNWJ3NEpYd0NxdzhnLXQ5UE9TTC1FS04tWG5mb0djQ0pWV0lzQXFKV3lYMmZVaGxKamFpSElQLU54MmpkMEhfOW16NjZfX21wZzJlSEVuX0w2WVVRMkxVWW5XMGl0QVZiMVY3MGd5ODVLdw?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T16:31+08:00",
-   "first_seen": "2026-11-23T20:04+08:00",
-   "region": [],
-   "arrival": [],
-   "stores": [],
-   "resale": true,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 0
-  },
-  {
-   "id": "756872a1f61f4068",
-   "title": "#競標 #38.66 #超稀有 極致頂重鯊魚 模具內A8外A6 很平衡固鎖又吃得緊 CX-20黃鯊魚上蓋「 僅上蓋」 競標商品： 皇鯊魚上蓋（全新僅拆撿未下場過） 重量 / 38.66以我秤為主 +-0.04 影片在一樓 競標時間： 11/25（三）晚23:00結標 （依我時間為主） 防尾刀機制： 結標前 5",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QdmIzeEYzWG0xOU1NNll2eG5FZ0c2Y3MyMERqTWhnaTNVTlQwZmg3NXZzTlpvcVpvcWx4YkFQNzF0VlRScTBLbG1UTEFfZTZLNGVNTGp5Nml6NkJMRFFaOTJiRmk0ZFRPLXFnR19NVXExSDlqUTlwQVFYdw?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T16:14+08:00",
-   "first_seen": "2026-11-25T21:33+08:00",
-   "region": [],
-   "arrival": [],
-   "stores": [],
-   "resale": true,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 0
-  },
-  {
-   "id": "ac45f2384853593e",
-   "title": "售CX-20現貨 3200/盒 此價格為含運價 匯款後寄出",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9nSEpPaldaQjAyelRzSnBpbElmUTJRemdIY0lnclo0OFBnZE1qRGRlWG1nTlJJN1RUTG9SaXVaZ20zRVdTd2Q2alVILW5odlpqdTNMLWdRTUZtTTBxclY4c0RGZURWellyMm5iTFEySGVOanVrWjlObEE2Yw?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T15:36+08:00",
-   "first_seen": "2026-11-27T07:03+08:00",
-   "region": [],
-   "arrival": [
-    "現貨"
-   ],
-   "stores": [],
-   "resale": true,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "5248bf0ea49956c6",
-   "title": "戰鬥陀螺即日起不定時擺出～ 我們會(A)戰鬥陀螺+（B)綁定商品 可以直接門市看有什麼現貨💖 ⚠️沒有「溢價」販售～ 都是「原售價」綁定組合販售喔！！ 地址：新北市板橋區雨農路28號B1",
-   "url": "https://news.google.com/rss/articles/CBMijwdBVV95cUxNc1VQdTZ4MkZYQ3NDc3B5NGUzUUNXYWtPOVVKV0RjSWFlR1F0d2lXOUV5ZHc0cnhvS1UtWG5JRjFCZU5kbXA1RUFCRC01dGdBUlYwVmloNnFrNWpzelZnVDVaeW9OVFI0X1p6bVl0WkZybXRKbTh2ZUNFU19ZVjB0Yzl3MFoxUzF4S2M4YzJ1V0NtVGVLeC1GQjZLTGYtTU1NY0o0OHZQN3M3M3BpUU1oMFp1OUc4Qk0wd0VpX2hSejVmY0FGX2JpdHFKcmJHejR2RTgyM0Y1aW5wVTVVbG1NOUUzTFB0TDJRd1FQTzMxek1FR3RndmZneWZFZXRmalh1amxjWUJaclhJTGsteUJHQXpQSF95YUVPS1RzS0xfUzJDbHBNeDI3MEYwTkNuem9VYWJERFlGenFfa2V1bEhsSVZ6MmlpSHJSZTJYam5SZDhzUTJyVEM5WVdPbzM5d3ZsdUNrRFRGYlY2U041Y2R1WTRQZzNwVEEzWFFQTjg3aktocVEwU3JXMHBqSGxNQzZDNzkzbEEtTV9sRXRlZk1jdE9ocjB3MGRSNWNBZ3I5WnFBci1CdE1jX2R2dFJPR0tDUGNiQVpRY2ZMLS1LaUltUTVZN2pVdWdGWWxHWllSTlhKMEJNcjFhUTlKaUJzbS1LcWp3S3Q5Nkh1N1l2YXlybnIwSzNETFVOVGZvRG1aY0tfZjBSNngyUWxsdFFwSl9EMXMzV1VpUVM3TzBYXzBVTTJId1owYV9KS0tsdDdTQmItMWItTDdldjg4d0ptc1l4TE1LOG5zeFg1V1JYVHhIaE5FU1dfRFdaUUZWd1lRbS1TcGQwbURFRmpfeWx3ZnBDclduRzdURXh0ajRPU1ZvMTFaNFNBZ0NWczhhNFFZNklUamt1QTU2UkNpUFFCN2I4cjVqdHFkVmZGaUdSZmh5eFdVc25IOEpiUUgzVEZ0blpZOEVJZXlCNFlwYVV4RzFhTmZNckp5WGd3VE53azN2R0NvZ0hQTGxEeldTSVN1T2tQS2xKek5GczhHYzBtV282cjlFZXEyWmFRMjJldVNmVEhrNkV0aGcwX3h0TjhkOXJxRXAzTjJCWDNZczlHLThpbFgwNFNXUXpsNUNWVWFnenZFeVk1bER4dXFYQ2tjT3ozRXJ2UmVSV2tNVGRiMldhVk1HeURqeUNWdmpFcm5sRjhGRFp4Y3YzWlNOTENYNA?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T15:29+08:00",
-   "first_seen": "2026-11-26T12:27+08:00",
-   "region": [
-    "新北"
-   ],
-   "arrival": [
-    "現貨",
-    "販售"
-   ],
-   "stores": [],
-   "resale": false,
-   "channel": "store",
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 4,
-   "also": [
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMi6AZBVV95cUxOa0FwNFk1QXRnTU9oamdUejMwR04wOVNfVTljU0dpQTB0dE84T3JEZDBiQkJpTzdFR0RpYjBwV0xEcVJYQVRFWmRSWXlVWlNkbEdmRGREZVRFTDU0MTcyQU4zM3IxUEVrOVgyYUROOGhFcHJXZXVXcFZhcUVxdG8wN19vYS1hZkxlTjhkdDR1ZnN5dkNsQUdrR1dSWDM3bVhYdmVqNXUxOTJyaEh0RXkzODBJamJfUWtQZmFfd2Zwd01qdTRObThPNFpPVVNpU0tiR0VZVkhwLTJqUmNMNjVLSXIxbmc4SWZXV1dlMUlLRXUzOGpGQXBxdHh1eks3eFNVWENtajRCZTRlQXFyZkdwd3g2Rlg4TFZZUzNtV211eVh4Ulc4M3JzWllMc29NUjNSZGNwazFCY0ZqM1VxelJod1hTSlc4VWlOQ08wa3llVnVRVzk3MjlBVjVmOHpjeXotNzlKTl9JeXlYbWYwNHp2akZOdFVNSmNRZ3FULTJtYndSaF9CX2dnd1JDV1Q1VFlDcDJRMDZsT0syMHFhQ3VocXNqVm9wQVVnUkUxbVRaSkRHa05SaE54dEhxb21VX00wMDR5emNmUTM2T19saEJsVGY1T0xkdEhuSV9kc1EwUXZJREIzX3hzYXkwUmJTUHo5ZS1rTnd6bFZ4aXVZNkZvVVB0eE1POWJQVGRIVVdGMkJfLXV0ckZvcnNGX1RGTEJhTGEyZEVBVEV1TlBDQUtYd25LM1BFTm9YcGdZSDI3TFVEM0lYdzFaVFlqZlNEcUZUdG9xMDNobk4tdEhsQVJyQnFaUzE1MXRNZDVDVXpVeDljZ0syU2JpbHJqcjVjd3pPeHFPR2RmeE9VV3M5RUlabmFuOGZzZDloNU1VSUNWQlJZMy1NSXJnTktMMHJIeWR3am55OWNVNFk5V1YweWdCaURueWZXaWwyNGYxYlRVcklrWkdaTG1DQ2Y0SW1MWVdDUDBlejJmN0ZlUFFQblVzR3AzX3lfSXhVcjM5cWpFXzBSbEthZ0lxOWJoVm9Pb2F6aFpMdFhYSTNIZk1QTEdXUWFaNWpmdUVrRGkyOEZUdkhxV1NONzFaT0VweFZHOWtEbmtITlZxZk5UUEw0b0RDNnY3TExlUFFBTEJfcUdjUGFsdF9MNXU2MQ?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "34db9dc82c53c18a",
-   "title": "預售CX-20 BX-54 晚上才到台灣CX-20 亞版一盒$2000;有5(一盒自留) BX-54 亞版一顆$700;有7 台中海線自取(大甲梧棲)其他地方可論不保留先來先拿收>私詐騙太多不點任何連結",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORXdicUdaSjhjRWRnYnhBUEd2MWtrdHp2RVY3V2V0N0FQelJTTkdRSDRCWDliaWh4SWJKdWtPdnRRcUR0TnJ5X1hnYWFRSFVwa3BXejhkQkdIbk96Y1hrQzdqa2Z2MXdGUjVMdkw3bXV4MFRpV2pXNWRqX241STBBWWxyZkFCWVI4Rlg4Z1JjdWg3WW8?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T15:25+08:00",
-   "first_seen": "2026-11-23T20:04+08:00",
-   "region": [
-    "台中"
-   ],
-   "arrival": [],
-   "stores": [],
-   "resale": true,
-   "channel": "online",
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "bc987e9dc325b899",
-   "title": "售 全新未拆 UX-18×2、UX-14、UX-03 永康自取 4盒(暫不拆) 2000 可匯款店到店 無賣貨便",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQktMb2Q0UlZkbi11Vm9tSjc2WEJUSFRqVWRmdkd5U01LXy1PSkxXQURtVllKMXI3MHVDZDlhUE1MOXFlNkVBdjluempadTdvSjEyUWUybFBHM1BpTVpadm5fb21CeXNvbVJPbVVBMEpNVDJmWXVPRVNLaFQ5U21oei1zTThCRE9meV9aX3JMMnB2czg?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T14:47+08:00",
-   "first_seen": "2026-11-23T20:04+08:00",
-   "region": [
-    "台南"
-   ],
-   "arrival": [],
-   "stores": [],
-   "resale": true,
-   "channel": "store",
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "bbe37379c82cfb32",
-   "title": "廣告 戰鬥陀螺零件現貨販售！！！ 地址：花蓮市中正路145號",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1iU3BoWk5ILVotS0VUWjQ2SnllSlRxbGhBNjN5SHJQT05mSmFmNjdDVVNIZ3FrVURUUXVoRFJ5MEREb2t4NFJoUDQ1Q2tZSWU3ekJ3dkVMTTR5MDVqTmQ2Ym5wQVJYQ3htYlJOWFo1OE05ODZ5MExwc2QwM1E?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T14:29+08:00",
-   "first_seen": "2026-11-23T20:04+08:00",
-   "region": [
-    "花蓮"
-   ],
-   "arrival": [
-    "現貨",
-    "販售"
-   ],
-   "stores": [],
-   "resale": false,
-   "channel": "store",
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 4
-  },
-  {
-   "id": "3fc0bb8572bae3f4",
-   "title": "\\\\ 售只台中面// ・CX-14 騎士堡壘/ 亞版未拆$500 ・CX-12 鳳凰閃焰/ 日版未拆$400 ・UX-16 時鐘 / 日版未拆$500 ・UX-00 A賞野牛/ 日版未拆$1300 **＊全收2500** 面交位置711新墩興店(東興路二段98號) 謝～",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTWFnc3hFQ3dfa1R3dWxGU1ZoNzdIQTBpbWRPUjcyZUtGNlFGZkxtcENWZzJWdXVqSEEzMFEwX2kyc1M5MUFwX3FZWmdMYjlaZW5yUFpRbEtEcVppVjhjRkliZGdjRUFEQlBvZGZrdlRfekVpUkF6YUNXaHN6ZkNiV014NGltOTJTX2U3UUtNbkZMdw?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T14:20+08:00",
-   "first_seen": "2026-11-23T20:04+08:00",
-   "region": [
-    "台中"
-   ],
-   "arrival": [],
-   "stores": [],
-   "resale": true,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "e49e9490e45f040d",
-   "title": "UX-00榮耀武神金屬藍塗層BX-53 戰鬥盤魔導幻劍V2整條+暴龍咆哮上蓋+衝擊龍神上蓋+惡魔勇氣上蓋以上全新，售價3850元（意者匯款後可郵寄免運，新北樹林區可面交）",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVlYyMERtdjFfTmJ5SUVHcS1jUG52a0ZIYzNQWWxXTXFORFFRcC1VRXJDTDBJX1RVeDJQZTVrdFdCX19JYWhBRFM5el9nS01iUTR4eUc3SVMtbjlrRS1PYWQ1dnFPLWlRVnlYbDV0cnJFdDhSOWFQbXVvc2FzTF9wMGNNSDdvQXNSa1cxZTdkeXB2dw?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T14:20+08:00",
-   "first_seen": "2026-11-23T20:04+08:00",
-   "region": [
-    "新北"
-   ],
-   "arrival": [],
-   "stores": [],
-   "resale": true,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "9590806cc316a8d6",
-   "title": "現貨日版陀螺",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObEVqMzkzUnl4eHBiNmt6NlFORlY5emktWWowS3JWUW9Zc0NNMXdwUlBOVzEyc1Ewa2ZNRXYwT0V2Vi1URXZXQnJmRUNwWnVBMWFLaUhpMWFYa05xM1dRYldVWG01Y3JtVEh3OHJvdTNvU1lKRTNUalNCQVdOTGJLSm94TG9CUFFrenhtRWtSbm94Z2c?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T14:20+08:00",
-   "first_seen": "2026-11-23T20:04+08:00",
-   "region": [],
-   "arrival": [
-    "現貨"
-   ],
-   "stores": [],
-   "resale": false,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "d4e2d8bfab5f346b",
-   "title": "📍 桃園展演中心（一樓）童藝基地\n\n🔥 夢基地盃第十三屆 熱血開戰！ 🔥\n\n🏆 攻擊盃｜公開組｜兒童組\n🎁 CX-20改造套裝、BX-53、54等豪華獎品等你帶回家！\n\n🩷 夢基地攻擊盃｜公開組\n\n⚔️ 11/26（四）20:00報到・20:30開賽\n\n🔥 特殊規則\n✅ 正版陀螺皆可使用（美版、日版、應募、一番賞等）\n✅ 只能使用有鎖血環的軸心\n❌ 禁用神杖、重盾V2、女武神\n\n🏆 現場隨即加開賽後賽！\n\n📝 攻擊賽報名連結：\nhttps://forms.gle/8WanJybMwBZ1475n9\n\n🔵 第十三屆｜公開組\n\n⚔️ 11/27（五）20:00報到・20:30開賽\n📝 公開組報名連結：\nhttps://forms.gle/7nE3TEML21MMrAdk8\n\n🟣 第十三屆｜兒童組\n\n⚔️ 11/28（六）14:00報到・14:30開賽\n📝 兒童組（六）報名連結：\nhttps://forms.gle/wFopPtoaMax8JsZf9\n\n🟢 第十三屆｜兒童組\n⚔️11/29（日）14:00報到・14:30開賽\n📝 兒童組（日）報名連結：\nhttps://forms.gle/JkPFThVAc8XkLzYs9\n\n━━━━━━━━━━━━━━\n\n📲 報名諮詢請加入官方LINE：@019wmswy\n\n🏆 四場精彩賽事，四次熱血對決！\n\n🔥 揪上戰友，帶上最強陀螺！\n\n🏆 夢基地第十三屆，等你來戰！",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRzl6YjlZRGNqb3RFTll3U3RVNk44Q1NFLThkd3c2b05iQ2FLTHQxZTZlQkZvYTE3bGZ1VjNOaXdXbTNMblM2N3pHc29kY1lUaVBkaFpSX09ITjA4eEtVTkYtREd5N3BTcGs2Q2VxVlgwNWkwTzUzSERsMm9NOEVjWjJDZDVVOF9tbnhsZm1TOE8?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T14:19+08:00",
-   "first_seen": "2026-12-01T07:35+08:00",
-   "region": [
-    "桃園"
-   ],
-   "arrival": [],
-   "stores": [],
-   "resale": false,
-   "channel": "both",
-   "sale_dates": [],
-   "event": true,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "32e2fff16654da20",
-   "title": "BX-52 現貨\n1000元 賣貨便免運\n\n（需看取件率）\n\n台北內湖可面交",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xcFdiMEN6TkNOODVQS1V3dzBTSG5WS1E2ZDROTktLZmk5aHdhNG00MEZGdndudjNyQW1FMnJZZHZWOGhJYmFrMzNNS3VydmdCZDNxbVNyTDlxTHBEbXRSeE9ydU9VbmVnQWpYeVRTYmM1ZTBRU3MwQlUtSQ?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T14:17+08:00",
-   "first_seen": "2026-11-28T12:46+08:00",
-   "region": [
-    "台北"
-   ],
-   "arrival": [
-    "現貨"
-   ],
-   "stores": [],
-   "resale": true,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 4,
-   "also": [
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4SVVTRmhFLUNLZjlfb0V0aUM0dDhiZlpuaEppVVJJZWpYQkFrWUpXcmgwZWZfVmJ6Zm4zQ0RWYlZxczRacXlMUzZHUm5Sdm40LXA0OXVOajlwSk41aDJZMDdsS1JZcS13NVEyLVQtU2JsNERiR2RzdFFDYw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "1db88699b4e13408",
-   "title": "現貨日版陀螺 全新未拆日版，現貨在台灣！ UX20:750/1 UX19:700/1 BX54:1000/1 尾款賣貨便+38 新竹可以面交！ 帶量私訊，大量可談！！ 歡迎玩具店、台主長期合作！",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xZVFONU1DZ3hvVzkyYU5ibXdYUnBBcUtvdGYwMTZaYkN0TmNCeDhuc0Y2UUhfazRXZzlNY3JjSkFpN0U3Vjg1NGlvQW02LURvMkVrTVpxa3dWZnljbTVfSTk1alFHYXdzRlBDT3FGd3JhbGZDTjZWQWY4NA?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T14:06+08:00",
-   "first_seen": "2026-11-25T04:18+08:00",
-   "region": [
-    "新竹"
-   ],
-   "arrival": [
-    "現貨"
-   ],
-   "stores": [],
-   "resale": true,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 4
-  },
-  {
-   "id": "ded705ed4c5a06a5",
-   "title": "收購 CX-01 UX-15 UX-03*2 BX-49 UX-19 有貨私（全新） 雙北、基隆面交",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QRlpYQ1hYM3dxQXloeUl2RER3bkpNODJqNVZRck5FcGFNOV9yUTZBQTlwNEpGYTl3T1pBazE0TU5jVjhPQ3dXZHFuMWF3MFU0LU1DMDRmM3hLZ013VkszOUJtbjVhOHhZYkpsT2xBMW0zb2ZXSklLdlFqaw?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T14:01+08:00",
-   "first_seen": "2026-11-23T20:04+08:00",
-   "region": [
-    "基隆"
-   ],
-   "arrival": [
-    "有貨"
-   ],
-   "stores": [],
-   "resale": true,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 4,
-   "also": [
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ldzFoZllfTWR5VGV2ajFQZjRaUjdyZXZuMXc3QjBKVTRrblBOWlI2d1pKT0ozZ01PODVLa1hTNVo1U04wMjBQdXR2VmF4MUpCajc4dkV1UkotSjVIeEREaXMtVjZJNGhSLW5CeGdGcnRaR3VaMWQ1X1hjaw?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5HeWxkanlRbVpPWlpCN19LTFF3MUlUdVBxUTluSWNfbm9zaFJ0dUUxYXdQdUdPWExPZUd6YzJrX3YtRHNUVnpFakNRSDItU0FhMkVuTk1wMGRVODdXLS1uOWtvTEtkOHY4cGlHZUc4cFg1VmV5UFlrN1JWdw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "60d6db5c1359b1a8",
-   "title": "@All 新品盃 📍 桃園展演中心（一樓）童藝基地 🔥 夢基地盃第十三屆 熱血開戰！ 🔥 🏆 攻擊盃｜公開組｜兒童組 🎁 CX-20改造套裝、BX-53、54等豪華獎品等你帶回家！ 🩷 夢基地攻擊盃｜公開組 ⚔️ 11/26（四）20:00報到・20:30開賽 🔥 特殊規則 ✅ 正版陀螺皆可使用（美版",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGSkxfblVkY01PdU1Rdm12dVd0QVY0UkF1YzlhbzJ0R0RiOFFmdTZrYnhuTmZxRW9wZ3dhYnNZamEtZ3RwWG5YZlFXWl92VnZKM2oxOVJDQW5YTGVlYmpVdEljcEpFVkhGWHVOejNiTV80TW12Y0owVjd4Zw?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T14:01+08:00",
-   "first_seen": "2026-12-01T20:17+08:00",
-   "region": [
-    "桃園"
-   ],
-   "arrival": [],
-   "stores": [],
-   "resale": false,
-   "channel": null,
-   "sale_dates": [],
-   "event": true,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "e44eadf373cf0e1b",
-   "title": "售全新未拆亞洲版含QR BX-23鳳凰飛翼 $650 UX-20女武神 $750 UX-00藍武神 $2300 台中豐原可自取 其餘賣貨便",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NY3RlOWNfOC1JOW5vRmVreVR1QkhUSmdtX1VZSFIwNzZYTkFzVGNWUFBidXdrQ09Lc1NVWFJ2NHJfRzIyb1hrMmlIZ0gwWjhzcW5Kd3RQMUJVLUIwLW04dHM1VktiaW1FRzNRNHU2YVhHRHNpX2tLeVFpcw?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T13:47+08:00",
-   "first_seen": "2026-11-23T20:04+08:00",
-   "region": [
-    "台中"
-   ],
-   "arrival": [],
-   "stores": [],
-   "resale": true,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "129f671df1c6ac89",
-   "title": "今日（23/11）陀螺到貨- 訂咗貨嘅客人，可以取貨啦！👏 *另有現貨可發展售！ #bx54 #cx20 #bx34",
-   "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxNZVNkN3lkR1VGcVBvRjlKcVBTNmpKSmJTNktqMGRzMEd1dkk5MVBPWnVWRVgtVy0yZlJNX1ppX21namxuOVh2WDhPMTZ4Y3dQMFo2aGExYzdZR1lqZmRKaER6YThSSFNqeldEYVFhdFc0aVhxZ1lMTFV5TEdjU0RwaE83cFg1X2xYa09iNW1vMVJGMnVFemE1WEtNN1UtUjFKekF5NG45ZFVQYWhtdTl3V2xvX3FxSXlmTVhFZDM5bFBndTFiNVAySGdOS292YUd1SnY5Z1Zkbnh0OFVqSUZFYi1GdGFxeEtxY2t5dURHWXZ4QmY5OFRBMTU1Nkx3Yi10RXgtbDdNRk04LVFCaXdERVAxYnItbF9MSDRvNklYOHFFMFlkYzdObWJIUWhjbHI0UVBqQ1ZLc3dabmVnWFZOSlZfQlVsUktJNV8ybnpfcDFveExndUR2Xy1VUEItMkM4YkxjQ1VHZ2NwUGNfeTBPckdubUFDSWZnbDIzWGpKY2dNZ3dkd1hJTWpSSUh1X1dQWDE0R2RzN29BemhkdEFOLTdCZTNadjExazZPZmNaTkdFelVpSEZ1cA?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T13:28+08:00",
-   "first_seen": "2026-11-24T07:56+08:00",
-   "region": [],
-   "arrival": [
-    "到貨",
-    "現貨"
-   ],
-   "stores": [],
-   "resale": false,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "8b00ed0b5f815d86",
-   "title": "賣 陀螺 亞洲QR BX-23 鳳凰飛翼$650 亞洲QR CX-07 天馬爆擊 $600 日QR UX-02 惡魔戰錘 650 日 二次膠UX-14天蠍長矛 $500 拆擺 韓BX-02 惡魔戰錘350 盒子內袋都在 未拆BX-07港陀螺盤250 賣貨便or高雄前鎮面 詐騙勿擾 取貨低X 出貨給明細 當天下單當天寄",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1mNEhQZXQyVmhHLVBPQW9iNTItcXVJYTFiaFdxVjhCWnJDT3RhS0xGMWZsbGNVZl9kVVpJLXFsaUUwcEVEa3R4ZUVpVzYwdHNnb1pIMTkxdElSZjhYMUxqaHd3SW5jckQ4bTFzTE1oSXJSeUR6RzQ2bkVUTQ?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T13:28+08:00",
-   "first_seen": "2026-11-25T04:18+08:00",
-   "region": [
-    "高雄"
-   ],
-   "arrival": [],
-   "stores": [],
-   "resale": true,
-   "channel": "online",
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "e5a2281d6e1b4829",
-   "title": "「出售」 UX-17 $650 BX-49 $550 UX-03 $550 CX-19 $450 BX-50 $450 BX-06 $250 交易方式：賣貨便+10、南投市面交。 以上多收優先，他團同步，要的私訊。",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00c1VZTzNsVnNUZHkzbGh6LWFOcUg1dEgwR0trNjl5TFppNDlwVDFQWWhZZDhmckJnS0JyMmRDZmtyMFNaZUVZOFB5UjdpSVJmQnpfTDdkWnZqR281dE1wemZTWTllaUFtNFdMTUsyXzc2dFdfX3duSjBVaw?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T13:17+08:00",
-   "first_seen": "2026-11-23T20:04+08:00",
-   "region": [
-    "南投"
-   ],
-   "arrival": [],
-   "stores": [],
-   "resale": true,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "c0740f3cc80ec10c",
-   "title": "賣\n現貨 cx00福音戰士 台版 1400\n\nux03亞版 600\n\n3D列印戰鬥盒230\n\nd賞收納盒100\n\nb賞野牛發射器700\n\nBBLD 橘色 綠色 粉色 藍色（全新陀螺+發射器）\n\n需預訂 價格3xxx\n\n預購商品大約1-2週到貨\n\n賣貨便+38",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfS1cxNWxrNWJyZGY5eGdNOXk0RTVZb0M4aVQxRVlFR2NfbmhxRGpRSFB1MzE3ZGRXekJ6QW1ZbGhUNUpUZmwzNjZjTGZTeXZsRkNkeVRnd3FSSUs2M0V4LXhGTWJQZnZ0ZllHaWFJanhoN2NWeEZVYkJlZw?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T13:13+08:00",
-   "first_seen": "2026-11-29T05:24+08:00",
-   "region": [],
-   "arrival": [
-    "到貨",
-    "現貨",
-    "預購"
-   ],
-   "stores": [],
-   "resale": true,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "dcb1525429ffda47",
-   "title": "出售BX-09日通行證+UX-03+BX-48-02+藍鳳凰上蓋+BXG-41都全新 全收3300 BX-09日版通行證+藍鳳凰上蓋 全新未下場 BXG-41+UX-03神杖 BX-48-02小藍鯊 確認款 全收 3300",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Oa3JSTmlhTGptRFhsb2loTHZHem02dUo5cWNqYWZ2dlNZcklwVkdpRjM4czlzSzBldFlIVXI0RV9wRjh6VkQxaENXX3BzcmVpZXRpVzJMa212bkkzZklNU1RrcmtVNmdZdkRQeWp4ZTFRYjVsYjN3a3lMQQ?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T13:12+08:00",
-   "first_seen": "2026-11-23T20:04+08:00",
-   "region": [],
-   "arrival": [],
-   "stores": [],
-   "resale": true,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 0
-  },
-  {
-   "id": "5fd138ac1a606c2c",
-   "title": "🔥【出售｜BX-53 戰鬥陀螺 X 全能套裝】🔥",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPczNNWGlLZEZDMmN3WlMwcEtuT0VtY3hxU0FyXzkyRXNfekN4eWhtX25POW00NDNNTUpMTktSRm5FRU5NaVFTdUhuQVhKeVlwaUM3ejJZLXZSd0Y0alVPQVF3c1N1b1dhTjYwX29Zemx1LTA1Zy1rX2NySVk3R3h2bTBmLTl1RFpYNUc5R3NvLUQ?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T13:12+08:00",
-   "first_seen": "2026-11-24T07:56+08:00",
-   "region": [],
-   "arrival": [],
-   "stores": [],
-   "resale": true,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 0
-  },
-  {
-   "id": "8a798ac825922fcb",
-   "title": "🔥【出售】BEYBLADE X 天國之輪 02 🔥600\n🔥【出售｜BX-35-05 藍鳳凰】🔥\n850\n\n合售1400 可含運\n\n💙 稀有藍鳳凰登場！帥氣配色，收藏與實戰兼具！\n\n⚔️ BX-35-05 鳳凰飛翼（藍色限定配色）\n\n🏆 搭載超人氣 H 軸心（Hexa）！\n\n✨ 商品亮點：\n✅ 稀有藍色鳳凰，外型霸氣吸睛！\n✅ H 軸心攻守兼備，穩定性出色！\n✅ 兼具收藏價值與實戰改裝潛力！\n✅ 喜愛鳳凰系列的玩家不可錯過！\n\n💰 售價：850\n\n🔥 藍鳳凰＋超人氣 H 軸，帥氣與實力一次擁有！\n\n💥 BX-50-02 天國之輪（Heaven Wheel）\n\n📦 商品資訊\n✅ 品牌：TAKARA TOMY\n✅ 型號：BX-50-02\n✅ 版本：台版麗嬰公司貨\n✅ 狀態：全新未使用\n✅ QR Code：未掃描\n✅ 附原盒及原廠包裝\n\n💰 售價：$600\n\n📍 交易方式\n🔹 台南市區可面交\n🔹 7-11 賣貨便（運費另計）\n🔹 可貨到付款\n\n🔥 金屬銀搭配螢光綠配色，造型霸氣！\n🔥 隨機強化組指定款式，不必再賭運氣！\n🔥 適合收藏、對戰或補齊系列！",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZURpQVBYZ3luZGNHdDdUd2NNVTk4S2hOVlItZTFfUUxFb3J1Sk9ZZzFQWFVhVmxqcng3ekxMTy1zaGFxcVNfako2WTRZTUhZVXhHdTFaRVktZUs3UjI3bHVkbUdPR0s0aDNDV3YxY2dBUi1GMVg0aUgwRnJyVnk1QlVUMXVrbnhMbkZmUS1qeEZVdw?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T13:12+08:00",
-   "first_seen": "2026-11-26T12:27+08:00",
-   "region": [
-    "台南"
-   ],
-   "arrival": [],
-   "stores": [
-    "麗嬰",
-    "7-11",
-    "TAKARA"
-   ],
-   "resale": true,
-   "channel": "store",
-   "sale_dates": [],
-   "event": false,
-   "shop": "Funbox",
-   "branch": null,
-   "score": 3
-  },
-  {
-   "id": "0e14e27d5a7c942a",
-   "title": "幫新手朋友收以下商品 ￼ 麻煩有要賣的 可以私訊或留言 謝謝！ 紅空力天馬 UX-03 神杖 UX-19 子彈獅鷲 BX-11簡易握把 須全新未拆，亞版即可 中壢可面 ￼",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oU3ROSGEzdkV5VV92Z3FLQ0FwWGFVM1RnQm1KSFNMWGVQaTRVYXctLW5OV2FXVl8xREJMUTFyYlNsM0VWYjExMHRNMlJ5UzUwb2tKb3dmU0hEcXdsZkI5M0xQMXFiVVJFQm5hSVlPZFloZEgxMHVBNjdnSQ?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T12:58+08:00",
-   "first_seen": "2026-11-23T20:04+08:00",
-   "region": [
-    "桃園"
-   ],
-   "arrival": [],
-   "stores": [],
-   "resale": false,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "2718d9f42b29a3f9",
-   "title": "11/23 店內目前只剩下戰鬥陀螺盤 店內目前只剩下戰鬥陀螺盤 店內目前只剩下戰鬥陀螺盤 CX-16 $1995 BX-37 $2750 有再到貨販售會在粉專發文公告 謝謝🙇🏻‍♀️🙇🏻‍♀️🙇🏻‍♀️",
-   "url": "https://news.google.com/rss/articles/CBMi8wVBVV95cUxQQWluTnhXTkRKQWt4dnJZekRBenRUaTJwZEZiemJJbXV6bjFBYWtVOElPNUtxOVJxcVJjbTNoMncxdE4wWFlKLW14WnlNZC1CNjFvVGVhalhiUDFnZTFzVks3RlNEWm43Qk9tRDVpTnpXdVNHMVNISjFsR21vdGJJVkszOFAzYVBMOVpoUUFNVWlxR0ZnN1dxMXlIMEczNTJOdFB5MVdIMnFvcEpKOFhLaGxfNnNERlNpRGx3N2U3Q2dZM3ZDLUtPYW1ZcUJ0aHE1WVFYX09tb2QwalhsbTNkZGZZXzYtcjhncE9ZT1FEeXZ5QVc4RFo5VnpOZEdhbHFuZGNoX1Z3a1huU0JVOEdDQ2NKUkF1N2dKb2hhRE1HS0JiV1R6bVFLVXR0WlRLN1BlaWtjeVAwS2Y1VzVMVlBEam1kOHNhd19yVE9hMnRFT2t6ODBmS2hERFJUZlZIeGc3MGxOTWMybUZyUWpKUngtU29MLURuX0l2dXp3OUJiWXZJVG1ZZy14a0FUVlhZS21IdTZBamFqYk5jWF95OV9YTVNWZnZ4OGdxQWRhWllHSDl3ZkFXU0lfbl9WVmI3Q0xQbFRGemhFQlp5Q3hyb2kxN0hXeHhkRUpnOFVpVjVqMldGTFJZQXhEbzRFVW5DUnVPZFVzLVNiZ3Uzb0F2VlNzbjItRG9RUlZtTHhESmZCLVc4Nl81TUxiaVUzOU5veEpjTW5mSXl2RnV4Q0dVem1DaGtVWWNzZ2JOMmY1cmhGRDJfWHF4UWRZWWNpMDFNNTF6YTFJS3hna2JySkc3SUYyYXA2djJXS2NzcE53a2d1emtaYVB0VFZPSERWOEJzVVNMSTBkUlpTRVFtdlExUmZCY0dscEpvZUU3YUE5RzYwcHhJeUZuU0xwazlweVhBVTZoZFpmSmVCQVVzTms2QnZ2ajBvRnlZelk4VnRlakdpem52OWtqb1hsV2RObjZZVF9kbTVzV3JhemRjTWlkNmlDRnE0WQ?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T12:54+08:00",
-   "first_seen": "2026-11-25T21:33+08:00",
-   "region": [],
-   "arrival": [
-    "到貨",
-    "販售"
-   ],
-   "stores": [],
-   "resale": false,
-   "channel": "store",
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "a764ced5d4a309f8",
-   "title": "🔥🔥🔥直購文！！！！！ 亞洲版陀螺特賣會，台版可掃QR code皆為全新品一次膠，各式陀螺、各式把手，歡迎下單選購 新竹可自取 🔥現貨全新亞版CX-20 $3500 🔥現貨全新亞版BX-54 $1200 🔥UX-15 鯊魚H標鋼印款 $1499 (有客戶開過38.6g) 🔥UX-15 鯊魚E/G標鋼印",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLdUlUSjZjSlk2ZVFyb3dwaUZZdDJ5S2VRVVpRb3JOX2M5QzNuVV8zUlptdnhpMHlIcDk4Z1dNQ3Q2SGhFbHBaQ21td0k0YWUzVU1jYkJzcXFqdm1ZTUpnX2dtMDJvcEdQWjZXTXoxbEY1QXpfc3JlWUtVcw?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T12:28+08:00",
-   "first_seen": "2026-11-25T04:18+08:00",
-   "region": [
-    "新竹"
-   ],
-   "arrival": [
-    "現貨"
-   ],
-   "stores": [],
-   "resale": true,
-   "channel": "online",
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 4
-  },
-  {
-   "id": "1a9b45de70c1d6d8",
-   "title": "✅售出🌟正版現貨🌟✅ ‼️‼️‼️全新未拆‼️‼️‼️ 【H標】UX-15鮫鯊狂鱗改造組 💰1600元💰 BX-09戰鬥陀螺通行證（台版） 💰1600元💰 ￼UX-20榮耀女武神 💰800元💰（台版剩1組、日版剩2組） BX-34蒼穹龍騎士豪華組❤️ 💰700元💰 UX-17隕星龍騎士 💰700元💰 UX-18隨機",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IU2dVc0ZicUJfTDNHQS1sRzFSUk1zN1VwSmVEZjd4dUFydE93SmFGWjhJYmdObmZNYi1hUFZTWVBGMGFJS2toME9kTkdTNFFocDhIT0ZZR0hVVThyWGxxblBvUTFSYU5RSlNuS0VNMHY2ampCbUw4cVQ4a2p3UQ?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T12:20+08:00",
-   "first_seen": "2026-11-29T18:54+08:00",
-   "region": [],
-   "arrival": [
-    "現貨"
-   ],
-   "stores": [],
-   "resale": false,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "acf1fe0a287e35dc",
-   "title": "⚠️販售 請看清楚內容再購買！！！⚠️ 以下商品沒有標示版本代表有日版也有台版， 會採用隨機出貨，無法挑選版本 【商品內容】 1️⃣台版CX-02魔導至尊（全新未拆，有1） 2️⃣CX-15邪神狂怒（全新未拆，有8） 3️⃣日版BX-00黑色蒼穹龍騎士（全新未拆，有3） 4️⃣日",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5YRC1kRnVMMlRQN3hmN2ZxcUxzaDIzcmlDbDkzQWdQXzlubTFtTnRHcENoVk4teVJSSC1rZDRoWi1xdnRHQzlrenNoSjRNS1ZFd0JDVTljWGlrNjdCOHF6dWxIVVlnR2YzWHRiTEx1cUgyWmc1d29lS3k2Zw?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T11:53+08:00",
-   "first_seen": "2026-11-23T20:04+08:00",
-   "region": [],
-   "arrival": [
-    "販售"
-   ],
-   "stores": [],
-   "resale": false,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "e13cdd2a8d833fe5",
-   "title": "📌📌新款潮流英雄旋轉陀螺藍芽耳機 🏅創意旋轉陀螺設計，按壓即可享受旋轉樂趣10個$2000 🏅藍牙無線耳機，日常聽音樂、使用更方便 🏅精美主題禮盒包裝，送禮、自用都適合 🏅4款英雄造型混搭出貨 🏅​尺寸：18.5x8.5x6cm ‼️預計12月6日到貨，貨到立即寄出",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92U3NudFR3cE5SVy1Wb1lxcVJWQm90Qk1qajd6SG56ejllaEhKNUxVd2VZVTBRQmRhUHp0QXVpT2tSOERKRWRlVWNGN0JZTEM4ZF9zTVdtSjdKMHRiV3hLMnp4ckkyUG1mbkNOZVI1ZHVyeVhiSHhjbEV5TQ?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T11:37+08:00",
-   "first_seen": "2026-11-23T20:04+08:00",
-   "region": [],
-   "arrival": [
-    "到貨"
-   ],
-   "stores": [],
-   "resale": false,
-   "channel": null,
-   "sale_dates": [
-    "2026-12-06"
-   ],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "065d668e8d893a24",
-   "title": "售 BX-52 台版全新未拆封 有QR 650 交易方式：賣貨便+38 匯款店到店+60 雙北週末面交or花蓮面交 賣貨便貨到付款需取貨率100% 搭配以下零件一起收共1200 CX-11帝王威能 上蓋 二手 下場五次內 120 CX-08 03 魔犬幽冥 上蓋 二手 80 CX-08 05 玄冥戰甲（梅毒龜",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pczBkbHJYOTF2Y3Y3dWVnV3VjOHlTUzBjaThXZFRaWHZHWHgwRGJSRS11OGEtYi15YnE3dzZhVGJWcG9JZTVkanJBajJvTmJlOElmZkdOVk1kcXVKZzdHSXc2dDYtcE5qTnJ3dmRLVGJYWjFxcFRVa3lnaw?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T11:29+08:00",
-   "first_seen": "2026-11-24T07:56+08:00",
-   "region": [
-    "花蓮"
-   ],
-   "arrival": [],
-   "stores": [],
-   "resale": true,
-   "channel": "store",
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "ff3109832f01023d",
-   "title": "陀螺公告 目前相關商品皆已售完",
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQcllhMW9iRXhIOFNITTY3dG9qc21ZeG03Y2M5d2FhaG1EdzBDQzdWZEdYdmtiYkZBeHBrWUVoZ0tkVkJDYWxHN2dRWWtISEtfRmxEREJvOVZyM21maWdYbEZCOGNVMFIwcTJqSEhSemduTzJCWGRDMlNxejZQT0hNWWNCRFp1WDhQX0FUWXg1YXNYUkNBVUoyU1BnWlZXanplSmk5RjdvVjItMC0xbmlUNFkwZUlYazJ4ZzQyWV81Z3VyVU9HaXBJWTRyQ0toc1pjRENOWURhWXI5cFVSSDFBajd6MDFCeGNmX2YzWWFBVTZTc0hheURFcV9lZ1hkTXd5c1N0ZHNaOHBsQ013MUNrLWRLemhwQQ?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T11:28+08:00",
-   "first_seen": "2026-11-23T20:04+08:00",
-   "region": [],
-   "arrival": [
-    "售完"
-   ],
-   "stores": [],
-   "resale": false,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
-   "id": "728f7a084aa6ede4",
-   "title": "🔥就在明天‼️‼️11/24（二） 興達姜文陀螺盃賽事正式登場！ 陀螺戰士們準備好了嗎？🏆 這次直接帶來 雙場賽事、雙重挑戰、雙份精彩！ 不管是想挑戰冠軍，還是想把豪華獎品帶回家，這次絕對不能錯過！💥 🔵 第一場｜青馬盃 🥇 冠軍獎品：全新 BX-53 極限衝擊對戰組 💰",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KQno0ektoNzZ1eVlGcjhMMnhhSkJWWWctdzB4cFlYbnlaVzgzUk4tcmdudUJUQ3JfWHVwMlhTWFd3bnR4eEZvcnVDVWRXaFVVWTlSdnMtSjlYekJpNXZFU1liMVZtaGtMT1RpVzhrUnZYZV9RZ0dMdEZ2VXo?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T10:49+08:00",
-   "first_seen": "2026-11-23T20:04+08:00",
-   "region": [],
-   "arrival": [],
-   "stores": [],
-   "resale": false,
-   "channel": null,
-   "sale_dates": [],
-   "event": true,
-   "shop": null,
-   "branch": null,
-   "score": 0
-  },
-  {
-   "id": "597d615666a8fd48",
-   "title": "Jialun Wang. . 注意‼️ 接近原價陀螺的組合來嘍～ （1)UX-20/UX-17/BX-52（三選一）+CX-19+BX-56發射器 $1400含運福利價 （2）UX-20/UX-17/BX-52（三選一）+UX-03+BX-56發射器 $1500含運福利價 全收更優惠可私訊 單組收直接私訊購買 組數不多 請自行斟酌購",
-   "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxOSHhpQ1JvVlVqQk50QzFOVlBrU3lTckRsOVltNW1QTlRhbXJNVDdpdWpLWF8tVXFUdm5ZUFdSSTY4SUVJUzFBb3QzY1RTN2ZVa1RZQWozczV3d2pCLWozaUdIMG9lVV9WR19fQzd3VWVlVEladllieVpJRWxWaFRnWThCSVJlZ0haT3lFeUlhczZ2d0Q0QW12UjYwcWZVMWU4VUdndGc5a0FtVjhRWE1QbmRZN1BqdGFEa2p6eENnd1VPckdPT0I5dS1vYlRlVUlwUDZWUERZVHFsT1lvcWxhS3FPRjZyVEpfMmdraVR6LWJIdTl5ZmZXWGc1TXFUdmdPMUVXcWZEWnlndk41VHNsb0NFTUN6a0NhWmJXa3dWRHRVaDUzOG9lU3FSSlUtamM1Vm85cWNFQld6RWRzTlFaenlCQm9wV0ZnczRUNk5SaEk1bkZwMm1XTUxVZWNpYkhKeFd0cVZ6NWlfXzUyVFhHZGJ1OERYZ3IyWjFlWW80dW5Wb0NLN1BpaldxN1RGQVA0cGtfOEFnWFdXSUpaOWpOVlQzNUtielE4STZDSkxGWHQ0Zkk2TlloaHRIblRUS0gwSTBxSDdxbTU2akpnWGlra2VHVVBxTm1LQUxOMWpDeFN1eXJNT0ctc3E4ZElsMlR5X3VPdWpGbko4ZHhBdEhoQUNB?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T10:42+08:00",
-   "first_seen": "2026-11-23T20:04+08:00",
-   "region": [],
-   "arrival": [],
-   "stores": [],
-   "resale": false,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 0
-  },
-  {
-   "id": "4488122318f19fa1",
-   "title": "🔥【出售｜BX-52 光輝龍騎士】🔥 💰 販售金額：$700 🇯🇵 商品版本：日版（無 QR Code） 📦 商品狀況 ▪️ 僅拆外盒，日本賣家已取走 QR Code。 ▪️ 內袋全新未拆、未秤重。 🚚 交易方式 ▪️ 7-11 賣貨便 ▪️ 北部可面交（須配合賣家時間及地點） ⚠️ 交易須知 ▪️ 賣貨便取貨率過",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyVk0zUk1CYW5NU05veXUwUkJHNG4wYnlVdmFUMTljYUJmZU1UaFpTVEtHX3E2aUpsUnVjSTBtZXFVS0ViWHdPbGpucUl3SkExcVFHalFFMlFRbE9ac2duQXJ2TzE3V2Z1ejBPblBXWXVNYVJEUjEyNjVHYw?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T09:05+08:00",
-   "first_seen": "2026-11-23T20:04+08:00",
-   "region": [],
-   "arrival": [
-    "販售"
-   ],
-   "stores": [
-    "7-11"
-   ],
-   "resale": true,
-   "channel": "store",
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 3,
-   "also": [
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU0lDMTRGa2diR2V3RzFwRkJNb3dmMEF4VHIyUXQ4ZGVNbFExQVFOXzBiM3dVSEpxQzBHc0x6UTZ6WUF1MHVBN0dfaFJ3MDlEa2RIRDE5anZTc2hpZVlfemwtZFAzaE1VRWp6bjJyV1NKd05zaEVhZGFWX2tyRTFGakMtczN3VHZ2Q0dhVE10eWlQcTg?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN2FoSVRha3luaHB1Q3RneS0tOXZkaDRvRTd3OTV4clpvX05xWWFqdE15MXFfWHJuWXgycFZOQ3ZKRzkwMEx5bHlOOV9pemdGVnB1QnQwakJJTDh4dUxFN0tHVGcydm5Fc3ZRSkpWMWlEVW53cEp3Ykp2dVRJMTV2ek1OU2lSWWFqM0tWR0ZNamM?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQjJvaDFPMVpRVzVnMnhqRkF4NEZwaTV6MGlxTVZJTGhfeGwyR2QzM25lX3Vxc29pY3BwcHU3U1ZDZk1LSEkwQnFuWjdTOHFERUNpdHZaejRIY3Z3djRRSjgxWGZ3MUZFMVhYS05SNmxfMDdJSTkzT1hhd091UDJVdWxVRVk2aHl3NEs5eTNYNFI?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9VZHgxTG5LZTZVNFBhSG94T0FBaV8yR0F6RjRDdEtMNmZTQVZqOHZCZW9nNFJPcC1Xa0F4Z0hTS3plM0JuM2JFbjdFSW84Ym9TQWRrWUhESi1PdldvVVNMcDdITXFvVHVRZERVemZwRGx6RGVkMnV3WWxkWQ?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4QUpUVHV0OXEtdjZkZk0tb0RsOXNhTVBWQXZFclhLQlRmWnRlM3l0bWdva2hKXzBwQ1g3cENPTG5lTW5lS2MwRTM3M08tWmdUQnROVFpjT2wxQW1Qay1sZ0JCVkp1bUdIeVdHN2xtRGt0VERfUnN5ZWVMWQ?oc=5"
-    },
-    {
-     "source": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CQWNkWUgwR2xNVjFzcElXVGQ3UDNSYVRYYkplR0NGcFJPNnhDVjNtU2huemdMWWdhQjJlbld1YWVyYnVOLTdMejZveTQ3aDEzQWIwREFiem8tRDZibXdyMFBlNkNhLVQ2ZTU2Sm9HY2xOV25HZ0dMMEprcw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "05416192df778fbd",
-   "title": "桃園出售 UX-17 *1全新未拆 UX-03 *2僅拆檢 未使用 UX-21 全新未拆 CX-11 全新未拆",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83SUpjeDJ6RV9MRlVWZ1NJV1Vva3hHTzd2ZHktd1YtWU05MWc0cG1pTmdCcWlvaE9EaC1tWV9fU0FRbVFuTnZzTjNEVGxLd2dIcVU1M2Ewd1B5elZKR1pDQ0p0c3RDZk5xTklVRnpDcXgwRWpPVE9zeGhIOA?oc=5",
-   "summary": "",
-   "source": "Facebook",
-   "social": true,
-   "date": "2026-11-23T09:05+08:00",
-   "first_seen": "2026-11-23T20:04+08:00",
-   "region": [
-    "桃園"
-   ],
-   "arrival": [],
-   "stores": [],
-   "resale": true,
-   "channel": null,
-   "sale_dates": [],
-   "event": false,
-   "shop": null,
-   "branch": null,
-   "score": 2
-  },
-  {
    "id": "4f3c37eb21c8f611",
    "title": "《戰鬥陀螺X》CX-00黑金魔龍12/26開賣！價格500元、附限定道具卡",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4dzFhb1g4WnhJLVJwLWtUa0xuZHlyMTZ4cmNEODNTbnV3THIwQnUzek43UW1lR2VySXc0QjhuWlNQZG9aSDk1YmJRN05sQnhVekHSAVJBVV95cUxQeHcxYW9YOFp4SS1ScC1rVGtMbmR5cjE2eHJjRDgzU251d0xyMEJ1M3pON1FtZUdlckl3NEI4blpTUGRvWkg5NWJiUTdObEJ4VXpB?oc=5",
@@ -59442,10 +58683,22 @@
  ],
  "stock": [
   {
+   "title": "BEYBLADE X 戰鬥陀螺 BX-10 極限衝擊戰鬥盤",
+   "url": "https://shop.funbox.com.tw/products/bb91059",
+   "price": 850.0,
+   "qty": 15,
+   "in_stock": true,
+   "sell_from": null,
+   "shop": "Funbox",
+   "upcoming": false,
+   "first_seen": "2026-12-22T15:04+08:00",
+   "restocked_at": "2026-12-23T22:24+08:00"
+  },
+  {
    "title": "BEYBLADE X 戰鬥陀螺 CX-16 極限衝擊對戰組C",
    "url": "https://shop.funbox.com.tw/products/bb09728",
    "price": 1995.0,
-   "qty": 43,
+   "qty": 39,
    "in_stock": true,
    "sell_from": null,
    "shop": "Funbox",
@@ -59479,7 +58732,7 @@
    "title": "【APP兌換】交換票券_戰鬥陀螺 CX-00 龍神勇氣G4-70I 金屬塗裝：水藍",
    "url": "https://shop.funbox.com.tw/products/bbpr08914",
    "price": null,
-   "qty": 183,
+   "qty": 68,
    "in_stock": true,
    "sell_from": null,
    "shop": "Funbox",
@@ -59491,7 +58744,7 @@
    "title": "BEYBLADE X 戰鬥陀螺 BX-37 雙重極限衝擊戰鬥盤 豪華組",
    "url": "https://shop.funbox.com.tw/products/bb93948",
    "price": 2750.0,
-   "qty": 28,
+   "qty": 27,
    "in_stock": true,
    "sell_from": null,
    "shop": "Funbox",
@@ -59564,18 +58817,6 @@
    "upcoming": false,
    "first_seen": "2026-10-17T00:37+08:00",
    "restocked_at": null
-  },
-  {
-   "title": "BEYBLADE X 戰鬥陀螺 BX-10 極限衝擊戰鬥盤",
-   "url": "https://shop.funbox.com.tw/products/bb91059",
-   "price": 850.0,
-   "qty": 0,
-   "in_stock": false,
-   "sell_from": null,
-   "shop": "Funbox",
-   "upcoming": false,
-   "first_seen": "2026-12-22T15:04+08:00",
-   "restocked_at": "2026-12-22T15:04+08:00"
   },
   {
    "title": "12月新品【BEYBLADE X】戰鬥陀螺X UX-00【App・活動限定】隕星龍騎士 Meteor Dragoon 3-70J 金屬塗裝：橘色（圖鑑）",
