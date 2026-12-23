@@ -1,6 +1,6 @@
 # 戰鬥陀螺到貨情報（全台）
 
-更新時間：2026-12-23T22:24+08:00　今日新增 50 筆
+更新時間：2026-12-24T04:06+08:00　今日新增 0 筆
 
 ## 📍 基隆
 
@@ -8600,70 +8600,6 @@ BX-54凱旋極神 0-70LP 1:550
 - 2026-11-26 [售陀螺 CX-20全新未拆封（有1個） 價格💰3000元 BX-54全新未拆封（有7個） 價格💰800元 正版亞洲版，有qr碼 羅東宜蘭面交 售出不退](https://news.google.com/rss/articles/CBMif0FVX3lxTE1zMTliUUE2RFZzNDhGeXAtQjVBN0JheG5IbzEya3VPX0hLZGJpVFlObE5WNVozWDhPb2VWbDZxcDd2RVB6NW0zbkFJVm5NTG5IMFhZNWxtYkdFemgxWlMxX1c1X2otYU1CMXhsb3RjRUJKLXJBeTB6TURKVXNoRE0?oc=5) — Facebook 
 - 2026-11-25 [A:CX-08-02 巨鯨烈焰M3-85HT B:BX-35-01 玄冥戰甲4-60D C:BX-35-02 玄冥戰甲9-80B 1:CX-08-03 魔犬幽冥W1-60F 2:BX-50-01 天國日輪0-80DS 3:BX-50-02 天國日輪6-60TP A+1$:850 B+2$:850 C+3$:850 ## 全新未拆代含QR僅確認宜蘭可面交賣貨便下](https://news.google.com/rss/articles/CBMikgFBVV95cUxNcld2N2JwcVVOeThkNnF0MVJud0lWbTdlNTJDV0lDZTZ0eUN1M1ZqN1ZfaGw4cU03bExOUFVQUzZuakpyRDhhUjFrdVp2akRHTEp5ajJmQzFEdFNHNDB6YkhqbzRyREx6QmQ3ZTdtdmNZTWs3TXd5SlUwS1lNcFoycWktNEVydWxLdGNmY3RfNU1Bdw?oc=5) — Facebook 
 - 2026-11-24 [商品名稱：UX-21 地獄幽冥 三陀螺套組(惡魔幽冥改造組） 商品狀態：全新未拆、台版、QR在 商品價格：$1200 宜蘭面交 賣貨便+$38](https://news.google.com/rss/articles/CBMif0FVX3lxTFBxMkoyTzl3Z29lSWZmN0xocXFZb1hzX0Rzb3ZUbF93dU9XRDhYTklTTzRaQmZ0dEV1VlJYUnQtOXhGQ2d1clNhY3VlQTMtSDRQcmhxR3M4TWs3T0YtOWdWV0puS19WWkRTTU1Yb1REODV0TG1peE4zTERvQ3pjd0k?oc=5) — Facebook 
-- 2026-11-23 [1號38.00 鯊魚
-2號35.84藍神杖
-
-CX-20黃鯊魚上蓋「 僅上蓋」
-
-CX-20藍神杖上蓋「 僅上蓋」
-
-想要整合收購也可以～
-
-競標商品：
-
-皇鯊魚上蓋（全新僅拆撿未下場過）
-
-重量 / 38.00以我秤為主 +-0.04
-
-重量 / 35.80以我秤為主 +-0.04
-
-影片在留言區
-
-競標時間：
-
-11/25（三）晚23:00結標
-
-（依我時間為主）
-
-防尾刀機制：
-
-結標前 5分鐘 內若有人出價，則自動延長 5分鐘，直到無人出價為止
-
-競拍規則
-
-• 起標價：藍神杖5000元
-
-                     鯊魚3000元
-
-• 增標金額：100倍數
-
-• 直購價：可以喊看看
-
-請務必 打開所有留言
-
-• 標多少賣多少不議價
-
-交易方式：
-
-宜蘭可以配合面交
-
-注意事項：
-
-1. 競標時間與判定以賣家公告為準
-
-2. 請於留言區之「競標區」進行出價，並打開所有留言
-
-3. 結標後請於 24 小時內完成交易
-
-4. 請勿刪標價或留言，若刪留言將公開資訊
-
-5. 得標後 無故棄標，將公開相關資訊
-
-6.未成年無匯款能力者請勿下標
-
-7.賣家有最終解釋權
-
-❗️下標即表示已詳閱並同意以上規則❗️](https://news.google.com/rss/articles/CBMie0FVX3lxTFBrWV9uQy1ZRWRZMEcyemowYWRtLURxZ1RPWEVjcGFWOG1LQzd3Wk1Md1VoZzk3dzhCR0ZHY2FUeHlfNDN4UE1qS3ZZNVlfMEVvMVBXNVQ1d1pMNDNCNEQySnJodXktSmItU2E0OUZzVl9jTnY3WWIxY2hjSQ?oc=5) — Facebook 
 
 ## 📍 花蓮
 
