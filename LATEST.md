@@ -1,6 +1,6 @@
 # 戰鬥陀螺到貨情報（全台）
 
-更新時間：2026-12-24T22:25+08:00　今日新增 43 筆
+更新時間：2026-12-25T04:10+08:00　今日新增 1 筆
 
 ## 📍 基隆
 
@@ -8694,6 +8694,7 @@ Line ID：@782dsqxe
 
 ## 🌀 未標示地區
 
+- 2026-12-25 [【Funbox網店補貨】BEYBLADE X 戰鬥陀螺 BX-10 極限衝擊戰鬥盤（$850）](https://shop.funbox.com.tw/products/bb91059) — 網店｜Funbox 
 - 2026-12-24 [【全新】德國 SABA 路徑導航掃地機器人 SA-HV13DS
 💰 售價：原價14900
 
@@ -9138,4 +9139,3 @@ https://sparkstoy.waca.tw/product/detail/2757827
 **此現貨商品不適用滿五千免運活動**
 !!無法使用信用卡付款!!
 !!買家若無符合以上條件會取消訂單!!](https://news.google.com/rss/articles/CBMigwZBVV95cUxPdGF4Tm9FNEdRTzZQUzNZS2ozcWxQc2xPdnljRE1DODc3dHFMRk1wdXFkZlc3Y3h5Y0RUUUx5dURGTERlUmpXWU5iSlYwVVdaUGhsRlVxSlpfeWk5VDZFZmpxb2k3dFBTRWJGbTNsX0lPTThKVU0wYXBGamV2b3hfYlhpRS13Q25KaG9FRTZaMDNKdXpQNzYxZ0FuUzdSVVJEbUY0akZrUUdNc290MHR3dnY0WThkNzlIN2d1MkI1WXp4eThZUlV2OWFlVmt0a1VjWXZPTHdSUHdscy1tT1FMQlAyWlpxV2FFcE5ZWEl3d1BwTzQ4NmE3YzR5LUp4a1ptS0ZUdkVoYlo0QzR6R1dLZXpNZUJZa2hld1hrbEFtZGhIT2JfS2hVZFlnWjRONTJQdHpEc2RwckVXTk9DdTFrekItTFU4d1c4a1J5RVJZSUVCUVZSSW1rWk1peHpPcGpoeFdKcDJab3hlUzd5eUdKazhvMGZFMElmVmxleW9QZ0JMQTJDd3ZDYlVoSHd3aDlEOWplNUwzSVFWa01FVTh3NWpNdWc2YzZrckFqWFM4alNkMzhvbFZsLWs3dzBtWndVUDV1UDlKVUhxZU8xdzBneWNWcUtzZFRraE5xUzNicjhianJmMUtYY3F6Y21YV21UZ0VONjBhbDJuTnhjYUlRNnh4U0t4NFN2T2s2QkludFJ6SHpNMl9PRFpzcWhwQU9zLU9FM3ZJYy00MWU3b1E4cEJ4T290YncyeWxOTnVjQlRiSkdrdmlrX3VjRGVKX0ZlZWZ4eWxpSTlhbE03SGRvOTJ0N3habTBpX3hmY21KX1RUTzI0bVVQUkpzUTVIRWtsc1MyUlpHTGZHalZRdVdDb3RRX0w4bldfbHp6YXhPeGhIX3JvcGtrTzRqcWJ4Wm1OenF6TW9SektaMy1oX3VrQ0hRcnhNcEdrWjVYQmRJeGlQODh0WTZtandHSXcyZld4a1B3VDhVeEF1UDBxcTVUWW5YZnN3WTlvNG8wR2MtMklJTTQ?oc=5) — Facebook 
-- 2026-12-22 [【Funbox網店新上架】BEYBLADE X 戰鬥陀螺 BX-10 極限衝擊戰鬥盤（$850）　目前還沒開賣／已售完](https://shop.funbox.com.tw/products/bb91059) — 網店｜Funbox 
