@@ -1,6 +1,6 @@
 # 戰鬥陀螺到貨情報（全台）
 
-更新時間：2026-12-27T08:35+08:00　今日新增 53 筆
+更新時間：2026-12-27T14:38+08:00　今日新增 55 筆
 
 ## 📍 基隆
 
@@ -9229,6 +9229,8 @@ Line ID：@782dsqxe
 
 ## 🌀 未標示地區
 
+- 2026-12-27 [【Funbox網店補貨】【APP兌換】交換票券_戰鬥陀螺 CX-00 龍神勇氣G4-70I 金屬塗裝：水藍](https://shop.funbox.com.tw/products/bbpr08914) — 網店｜Funbox 
+- 2026-12-27 [【Funbox網店補貨】BEYBLADE X 戰鬥陀螺 BX-10 極限衝擊戰鬥盤（$850）](https://shop.funbox.com.tw/products/bb91059) — 網店｜Funbox 
 - 2026-12-27 [【Funbox網店補貨】BEYBLADE X 戰鬥陀螺 BX-10 極限衝擊戰鬥盤（$850）](https://shop.funbox.com.tw/products/bb91059) — 網店｜Funbox 
 - 2026-12-26 [《戰鬥陀螺X》聯名《假面騎士電王》震撼公開！20週年跨界合作正式啟動，特攝迷與陀螺玩家準備迎接夢幻新品！
  
@@ -9540,28 +9542,3 @@ BX-50-02黑日輪X2
 12/22 晚間洽購全新未拆封戰鬥陀螺 BX-00 戰龜（含運 500 元）並完成轉帳、提供 7-ELEVEN 取件資料；12/23 詢問出貨進度並提出取消訂單退款後即已讀不回，12/25 再次通知限期退款仍無回應，才發現社團裡也有其他版友遇到相同情況。
 
 建議大家近期在社團交易前先核對帳號 ID 與收款帳戶，盡量走面交或有保障的第三方平台，避免直接匯款。如果有其他版友也遇到同一組帳號，歡迎留言互相提醒，並保留對話與轉帳明細一併報案！](https://news.google.com/rss/articles/CBMie0FVX3lxTE1lSm9iYXpUaDRvYTdQWTB5c0VfcnNWQmZqR3hqRG0zb3M4OTlLMkRXX0wtQWRnNlVZRkpyclJWVkNBNXB6T1JCR05zNzBJMl9WMVVNZmZJR2Y0WFE3U0FuM20xMXRhUjRQdWh2dHpzUjlvOFE3VGFrcGVXTQ?oc=5) — Facebook `7-ELEVEN`
-- 2026-12-25 [【Funbox網店補貨】BEYBLADE X 戰鬥陀螺 BX-10 極限衝擊戰鬥盤（$850）](https://shop.funbox.com.tw/products/bb91059) — 網店｜Funbox 
-- 2026-12-25 [售
-CX-20 整盒新品 上蓋拆檢 亞版QR
-
-神杖35.6 內A3 外A4
-
-鯊魚37.31 
-
-其餘未拆
-
-$2200
-
-如需拆售 可討論
-
-藍神杖部份 單售 $1200
-
-橘鯊魚 單售$400
-
-固鎖組 整條$250
-
-鳳凰+紅蓮上蓋 未拆袋 $350
-
-雙北可面交
-
-外縣市賣貨便](https://news.google.com/rss/articles/CBMikgFBVV95cUxQaFJ3R2dzTy1BRjNuRG1aWlJhRzZsakF6SnJQb3l1Z1NGSFBIWVNSUTU1QTZVdnFWNE5mOTJNcjZmYzVfekZub0lUYTdxQVRhZU0yZFczbXlJVW1nNTlPYWVxWlM4c3dqdW9DQm5pdkRPRER0WEZRZ2c1UkxCV05MNV9hZVJWdVhJRXVoWlFRbllfZw?oc=5) — Facebook 
