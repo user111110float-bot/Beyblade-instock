@@ -1,6 +1,6 @@
 # 戰鬥陀螺到貨情報（全台）
 
-更新時間：2026-12-28T18:13+08:00　今日新增 44 筆
+更新時間：2026-12-29T04:50+08:00　今日新增 0 筆
 
 ## 📍 基隆
 
@@ -8943,14 +8943,6 @@ CX-20固鎖軸心包「不含MT」：1000$
 其餘：匯款後寄出+60$運費](https://news.google.com/rss/articles/CBMikAFBVV95cUxPeXN0ejI2MzU4NGJTSVkzY21pX2RmT25VeVU1RFlIVFY0VFlCamttSC1NZjZfdjVKY2NDNU0tUFJzVFBqOUh2eDFnSldGX2p6MTJvYnBwdE5RWDFXYnEtNHpIWlVoTmpxenEzbHJTM1E3TWJ5RzZncWlUdFZQRzJPaHVBY0RwSngyM1R5TWdJc2M?oc=5) — Facebook 
 - 2026-11-29 [#出售現貨（UX-15 鮫殺狂麟） UX-15 $1400 (H標) 皆全新未拆少量到貨，亞洲QR(台灣可掃) 屏東市可面交需配合我時間地點， 匯款後店到店+60、賣貨便+38(取貨率95%以上才出貨)](https://news.google.com/rss/articles/CBMikgFBVV95cUxOYW5OUHdiY2gtbDdCZ3FXSVdLZTZrbFdNOEJzMmhySzduZE1RM1Z0enZRd3FrS3d4UmZMZ3ZPLTVmVUJMUGNyU3RHSUlYTDRzM3R4a1NBOThOYzFXS3o1S19WT2l6UzJVQkRBRzFhTHphZnNZR1J0bm9FZXpKRnlIdkpqdEI1QkMxVnlIQTViTks2UQ?oc=5) — Facebook 
 - 2026-11-29 [售 日版 通行證 日版Cx-20 日版bx-54 通行證 1:1250 數量6 全收1:1200 Cx-20 1:2500 數量 30以上 BX54 1:650 數量 30以上 Cx-20+bx54 一組優惠3100 屏東面交 高雄5個以上可面交 可賣貨便 以上現貨日版](https://news.google.com/rss/articles/CBMie0FVX3lxTFBpWUZQRld6cmFIeUU1T3hsaDgtWUNsZ2g3b3h1aTdrUW1qZWRFM284R09RMFdGY1pOZGxZZGEwUHE0ZXFfZDNJb0dHNGtBYkFFclVacWtvZjZnRGZUNjhKUzVROEx4UXlHbTBCWEFBdGhHcFRBbG80dmt2NA?oc=5) — Facebook 
-- 2026-11-29 [收現貨或預購
-Cx-20 
-
-預算：1000-2200元
-
-也收 54巨神小於700元
-
-高雄市或屏東車站面交 賣貨便 其他方式私訊談](https://news.google.com/rss/articles/CBMie0FVX3lxTE5saDE3SG1GY2VsdWZRREJmV09Nd0l5My1hUktBMFh5M1ptMXNSQTRmQXRqdmZabjJPeFZnUDJnZWc4bU1QRkFnMkhRRDh4R3pHb29oRVJxVzI5RVltaVNOZDV5RkdnVUkxRXNlNnRUU1ZndVlORjNvcXk2dw?oc=5) — Facebook 
 
 ## 📍 宜蘭
 
@@ -9345,7 +9337,6 @@ BX-54凱旋極神 0-70LP 1:550
 報名事宜請洽小兔市集LINE群組帳號:  
 
 小兔二手市集報名表單](https://news.google.com/rss/articles/CBMie0FVX3lxTE5LZWxPa21Xd3FuRVMtNHJFOU1Yd2JYbVhWeF9wYkExNjNYd05OOGhaV2UzalNKM2VOQzlybVJWNk8wVVZPc0NqX1RZNFdpUzNrNDZKQXJETzcxQk9BdTVQdnVDNGdHc18yaWNUdVhxOE1rRHc1OGpZN2xQVQ?oc=5) — Facebook 
-- 2026-11-29 [全新日版未拆 最新型號陀螺 台灣未上市 CX-20 鳳凰改造組 BX-54 巨神 各一 一組$3500 現貨 羅東可面交](https://news.google.com/rss/articles/CBMif0FVX3lxTE9hYmtfclhsTEphcVk1SjcydnRKMGxSZkJPRFc1SHdVb1dHWmwyODViOVVWWFpLM01LQlJTSFhrX05taUhxczRtLW85aVdLUmJpSXE4Mmt6QTR0TFB0aWhPWDVfaFJiZXIwdFZsSDV5SjhtMFoyTzRaN0x3OWMwOEU?oc=5) — Facebook 
 
 ## 📍 花蓮
 
