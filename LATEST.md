@@ -1,6 +1,6 @@
 # 戰鬥陀螺到貨情報（全台）
 
-更新時間：2026-12-29T11:32+08:00　今日新增 32 筆
+更新時間：2026-12-29T19:32+08:00　今日新增 32 筆
 
 ## 📍 基隆
 
@@ -533,7 +533,6 @@ CX20紅蓮上蓋500
 UF UN 各200
 
 Cx-20 880 300](https://news.google.com/rss/articles/CBMie0FVX3lxTE9wa2dRUWdHMnNqUU5PNnJyd3R4MW05cGZkS1VFX3h5TmRpR29fSXAwUGdBRFhtV19QNFJrYnkzcXdTT21UOWJuWkprZGY5UEF0NlNIVDRiOU1KQ3NFX2NNSHpxenZQUW1hNm9HZUY2V0Ywd0Y3Mkt1UDZWRQ?oc=5) — Facebook 
-- 2026-11-29 [賣全新亞版未拆封有QR CX-20 2500 (J/K標） BX-56 發射器 400 時鐘幻象 500 現貨，基隆汐止可面交 另有亞版點數約百萬點 1：50 量大有優惠](https://news.google.com/rss/articles/CBMie0FVX3lxTE9KZnlBVzFkVVlvRUxsbDhGaEY5MlpuRTRuRHFCdE9jbnFEQThNbzVGLU1JMl9oV0g5MGFzRU8xTWc1YzdITm5yRktXTDJDcXV5WXJ0eGRFMkpNdWJlYVlEV0k3ckoxV0dEX2pDUnN2cVVDSmxmVnlOaUZndw?oc=5) — Facebook 
 
 ## 📍 台北
 
