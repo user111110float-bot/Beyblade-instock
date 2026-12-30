@@ -1,6 +1,6 @@
 # 戰鬥陀螺到貨情報（全台）
 
-更新時間：2026-12-30T22:59+08:00　今日新增 71 筆
+更新時間：2026-12-31T07:45+08:00　今日新增 0 筆
 
 ## 📍 基隆
 
@@ -6070,7 +6070,6 @@ BX-56 左旋發射器
 您已被邀請加入「布袋美食餐車鄉親群」！請點選以下連結加入社群！
 
 https://line.me/ti/g2/UfvQqsZkd9iNayrTG0KW3hdHjvsKJRKAMudIIA?utm_source=invitation&utm_medium=link_copy&utm_campaign=default](https://news.google.com/rss/articles/CBMifEFVX3lxTE9kZS1MeGd5THJBb0JQVk82RkJBa1pETUJ2ZHNmWmpraUZENFJyZDZZLXl4UDIwMXZJT2t1ZDRMZmVMdWphZzViMVZpYmlTV2JSR0JEcERnc2ROVGRZa2xhbzFFVy01eElLN1RBUThCVm55aGxIc1hCWTVxdVM?oc=5) — Facebook 
-- 2026-12-01 [售 全新未拆 不保QR UX-15 1200 UX-21 1100 BX49 550 BX-50-05 350 包3000 斗六面/超商寄件+60（匯款](https://news.google.com/rss/articles/CBMie0FVX3lxTE1OT1N3Q0NVZzBYQkktMW9QS0dfNm5tdU51ZU93YmVrVTdpNDF5YzlTaTJ5X0pvWFVkR2xlUGNmSkNFSXVCRTd4WVI5Q2dHclphbnIxckdKSkU5dVFuc1dmTUd3V3doRmo3Mm90MXNMb1BoU0UtUzF1LS04bw?oc=5) — Facebook 
 
 ## 📍 嘉義
 
