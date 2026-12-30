@@ -1,6 +1,6 @@
 # 戰鬥陀螺到貨情報（全台）
 
-更新時間：2026-12-30T08:24+08:00　今日新增 45 筆
+更新時間：2026-12-30T15:03+08:00　今日新增 45 筆
 
 ## 📍 基隆
 
@@ -3526,10 +3526,6 @@ https://forms.gle/raze5hRNEgTHJQgaA
 不保官瑕、運損，盒況魔人請繞道，商品售出後恕不退換
 
 請依自身能力，理性消費](https://news.google.com/rss/articles/CBMie0FVX3lxTE5yM0VjLVNremdpeGtOOXh5REJwakpRR2h1anVnV2MzUW1QcmJOQzdqdDJCQWxHc1EzeG5JZWk4SXVZS2REbnVmaWQ3WWJQcW1aNHFONFhubl9lZ0pianFPWXBpQW9ZS2lTQ3d1MjU4X1o2LWpWVTJDYXlEbw?oc=5) — Facebook 
-- 2026-11-30 [收CX-20現貨
-需全新
-苗栗/新竹/今日可面
-私訊報價，謝謝。](https://news.google.com/rss/articles/CBMie0FVX3lxTE5RdHBhQWlxSVdsYXRsSHBOZ0VCY0NnSUlwZnpXQnI4WnFBUjlhT25JekZfSldqX0pyYzdieUcxSWRaRnV1MFFwNUw1aWpSemtDRGVObjF3dFJxSGQ0WXR0azdqcVFTNDVUUmFXdTNNMG51TUZTUnF1QVRVWQ?oc=5) — Facebook 
 
 ## 📍 台中
 
@@ -5375,7 +5371,6 @@ Cx-18腕龍02/03全新未拆
 
 #戰鬥陀螺 #馬有力盃 #草屯 #草屯公有市場 #ABC極轉爆俱樂部 #南投縣在地商圈發展創新協會](https://news.google.com/rss/articles/CBMifEFVX3lxTE1tLVlsdktXbVE0WmtHUERZYXVYODJXMVVINHJtWlBBUTlJejA2SDdWS3NHNEJNYjhSZTY0a3BmRHVkd1RWZzVpdTAzRmRBNGpWdEtBbng0REVBYmhOckQxdHhVa3NwSkd4Y2RUanF2TVZuM0xnWWFuTngxYWY?oc=5) — Facebook 
 - 2026-12-02 [「出售」 CX-13 $500(有數量4） CX-19 $400(有數量2) BX-06 $200 交易方式：賣貨便+10、南投市自取。 多收優先，多社團販售，要的私訊。](https://news.google.com/rss/articles/CBMie0FVX3lxTFBUMXZTNGdVcDFYTnMyUVdIajhoNVpWWlJscE9td3BnNFhfem9HZTBiX0F6MC04QzVydGVVbFUyS3k2Rk9EMnlBS09fU2FuS1BGU1hMSkl1eUFnWGtBZm54bGVpV2Q4dWFqQklyaVM4WUpERVBMUE9JNnFRaw?oc=5) — Facebook 
-- 2026-11-30 [#售：BX-54亞版現貨800 （台版APP可掃QR） 2盒優惠1500 台中海線、烏日、潭子、南投名間 有意購買者請私訊](https://news.google.com/rss/articles/CBMie0FVX3lxTFBLdUZ0MllEV2hUaHZGRjBWS1hCRHBkblhFbHpzMnJQMHNZMkk3LXBkOVVDLVViUVN1QUU3VGM5cjFpSThsRTZaRm9qOGJIZlZmSXliMTdsMTZoTnY5b1ljMkczakdRWkhuZVJkbERaVmJaT3h0OXhRXzlOMA?oc=5) — Facebook 
 
 ## 📍 雲林
 
