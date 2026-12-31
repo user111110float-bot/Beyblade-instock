@@ -1,6 +1,6 @@
 # 戰鬥陀螺到貨情報（全台）
 
-更新時間：2026-12-31T16:37+08:00　今日新增 40 筆
+更新時間：2027-01-01T00:47+08:00　今日新增 0 筆
 
 ## 📍 基隆
 
@@ -5865,70 +5865,6 @@ BX-56 左旋發射器
 商品狀況：全新未拆
 
 備註須知：對商品有疑慮可發問，請勿擾亂賣場。他團同步販售中](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdHFoYmdoVVk4NHVVVVJlMTBnVWpBSW04WmFCaGhfT1F3bXloQ0NsTF81bkRjOG9BY3g2QXhsdVRfYWw3VWFUemV2bkh4ZmRQOU5FRGxZUW0yWkkwQVFXaU1VUmpQSG40ZTJzN2ZtYkNLMm80WkY3YnlFNVhjZUY3bE5QUF9BS3h2ZnJKSGRZd19RZw?oc=5) — Facebook 
-- 2026-12-01 [🪧廣告文🪧
-我是來自雲林的一台到處流浪的可麗餅餐車
-
-—🍫小陀螺激脆可麗餅-浪浪號🍫—
-
-鐵板上輕薄的麵糊，隨著熱氣緩緩展開，一層的酥脆口感，每一口都是味蕾的小冒險。
-
-在熱鬧的街角，與您不期而遇的，不只是甜點，更是一份剛剛好的幸福。
-
-日期：12/2（三）
-
-時間：16:00-20:00（售完）
-
-地點：布袋美食餐車基地（太平東路40號）
-
-興中市場旁空地
-
-我們皆有
-
-#食品皆有SGS食品認證
-
-#產品責任險
-
-#食品登錄
-
-讓您吃的不只是舌尖上的美味，更是安心
-
-再來讓我們來看看大家常點的口味吧❤️
-
-🧀原味滿滿起司 
-
-🍫巧克力香蕉🍌
-
-👧🏻小朋友的最愛首選👦🏻
-
-🍫巧克力
-
-🥛煉乳棉花糖🍬
-
-🍌整根香蕉巧克力🍫
-
-⚠️記事本留言訂購⚠️
-
-1️⃣電話後三碼
-
-2️⃣取餐時間
-
-3️⃣餐點內容
-
-🌟每20分為一組訂單
-
-✨有按笑臉表示訂購完成✅
-
-❗️❗️❗️為避免您久候
-
-⚠️請提早預約，餐期因一人作業忙碌無法回覆。
-
-⚠️收單到15:30為止，到現場會優先做預定單唷！請鄉親們善用群組預定才不會現場等候太久❤️
-
-⚠️香蕉、生菜系列為限量商品歡迎提早預約。
-
-您已被邀請加入「布袋美食餐車鄉親群」！請點選以下連結加入社群！
-
-https://line.me/ti/g2/UfvQqsZkd9iNayrTG0KW3hdHjvsKJRKAMudIIA?utm_source=invitation&utm_medium=link_copy&utm_campaign=default](https://news.google.com/rss/articles/CBMifEFVX3lxTE9kZS1MeGd5THJBb0JQVk82RkJBa1pETUJ2ZHNmWmpraUZENFJyZDZZLXl4UDIwMXZJT2t1ZDRMZmVMdWphZzViMVZpYmlTV2JSR0JEcERnc2ROVGRZa2xhbzFFVy01eElLN1RBUThCVm55aGxIc1hCWTVxdVM?oc=5) — Facebook 
 
 ## 📍 嘉義
 
@@ -8593,7 +8529,6 @@ Ex:結標前2-5分鐘或有人喊標時間即延長5分鐘，則是10:05分，�
 4、按讚即為有效標，視個人財力狀況再下標，請勿刪標，刪標將視同棄標，謝謝。
 
 5、售出後不退換，有顧慮請選擇面交。](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYzR5aDVPT2lTYzhnRjRKV2UyZlpTWUlhcnNXeUlRUW04MHlqeTJrb3lrOWhhYzFqdzNzWFU0dWZqNG9pejRUdkdzcTlJZXU2cjU5dnpvRktmSjZRdkV2YTVmUmlZaUVQcjhaOERtMVE5aWNCcUM3Y1F1Mi11dk56bnlITjNUUzdDRGxrZTFTZUVzdw?oc=5) — Facebook 
-- 2026-12-01 [售這兩顆陀螺 BX-34:500 BX-00:400 不拆賣 自取700 屏東潮州面交](https://news.google.com/rss/articles/CBMie0FVX3lxTE9GZW9fVUJDMFZlSkFfdDE4clN5NHpaM1RwMGVLMmNkN2lndk1GUUI0bmpQUHRENnptTG5lN1UxRGtaUngwZExRTlBkRVc0QndZSlNKT25RYVJ3eVZNX1dxWFRCYlJ6aE15LWszdVBQbXRMaTVvVXNLczZ2QQ?oc=5) — Facebook 
 
 ## 📍 宜蘭
 
