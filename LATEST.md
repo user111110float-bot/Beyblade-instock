@@ -1,9 +1,23 @@
 # 戰鬥陀螺到貨情報（全台）
 
-更新時間：2027-01-01T06:19+08:00　今日新增 25 筆
+更新時間：2027-01-01T19:11+08:00　今日新增 54 筆
 
 ## 📍 基隆
 
+- 2026-12-31 [售 日版全新拆檢
+UX-00 紅空力 拆檢 39.00g （+-0.06） $2800
+
+基隆面交/賣貨變+38
+
+以我秤為主，商品售出不退](https://news.google.com/rss/articles/CBMie0FVX3lxTE56TjFzS2dEYXF6OUpDRU5KdURaSThZeGh6Wl9NVG1YVl9feWdVcjdSUUxFeGU2eXNHeHRkVTRJd2x6YWVXOGJvWm9FRHZ6bDNkU3RxZkhweVgwYjZrSmhkRnc4RGNsRHk0NTlnU1FZOFFHU0RmbzRvNm9DYw?oc=5) — Facebook 
+- 2026-12-31 [賣 剛到貨
+日版 紅空力天馬 UX-00 3-70A
+
+全新未拆 含QR 有2
+
+1:1200
+
+基隆新豐街面交](https://news.google.com/rss/articles/CBMie0FVX3lxTE1YRTk3WkdKMW5jM3FkbW5RRVVVR1Z4NXdzck1vMnBGWDdvSlhHQXVWRTd1SWVwRm14QUZOdnJxZ1lJQkljVW1sUFdfTzFWeGVBeVhmNV93NlBoZXhwSl9KRHliMDZhZ1o3bXF5dC1TWDVxX0FGOVNaVUhQdw?oc=5) — Facebook 
 - 2026-12-24 [預購
 12/25結單
 
@@ -479,47 +493,35 @@ $800含運
 
 意者可私訊](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMUdUaFd5SVQwTGl0ZDJreDhtWURSTVhKendVZXZmaW9QTnE3NE1TMmJCRERNaTRQaFJNdWl3NG5VSkNtWm5jcGE4Zl91enJUbTBXVFJuS2t0VmlsbmhQN1FQNnZKRW1JR0R3MVRYZGFfQ3NfQUFQUndaUmxNSks0dXBUSkQwbm1GakFRS2FxWTBWQQ?oc=5) — Facebook 
 - 2026-12-03 [售售售 CX-20（日版全新未拆） 一盒2200 一盒2200 一盒2200 現貨，剩餘兩盒 交易方式：面交or賣貨便+38 面交地點：基隆、汐止](https://news.google.com/rss/articles/CBMie0FVX3lxTE1rUUk3cEdHUVdkaW9tcV81bHZaSjNGalJPQ3VCYUs2b05jN2hOS09CU3psbDhCRExBU0JXSTBadEtEYXFlc0k0dFpIY1hJSndPZHR4Ml8xNlRsV3ZCYVpTMzIxQlV4emhEOUNZN3ppbGFOQm8zUk5OZnNrMA?oc=5) — Facebook 
-- 2026-12-02 [#售
-全新鯊魚整條 850$
-
-全新獅鷲上蓋 349$
-
-全新鳳凰整條 499$
-
-UX-10禮包
-
-騎士圓甲上蓋+翼龍上蓋+地獄錘上蓋+紅暴龍上蓋+ BS、B、MN、P、RA軸+3-85（皆全新） 450$
-
-固鎖區（皆全新）
-
-3-60+GF軸 300$
-
-1-70 250$
-
-GF軸 ×4+ 全新加長型右旋拉條發射器 200$
-
-L軸 $199
-
-全新女武神發射器299$
-
-全新衝龍發射器 300$
-
-全新鳳凰發射器250$
-
-QR區（亞版）
-
-10600 355$
-
-10420 350$
-
-10820 360$
-
-基隆可面交 賣貨便+38
-
-https://myship.7-11.com.tw/general/detail/GM2611059166602](https://news.google.com/rss/articles/CBMikAFBVV95cUxPcEhCLUFZRXc5UmFWOW81NWl2UjlZVlhJZ2dQUlBBN3F0Ui01b05jYnVpQXFjQ1puY3JpclZOX2xXNjd0M3JXc1hLdkdXWkE5eFdfX3NVZ0xZNzN0bnlUZl9lQVhuUmZoU3ZRNVFMZnFoUlZvY3kzbjlqZXh5NDhMNnNZeWNQWnZqNU9zLUUtNVE?oc=5) — Facebook `7-11`
 
 ## 📍 台北
 
+- 2027-01-01 [《出售》（今日匯款多收有優惠 ）
+CX-20鯊魚神杖拆檢台版有QR1250
+日版UX11有QR600
+美版美杜莎超緊960 750
+台版黑蒼龍有QR1000
+台版黑鎖鏈有QR750
+黑蒼穹左旋發射器未拆1:400
+衝龍發射器未拆1:300
+很順的左旋藍發射器1:300
+二手藍女武神發射器1:450
+二手衝龍發射器1:250
+二手鳳凰發射器1:250
+全新黃鯊魚1:350
+打過一次頂重39藍鳳凰1:850
+綠飛龍1:200
+全新藍蒼穹1:250
+打過一次紫銀狼1:150
+小籠包1:150
+石頭人1:50
+二手360 1:200
+二手160 1:300
+二手170 1:250
+二手970 1:200
+極神台版全新未拆1:450
+多收可議
+交易方式：台北面交.店到店+60.賣貨便留20](https://news.google.com/rss/articles/CBMikAFBVV95cUxQQVJqd1dsR1dFMDJxOVVSNkoyQVd4eWVRNmJQRlpMMlgyeVJaYVU0V1RqemxpVkVCZWJybWZwRGwwQ1JIZjdyQU1rM002MzAtWnVWRmFreGp3VldNU2ZCT09GTmtnT0ctYXF6ZzFSVnNOcUtKNUZ4VC1iYmJ6eVJ6eC1EcXlfck9XSzl4R29HSk8?oc=5) — Facebook 
 - 2026-12-31 [#競標
 現貨台北
 
@@ -1142,16 +1144,6 @@ BX-53 全套組 x3：$2,400／組
 請直接掃描海報上的 QR Code 或點擊群組連結加入北投陀友會報名！名額有限，額滿為止！
 
 https://lurl.cc/PaXVNR](https://news.google.com/rss/articles/CBMidkFVX3lxTFBTdGg2cURaY3ZsRWZ3eEwyeERWU013MFhjNVpuazZaRndHODQ4V21ZR0RYNjNtTXp0WXFKLVd1dnJ5SEs5MnE1TVkwaE9YQXhITjNsdnRpZlcwcUxLeGZzTWxaXzRVMEotMDM0Ukt6Tm9LNW9sd3c?oc=5) — Facebook 
-- 2026-12-22 [**【售】全新未拆封日版**
-
-**BX-53 極限衝擊對戰組**
-
-**🔸台北市自取 $2,450**
-**🔸郵寄寄送 $2,650（含紙箱及運費，需先匯款）**
-
-**因商品體積較大，無法賣貨便**
-
-**欲購買者請私訊**](https://news.google.com/rss/articles/CBMie0FVX3lxTE9RQ0hVRUc5d1NVODBWaGpZUDZNWWlQcVdkQWF2MGFTUEJNb3N2b0tfRWUtSW9kNElEY25xeEVZRXBvMklRVUlOcFRIWG1pSURJWGdSeG5nUFFOZTNhc3JTVm5GY014VzVycFZhRVlhNEJuc3B6VXdnVTdtdw?oc=5) — Facebook 
 
 ## 📍 新北
 
@@ -1159,6 +1151,16 @@ https://lurl.cc/PaXVNR](https://news.google.com/rss/articles/CBMidkFVX3lxTFBTdGg
 現貨一盒2200
 淡水面交
 意者私我](https://news.google.com/rss/articles/CBMie0FVX3lxTE90anp2WFY1NzNzMHhzQk10Y29xYmhHV0J4Tkx5U3ktY2pGTEhOdGFWZkNNMDF6OVZndF9JYlZ5WUlvTDVzY2R2a0xoNHF3cGxDNW1wZ3E5NmlQRVJxYVdEYnlteVRHV1UzV09JZFY1dkZONTNQeV93bkZRQQ?oc=5) — Facebook 
+- 2026-12-31 [售 BX-28 白色旋風發射器
+每個$400，有6個
+
+全收、寄送優先👍
+
+匯款寄7-11
+
+中永和面交
+
+請私](https://news.google.com/rss/articles/CBMie0FVX3lxTE9zVkJDa1Y4OHpBcmxVa2ppODNvWEZ0SGxFQ2g4N2RhZGt2X2twOVJhbDdReUpCMXpsMzZ0bFJVdGRPaGgxaEhnU0F1bW1EUElQVXk2bm9fTEZFVTlnNktRZnVlZXJZQndWQWpHekdnU1NKYVdwcnJ1Uzhsdw?oc=5) — Facebook `7-11`
 - 2026-12-31 [12/31 大大量更新 !!
 
 賣一些酷酷的東東 都正版全新喔
@@ -1588,23 +1590,19 @@ Bx55抽包 直購750
 得標者賣貨便+38「會看取貨率出貨）/
 
 /板橋面交](https://news.google.com/rss/articles/CBMie0FVX3lxTE9GeGhKNFh2MmttRGNXUndXdmJGMVlCRkxiUVJsZEsyWU53QlBqY2xvSjZkeC1YVEVvQ2J0NVNLRnhnTVVTRWMtUFFEWXB3Tk1SQlhkTFBacVkzY09HOGc5RmFiWEl6WWNWTEc3eWtwdGdNSm1ULWxHdF9MOA?oc=5) — Facebook 
-- 2026-12-26 [#售
-CX-20豪華改造組
-
-J標 台版 全新 未拆 含QR碼
-
-售價：1700元
-
-交易方式：
-
-三重面交
-
-或匯款200元 剩餘1500元 賣貨便 運費+38元
-
-謝謝☺️](https://news.google.com/rss/articles/CBMie0FVX3lxTE5fdWkzaWNxLWZVcFNuTl9FQS01Wm9fU2dxRkh2SDdxazd2bjNKYTBQSk45R2hmX1RiU3VGV1Z1TGdDRTl6SmVLY0pacUVtbUtPWnB6TXEyd2RIRGlJTzJKOTlPcFl4cmtUeC1UbUpYblphX1RlVWF4cVhfcw?oc=5) — Facebook 
 
 ## 📍 桃園
 
+- 2027-01-01 [賣賣賣
+🍒CX-16  全新未拆 $1200 （郵局宅配+80）
+
+🍒盜版陀螺盤 如圖
+
+桃園大溪可面
+
+匯款後711店到店
+
+可賣貨便  取貨率95以上](https://news.google.com/rss/articles/CBMikgFBVV95cUxPb1czMjRoMjlTZmxFWnV6cHo1MnRUT3ZMNW52OHV5YUI5Q1J1bF9fUTFSdllqSDNZNjVHQk9tUnptaXhybFFxTTdLUnZtMEludk5VMjlVWF9tOTNBVHVTcDJEQXd3Mnd3bndRZ3lpcmY2TUxPZHZSYUFNYWxBQjZLUVZzRktGSmlOMTN2bFl6Z0pRZw?oc=5) — Facebook 
 - 2026-12-31 [售 UX-18-02木乃伊 
 700元 中壢面交](https://news.google.com/rss/articles/CBMie0FVX3lxTE9kNzlwOUx0MlB3LVRDYTU5ZlBENmx0WGY5ZkV5RHZmRlZIOWpYZm9US2Y2Nko2NDRadkxoWTBDdS1BZm5sN2lCb2RoX2hRX0JiYWdBMlU5Vnh2VXFmQ3NiVXFvZTNYVDRtZTkwUnNKb29WdU9KRmZNMExPcw?oc=5) — Facebook 
 - 2026-12-30 [現貨 CX-00 總共
@@ -2211,42 +2209,6 @@ BX-54 巨神上蓋拆秤39.73 $450
 南崁 桃園🉑面交
 下午新莊體育館可面交 
 如果是支持國王的買再送G賞](https://news.google.com/rss/articles/CBMie0FVX3lxTE1YRF8tUE9NM3pRb3htUzdBZHF6bm84OVJJWW5DZW40T1ppOUpnalRZU1RoeTc5dkdOMnl3b2IzM0JCcXNGTlNUbzg2RmpycVp0X2cxbzFVQXNFTHlqeTNid255VUY0VWhFS1hMV0RyN1ppckl4aFhlbE9FQQ?oc=5) — Facebook 
-- 2026-12-20 [￼🎄 代 友 售 ￼
-❣️ 全新未拆封  CX-20 鳳凰豪華改造組
-
-      有 Q R
-
-      價格：1800元
-
-      面交：中壢好市多（桃園市）
-
-      寄送：運費 + 100元（先匯款 後寄出）
-
-————————————————————————
-
-❣️ 全新 未拆袋 黃（橘）鯊魚 上蓋：450元
-
-❣️ 二手 練習用5場內  「 藍 」神杖 上蓋
-
-      未下場比賽～ 平衡好 👍
-
-      重量：35.39 g
-
-      模具：雙A4
-
-      價格：800元
-
-❣️ 全新未拆封
-
-      BX-50 天堂日輪抽包 + CX-12 鳳凰閃焰
-
-      組合價：580元
-
-🔔 交易方式：賣貨便 + 38元 運費
-
-‼️ 售出後不退換，「 沒有 」 面交‼️
-
-‼️ 重量都有正負誤差值，以我方秤量為主 ‼️](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbC14dk1ZM2RKd18wQkcxX1Y5ckhiZlp0aFo4Tzc2V3VaSFFqS21fX0NuazlERUE5SVNXTUV0bGtiOTNSV3BVb3pLNjhOVm1DUjJMZFpDeDVFM20wbkdJRTFUbTBRc3FtY2ZFRDQwMlp3RFpwNnlOVFp4QW5lNE1aZzJ2OXVRN2lMVDBpWEEtdXN5Zw?oc=5) — Facebook `好市多`
 
 ## 📍 新竹
 
@@ -2844,6 +2806,14 @@ BX-54（日版）500x2
 
 ## 📍 苗栗
 
+- 2026-12-31 [清
+無賣貨變 苗栗市可面交
+頭份今日可配合我時間面交
+售
+圖1 鯊魚拆檢 其餘全新未拆 6700
+Bx53(2000)cx20(1600)bx09(1000)鯊魚（1100）bx52/ux-17(1000)
+價格打出來給你參考 暫不拆
+圖2 補圖一鯊魚重量](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcXFMV0F6bGYyaGJZSmlld3lJU21fQm0zbU1GeW1WSXlCNXFnV0Q5UGdMRk9fOVEybHB1UC02TG52LTVXSzdqT0V1Y1BlblpCNnhrN2x1YS05aURUSGVZRUFnbXFqYlZPMjNSZzUtZ3ZoWC1JMDFRcVpUNHhmd1VhM1BuR3lJRzRFam1kcWlTczFUQQ?oc=5) — Facebook 
 - 2026-12-29 [收❗️收❗️
 UX-22路西法 日版優先 亞版也可
 
@@ -3292,6 +3262,34 @@ https://forms.gle/raze5hRNEgTHJQgaA
 
 ## 📍 台中
 
+- 2027-01-01 [#售
+CX-00黑金蒼龍勇氣 無QR僅拆檢💰800
+
+CX-00海怪無QR 💰700
+
+CX-00雄鹿無QR 💰600
+
+台中可面交或賣貨便+12包手（需先匯款留20其餘走賣貨便）](https://news.google.com/rss/articles/CBMie0FVX3lxTFBYV1FSalVncmRucFBDZ29BNS1lNldpOGRDT3JQWDZMY1NpSDVzY2NUTTJQbnBkbkRuTFFBYkx4ajJOTXphczFSVkU2cFlBQ2MtUGNOWGpDMnJOekVPTnNGWktPZmxvMUlnb1RKUHQwUExNODRubFV2ZnRydw?oc=5) — Facebook 
+- 2027-01-01 [售拆檢紅空力天馬全新綠衝龍、足球武士
+日版紅空力上蓋拆檢有QR
+
+38.75 1400
+
+38.64 1150
+
+38.61 1100
+
+BX-50 03亞版綠衝龍整顆有QR
+
+ 750
+
+足球武士星劍有QR
+
+630
+
+交易方式：賣貨便+48、台中東海面交
+
+（重量正負0.06 ）](https://news.google.com/rss/articles/CBMie0FVX3lxTE1wQkhfM3lpdTFIVWNwWENld1lRT3FmUjNpQXBDY04zVExUZFh3eDN3WTR0WWdTc3BpRVhyMXVzYXp4U2FHZ2laTVBneVRMNGR3RnNTWmRkYTlxWm9SUm9FZ1A4RkMzWGs0Ry03b0txVVViNEFjdkxESkp1RQ?oc=5) — Facebook 
 - 2026-12-31 [【代朋友出售】BEYBLADE X UX-21 地獄守門員組
 [商品] 戰鬥陀螺 X UX-21 地獄守門員組
 [數量] 1 組
@@ -3299,6 +3297,46 @@ https://forms.gle/raze5hRNEgTHJQgaA
 [價格] 1,200 元，不議價
 [付款方式] 台中面交現金，地點配合賣家外送時間，不寄送不匯款
 我是代朋友 po，不是賣家本人；留言或私訊我轉告賣家，不自行承諾時間地點。](https://news.google.com/rss/articles/CBMikwFBVV95cUxOV005OWtEQ0ZFX21tSFVQSk9oeDRlMVFONFhtMkx2aTllSUFxNnZQSEF4alc0d1VzS3N6NGpSZ1kycmtTN1Z3RUpHZU5NTi1TTUxwU1RxbzZ5QzFtODhVV0V0ZV9mb2JqdGRhT0lNbGZQQkVYNEU4c01GR0c2ZTRrMDdnN01CcVVGdVM5ZVBDMVBQcVE?oc=5) — Facebook 
+- 2026-12-31 [備品出清
+CX-20 拆檢神杖鯊魚無QR $1250原價出
+
+BX-52 左光龍含台版QR $495原價出
+
+BX-54 巨神含台版QR $400
+
+以上皆為台版 皆為整圖價格
+
+台中配合我時間地點面交or賣貨便](https://news.google.com/rss/articles/CBMikAFBVV95cUxOdFhHV0Vmd1lXd0ZrYm52di1kU1R0YWFFQ2pvOU5iMElJV0RCNWJELW5WZm5DNzlmbjliX3dObVM1dm92NGdScW5uMDVOdVF5VzFpTW1pRnZwUTR2bHhwcjJzOGM2NmNobk44cVBnTHNsMVR3dWc4ejhiMmdtV0Y0c2lRTTRiUk1WbXV4SDRrSWk?oc=5) — Facebook 
+- 2026-12-31 [售
+1. bx50-03 綠衝龍 黑袋未拆 無qr + cx-00 日版 有qr 雄鹿鹿角 1200元
+
+2. cx17-01 獨角極變 黑袋未拆 無qr + cx-00 日版 有qr 雄鹿鹿角 1500元
+
+不拆賣，台中大里面交 私訊](https://news.google.com/rss/articles/CBMikgFBVV95cUxOWlNzS2x3dV8wSWNUdXM0TjBweGowLUxhUnpRREcxOFpGLWdvcFE0U2JvR3k5QTAwSjRIRVU0cVZLcW1fNUhESEVxbzJYcF9kUlp6emRDYWhmSS1oYllfZU5ZTTVReENvM0dlRzBMVTlCREhwWmJ2dTYzanpoc1d6Sk8yY3ZfZlJINlB1dnd2UlpKUQ?oc=5) — Facebook 
+- 2026-12-31 [售
+UX-11 日版全新未拆 $700
+
+CX-00黑金蒼龍全新未拆 $900
+
+BX-54巨神 全新未拆  $500
+
+上蓋全新區
+
+鳳凰原力全新重量 46 $250
+
+紫銀狼全新重量36.68$200
+
+固鎖全新區
+
+3-70 $50
+
+3-80 $50
+
+8-80 $50
+
+CX-20  固鎖（M-65、1-70、8-80） $250
+
+賣貨便，或是台中面交](https://news.google.com/rss/articles/CBMikgFBVV95cUxQeFF6NU9zckxTTXRpamNncnp5RXhvN3VVOHVERUU1aWhhQUZRMFppVDJvSjhYbW8yVlJCdEdONHM2QTFraUZFWWhJdXlpa2REOThvbHNxUGJqUV8wam5pLWVlQ1kzalJGMG5DTWwyLVBCSUhUMjdjSjVtcHdacXlIdGVjQTdmdmMtSkFUQmFkVEdzUQ?oc=5) — Facebook 
 - 2026-12-30 [#售
 1.K軸
 
@@ -3794,80 +3832,41 @@ CX20日版全新未拆$2000
 賣場上架紅空力、藍空力、通行證、各式抽包、配件，歡迎選購](https://news.google.com/rss/articles/CBMie0FVX3lxTFBubFZQanYwci01aWEweFFsSlZSci0yZVItdGdaMTJFRWVhWkQ0NkZZLV91cjNWSTlDVHJ3ckt4NFFIU2FIaDRMQmNzRm9tZUFFelZNRUN6QklyV3V2TktweTZ5VVY1Q0VWb2RjbVJNc2Y2T1lzdi1FSWZmQQ?oc=5) — Facebook `麗嬰` `7-11` `TAKARA`
 - 2026-12-27 [Cx-11台中可面交 也可店到店
 意者私](https://news.google.com/rss/articles/CBMie0FVX3lxTE5yRDVMVEN2V1d4SzFFcWNGSXE5a1lPOTNpbzhoYkszQXpLY2VmOUN5NXpWUnJGdENvNWp6Znl2TTJSLS0xOTdFeXNCWllmOEwwNTJ4OUVMeTBGbm9YWERMbE5rOXhGazAtVHFOM256NkJDRFN6WVJVM20yYw?oc=5) — Facebook 
-- 2026-12-27 [售
-皆為日版陀螺  全新未拆含QR
-
-BX-53  $2300  (一組）
-
-CX-20  $1700   （三組）
-
-BX-55  $700     (兩組）
-
-UX-22  $1000   （一組）
-
-賣貨便+38/台中彰化市區可面交
-
-BX-53、CX-20、BX-55各有一組需等約一月初到貨
-
-其餘皆現貨在手上
-
-目前人還在日本，回國即可寄出，有興趣可以私訊了解](https://news.google.com/rss/articles/CBMie0FVX3lxTE5nekp5d3hSWS1qWkxvX0dlTzE0SzQzdGFHdmJteklNazgtNlVDNmVyQ0NUSXE2emQxajZhVGZjSFotMms3bjd5SmRqVldMV3RkNTBkbl9WeXVYeXBtbHFxZ3d6ZVZvanpRUi05SlJGS0VBekM4bVpuVVdraw?oc=5) — Facebook 
-- 2026-12-27 [[賣] 全新未拆   (可賣貨便寄出 ，和台中面交)
-日版CX-20  $1700
-亞洲版 黑龍王閃擊  $800
-
-[最新12月新品預購] 沒意外大概12/31到台灣，可賣貨便寄出 ，和台中面交
-
-要的下面留言+1，數量不多
-日版UX-22 $830  [2]
-日版BX-55  $490  [2]  (已賣完)](https://news.google.com/rss/articles/CBMikwFBVV95cUxPR00xYVZRTzZLWFJqcTlGdm1ja2VEaDlLX1RlaGFlVWU3VU5fOWJfaV9EQlpSRUdmYUhBN0I1X3dkNGFqUE8ybllXQ2RCVWU5Tl9QRXJ2T1FWb3lWNHdFZk9WZzhURWx0YldMZDBRYjBYbDhWVmhEMnNkWEcyZ0tEZDB2VFYzZzdwY0NKZWdkVTNxMFU?oc=5) — Facebook 
-- 2026-12-26 [#售
-BX-00蒼穹龍騎士日版有QR僅拆檢重量37.65
-
-💰1100
-
-UX-00紅空力天馬無QR僅拆檢 💰1100
-
-CX-00黑金蒼龍勇氣 無QR僅拆檢💰800
-
-CX-00海怪無QR 💰700
-
-CX-00雄鹿無QR 💰600
-
-台中可面交或賣貨便+12包手（需先匯款留20其餘走賣貨便）](https://news.google.com/rss/articles/CBMie0FVX3lxTE92UWlDRW5Nbkt0VUd5RWlxZUlTUlA2VzJIaWxKS3ZGS3dPVXRtUE95amFyYzVBVjJlSVpTaVVWSjdrUUtJejFvdHpMWnJMV0daOEgzWEdadlZrbFBlRG1YemdmV09qQWRWY1llbTBwSWVfcVN2X0xtMkdESQ?oc=5) — Facebook 
-- 2026-12-26 [BX-54
-一顆450
-
-（少量/大量皆可）
-
-台中大里/南區/益民](https://news.google.com/rss/articles/CBMifEFVX3lxTFBtVkpSMXBKb2k2a2RCbUY1RjhEWWZDRkJzXzduaGk2TlJZUWJ5ZTR0RzYyRm1CeDN2V2VMNE43RjExcENQMW9Za1VTU1A4VGcxSnBqYk5fYkI5VGZ1c0FzS0VPUHpZdi1HU2RobzNZWWh1T3hsRVV2LUhxYnc?oc=5) — Facebook 
-- 2026-12-26 [🌟 【現貨熱銷】全都現貨
-• 商品狀態：全新未拆
-
-UX-22 消逝路西法 💰1000（預購）
-
-BX-55 隨機抽選包Vol.12 💰750（預購）
-
-預購需收訂金300/顆，約7-10天抵台，實際情況以物流為主，急單請謹慎下單謝謝🙏
-
-UX-20 女武神 💰550 全新未拆
-
-UX-19 子彈獅鷲💰600全新未拆
-
-bx-54 巨神 💰450全新未拆
-
-UX-01 蒼龍爆刃 💰 700全新未拆
-
-UX-08 霜灰銀狼💰650 全新未拆
-
-UX-00紅空力天馬 💰1350全新未拆
-
-台中逢甲面交/賣貨便/店到店，需收訂金200/顆
-
-有問題都可詢問](https://news.google.com/rss/articles/CBMikwFBVV95cUxNOWxxZ0oxVXpFOXVvWVQ0b2pNTzUzbnVRSzd1Qm8xNVluWmxPY1NZMXNSVHdFNXBLbmRWNjU1ZWhJVVVNbVQtU01jRm5tZGFVRHpWV2pGTmlXV1pILUxTV2RtYUs5ei11aXpRTkZ3eEhyb3dBd0hoODQ1dXJzNjM5ZmJGYnpkUGVrWEdtT3EyZ3ZQNzA?oc=5) — Facebook 
 
 ## 📍 彰化
 
+- 2027-01-01 [現貨 UX-22 BX-55 CX-18
+全款7-11 店到店 彰化市可以面交](https://news.google.com/rss/articles/CBMie0FVX3lxTE9SdkdTQm1kYS00ZG12b28wWnZ6NUxrczdvUFV6QTNseTdjVUxTY185RHZvY1VhV21fM0Yya1dSNVdRSEVkRmR2d1NNUjhZdnJTSm9Hd0Nzcm1qWnNMbXdCam9FU2prUlg3MTEwUFp6aGdUV3ZvZVdEZFY1aw?oc=5) — Facebook `7-11`
+- 2026-12-31 [【出售｜日版 BEYBLADE X 戰鬥陀螺】
+🇯🇵 日本正版・全新未拆・台灣現貨
+
+🔥 日本限定特典軸心 GF／T／DB｜3款一組 $600
+
+【陀螺】
+
+・UX-15 鮫鯊狂鱗改造組｜$1,300
+
+・UX-20 白女武神｜$800
+
+・UX-03 魔導神杖｜$450
+
+・CX-19 鱷魚裂甲盲盒｜$450
+
+・BX-49 蒼龍突擊｜$550
+
+【握把】
+
+・BX-41 槍鐵色／BX-42 藍色｜各 $450
+
+・BX-11 黑色｜$350
+
+📍 彰化和美面交
+
+📦 先匯款店到店 $60／賣貨便 $38
+
+歡迎私訊或直接下單👇
+
+https://myship.7-11.com.tw/general/detail/GM2612302035512](https://news.google.com/rss/articles/CBMikgFBVV95cUxNOHFLM213dmw1QmY2cmNKYlJuTXh0aTk1Z2Z2NmhwRDVhVklIcU42WUpzQnF2MDBYSXN4RnZwVVZIcVF1V2I2SVNUMktnMlVQb3A4Rmh3MFF6cENJMnlOaXREeUg3WmJNVkMxTW9nNjRhYW1pdHVjcEZHN2xoZGZIYjFBZzZ1Uy1BbWg4cnVlSm1NZw?oc=5) — Facebook `7-11`
 - 2026-12-30 [售 全新未拆  都複數
 
 1.CX-20 全新未拆 ：1盒$1650日版）
@@ -3883,6 +3882,18 @@ UX-00紅空力天馬 💰1350全新未拆
 1.匯款後 店到店+60
 
 2.彰化員林面交](https://news.google.com/rss/articles/CBMie0FVX3lxTE40elVqRU5fY1JfWjljWlZOLXNlZ2wtcWkwdFhLOGdpeW01eXV2bVVZejVkZ05UUTR6di1xS1RNU3VNM1dqaDBOa1Q1d2VWMmNjUFBHUFJ4Sm9XLS11bUh4Smhhd3ZJYWEzNTJPM1l6NE9nVUZyRnZXVjZ1bw?oc=5) — Facebook 
+- 2026-12-29 [售
+
+CX-00 價格：1000（無QR/有盒）￼
+（全新僅拆封內袋未拆）巫師之弧R4-55LO
+
+CX-00 價格：700（無QR/無盒）
+（全新未使用過）巫師之弧R4-55LO
+
+戰鬥盒/價格：200(D賞）
+
+彰化/和美/面交/賣貨便+38
+（取貨率95%以下不寄送）](https://news.google.com/rss/articles/CBMie0FVX3lxTE1LcXlUMGRkQ2U1N2pGZGRLTWY4cHdWOVV1MTZtbDFhWGdUNjdVbllJcmpMQ1ZSOUM0NnFOakNWUXpmUjlyZVlUMmlISUdUVTVxbmZGWGhCRDdua1ZfMkh3MTJJdUN3UUNzRTVLeDE5RUE2NkVVbDVVMWVucw?oc=5) — Facebook 
 - 2026-12-29 [泰國戰鬥陀螺  量大者可以私訊價格好談（現貨在台不用等
 UX22 路西法 1:1000 亞洲版
 
@@ -3938,6 +3949,16 @@ BX-54 500
 1.匯款後 店到店+60
 
 2.彰化員林面交](https://news.google.com/rss/articles/CBMickFVX3lxTE1IaEVQMWZFSV9fTUlxMWhfeE9XcHhDaDE5Y0lRZjhBU1VTSnV3bXlBU3NzcmsxcmlkbkhqTHI2SUZsVE1hbVRadjBjbVZfTzRhUnRSaUx6TkRMcXZLM3NpdHJSMm82QnM4bTNTX3ktRE15UQ?oc=5) — Facebook 
+- 2026-12-27 [台中 彰化收路西法
+全新未拆1:900收 20顆只收現貨
+
+Bx-53 收 2000
+
+Bx-55抽包全新未拆650收
+
+以上需要有複數  直接私我
+
+@精選](https://news.google.com/rss/articles/CBMie0FVX3lxTE95SUtDTXRNN01SZGl3Z19uRW12QWktZTA3TkFDcmxsaXptT1k4Mm1hMjFIZDRzT25kYUZMYjNyMUQzM1NidDdXaF9SU1N6X290Z2tpcmNBekdsSEUwR3FkMGFac1J4MV9QbzRiTlo0bFBWMUtWdDNFYUFTRQ?oc=5) — Facebook 
 - 2026-12-27 [售
 皆為日版陀螺  全新未拆含QR
 
@@ -4404,69 +4425,6 @@ BX-50 💰：500$日版
 私訊討論時間，謝謝大家！
 
 詢問較多 先答覆優先 隨時售完❗️](https://news.google.com/rss/articles/CBMikAFBVV95cUxPNTlENXFDMWNwR0xPeVpaQnFKNm5Ob3NVR3g1Y1BfU21GSnVwaTdGQ2pXNTZuWDFxN3d2bXpYWHpYY1VEMkVlVjRHQk9ZUGlZYU1ZcmJmeGt3Z05meEhLQlNkYnVmNjlsaDQ2bm5yX3lNenYwRkVsS2thajFvaFdRaG1yQmVwaHcxX05HSk5aYWc?oc=5) — Facebook 
-- 2026-12-19 [售
-UX-11：600
-
-藍武士：650
-
-美版飛龍：自行報價
-
-一番賞第二代：自行報價（原價17499購入）
-
-以上皆全新未拆
-
-自行報價不要差近期社團成交價太多都可以接受
-
-賣貨便（+38）或彰化面交](https://news.google.com/rss/articles/CBMikgFBVV95cUxNM2I1bFI5dlpja0dFX1FvRGV0Q2ZTWDFUMENZQTFEclRHQWljaVlFV0hWZ2kzVnR1MV8zNWhNNnZESTYzaHY4SjZFWmMxeU81X3lRdDJtR1JzZWd6Q1c4V3hBQkkyMmtYSDZQQmdSQXFSN2hfUkpyWWlKekg3UkdZTU9rZkdocGl6WnFtbVVYVEEzQQ?oc=5) — Facebook 
-- 2026-12-18 [售 一些備品
-CX-17-02 確認款 售800
-
-UX-18-02確認款 售900
-
-BX-51 發射器 售400
-
-收納盒 售200
-
-全收2000不含運 
-
-大村/員林可面交 其餘匯款後寄出](https://news.google.com/rss/articles/CBMie0FVX3lxTE1vSjJoMzVOWGlBbmpYenI0Y0lxTWhGRnhGWDd0OERuRnY3Z1ZzUF81QVFqYmwyb3dZWElqNEFSeGRDZVF4bk9vRUFxM0NwelpnOFdDVmN2WG5Jak5rRkpxOVk3cnQzRXhPcVlRNkg5SFlBMDVFbmlMdV9CQQ?oc=5) — Facebook 
-- 2026-12-18 [【目的】：出售
-【商品名稱】：BX-53 極限衝擊對戰組
-【商品狀況】：日版  全新未拆  有QR
-【商品售價】：$2400
-【交易方式】：體積過大，僅限彰化市面交。](https://news.google.com/rss/articles/CBMikwFBVV95cUxPaC1WOG9JaW0tblhpSktzaFlqSHgxamtSOUROV213MUFzNHlNSWxTWnZTbzRVZGlSX19tQkhtcHB4T2RTU0RYdmtkcmJzbVRaX0pVT3JxN21WY3dUaEFhRC1oOTQ2MTBQR3l6T1ZGdFF5M1dLTlZLRjEyc2pGTUVtQVFTazhVY2FyelFjQlZjYlV6cGc?oc=5) — Facebook 
-- 2026-12-18 [BX-53 天馬重盾全能對戰組 日本版 NT$2,400
-BX-23 鳳凰飛翼 台版 NT$640
-
-日本帶回，兩組釋出。
-
-先說明一下包裝狀態：因為 BX-53 體積太大、國際運送不方便，運送過程中我先把外盒拆開壓平，內容物另外分開包裝運回台灣。到台灣之後已經全部重新組裝、恢復成原本完整的盒裝樣子，內容物也都放回原位。
-
-裡面三顆陀螺、戰鬥盤、發射器的透明袋全部全新未拆，沒有組裝、沒有下場過，跟買新的一樣。外盒因為拆裝過，會有一些正常痕跡。內容物與盒況如照片所示，售出後不接受以盒況為由退貨，不介意再下單，謝謝。
-
-內容物：
-
-・空力天馬 Aero Pegasus 3-70A
-
-・魔導幻劍 Wizard Arrow 4-80B Ver.2.0
-
-・騎士重盾 Knight Shield 3-80N Ver.2.0
-
-・戰鬥盤＋發射器 x2
-
-・QR Code 完整附上，未掃描使用
-
-全新未拆，共 2 顆，狀態如照片所示。
-
-交易方式：
-
-・面交：南投、台中、彰化平日可約；12/24 出發旅遊，沿途宜蘭、蘇澳、花蓮也可面交，其他區域可詳談
-
-・BX-53 一組 2,400，郵寄含運
-
-・BX-23 面交 640／賣貨便、店到店寄送
-
-・多帶有優惠，面交另外優惠，價格有喜歡都可以聊聊](https://news.google.com/rss/articles/CBMie0FVX3lxTE1SaVlLeXVPY0otVjdZcjBPRGJwZnA1Uy1odTduU29UeTVPODNVR014UEpxUmdXQ1ZSenB4RVhwVnU0Wk5qcXRRWFV0M3pxRGpFRVpnQ25kd1ZLZG1iaDRKRkNiRjd4Y3JKZHVtNGY5ZGFaY2NOb0sxa2NLMA?oc=5) — Facebook 
 
 ## 📍 南投
 
@@ -5198,10 +5156,35 @@ Cx-18腕龍02/03全新未拆
 快標記那個說「這次一定拿冠軍」的戰友，今晚一起來搶天馬！
 
 #戰鬥陀螺 #馬有力盃 #草屯 #草屯公有市場 #ABC極轉爆俱樂部 #南投縣在地商圈發展創新協會](https://news.google.com/rss/articles/CBMifEFVX3lxTE1tLVlsdktXbVE0WmtHUERZYXVYODJXMVVINHJtWlBBUTlJejA2SDdWS3NHNEJNYjhSZTY0a3BmRHVkd1RWZzVpdTAzRmRBNGpWdEtBbng0REVBYmhOckQxdHhVa3NwSkd4Y2RUanF2TVZuM0xnWWFuTngxYWY?oc=5) — Facebook 
-- 2026-12-02 [「出售」 CX-13 $500(有數量4） CX-19 $400(有數量2) BX-06 $200 交易方式：賣貨便+10、南投市自取。 多收優先，多社團販售，要的私訊。](https://news.google.com/rss/articles/CBMie0FVX3lxTFBUMXZTNGdVcDFYTnMyUVdIajhoNVpWWlJscE9td3BnNFhfem9HZTBiX0F6MC04QzVydGVVbFUyS3k2Rk9EMnlBS09fU2FuS1BGU1hMSkl1eUFnWGtBZm54bGVpV2Q4dWFqQklyaVM4WUpERVBMUE9JNnFRaw?oc=5) — Facebook 
 
 ## 📍 雲林
 
+- 2027-01-01 [售
+UX-00 藍武士（3顆
+
+UX-00 藍女武神
+
+UX-01 蒼龍爆刃
+
+UX-17隕星龍騎士
+
+UX-20 榮耀女武神
+
+UX-21 惡魔幽冥
+
+CX-00 扭動海妖
+
+CX-00 黑金龍王
+
+CX-07 天馬爆擊
+
+BX-56 左旋發射器
+
+交易方式：雲林/嘉義可約面交/郵寄/先匯款店到店+60
+
+商品狀況：全新未拆
+
+備註須知：對商品有疑慮可發問，請勿擾亂賣場。他團同步販售中](https://news.google.com/rss/articles/CBMie0FVX3lxTFBCSGpZc0VkWWthS1k3eEpCRlhSWWJ4MmN6V3pBU0dWcTlZVXJoZ2xacUlaeWQ0V3dWY0YtTUdrd19lNndQTm95RWVCa3JLUk5xQWwyb3lfQk05czNET0NrelNfcnVoTTR3MF9GMk00SkpWdGZLY2ZfV2ZKdw?oc=5) — Facebook 
 - 2026-12-31 [UX-22 路西法 現貨950$ 
 雲林斗六面交／賣貨便連結放於下方留言區](https://news.google.com/rss/articles/CBMie0FVX3lxTE9Qc0lxRW1nRXMzV1JtTUtzU2tROG9mQXpoOGIydnFudFFmWVpKMUxHdXV3b05mUzBwV1E5WFJKTndEZnc3eEtfcEN6M0VLanZ3YnR4aTFLczBWaUcwMnpXanlya1k4cWhESmp5ajNaRklUdE1od3dSVGNwVQ?oc=5) — Facebook 
 - 2026-12-24 [# ** Ux-00藍武士，全新未拆**
@@ -5821,31 +5804,35 @@ CX-15 400
 
 不包運費 不保QR](https://news.google.com/rss/articles/CBMikAFBVV95cUxNX1JyZXpILXhhWGswWERCUlJSRk9LVG5BTW5zU1ZJMHdGZkl1TTVEdVpSM2doZ3hXQzIzdS1DWjNsalpua0VaS2xOOFJJaXlPUzJMNGVUNUZMcTFmcjhwTzNYTGNtdHFFd3RBUlBrOWlhWGJWZnM5ajE0QXdxWUhKQXloeHBtS0I0NmlScWNucHQ?oc=5) — Facebook 
 - 2026-12-03 [賣亞版CX20 CX-20(拆檢神杖上蓋35.65）$4000 CX-20(拆檢）有兩盒$1900 雲林可面交其餘賣貨便](https://news.google.com/rss/articles/CBMikAFBVV95cUxPc0hsWHI5SF9XQTF3T3VNa21NX2kxNVNka2gyc3hHQTJYdWtkZElRc3NXVDhCSlhleHZ3eDVCME9CMldpSE90bTlpYjNXMGRWZ3NIRkM0dDhrQlZhYzV1QVpRSWlnVHN0dm5SelYydEIxNThpV1ZwTkotXzRwVWpiYk1id20wVmRDRl8zM18xTmc?oc=5) — Facebook 
-- 2026-12-02 [售
+
+## 📍 嘉義
+
+- 2027-01-01 [售
+UX-00 藍武士（3顆
+
+UX-00 藍女武神
+
 UX-01 蒼龍爆刃
 
-CX-11 帝王威能
+UX-17隕星龍騎士
 
-CX-15 邪神狂怒
+UX-20 榮耀女武神
 
-CX-20 鳳凰武力改造組
+UX-21 惡魔幽冥
 
-BX35-05 藍鳳凰
+CX-00 扭動海妖
 
-BX-49 蒼龍突襲
+CX-00 黑金龍王
+
+CX-07 天馬爆擊
 
 BX-56 左旋發射器
-
-野牛B賞發射器
 
 交易方式：雲林/嘉義可約面交/郵寄/先匯款店到店+60
 
 商品狀況：全新未拆
 
-備註須知：對商品有疑慮可發問，請勿擾亂賣場。他團同步販售中](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdHFoYmdoVVk4NHVVVVJlMTBnVWpBSW04WmFCaGhfT1F3bXloQ0NsTF81bkRjOG9BY3g2QXhsdVRfYWw3VWFUemV2bkh4ZmRQOU5FRGxZUW0yWkkwQVFXaU1VUmpQSG40ZTJzN2ZtYkNLMm80WkY3YnlFNVhjZUY3bE5QUF9BS3h2ZnJKSGRZd19RZw?oc=5) — Facebook 
-
-## 📍 嘉義
-
+備註須知：對商品有疑慮可發問，請勿擾亂賣場。他團同步販售中](https://news.google.com/rss/articles/CBMie0FVX3lxTFBCSGpZc0VkWWthS1k3eEpCRlhSWWJ4MmN6V3pBU0dWcTlZVXJoZ2xacUlaeWQ0V3dWY0YtTUdrd19lNndQTm95RWVCa3JLUk5xQWwyb3lfQk05czNET0NrelNfcnVoTTR3MF9GMk00SkpWdGZLY2ZfV2ZKdw?oc=5) — Facebook 
 - 2026-12-31 [出清一些陀螺
 CX20x2 $3000
 
@@ -6618,28 +6605,6 @@ Ux-02 $500
 ❗️請依自身能力，理性競標、理性消費。
 
 ❗️結標後會私訊得標者或請私訊我，若12小時內無回應視為棄標。](https://news.google.com/rss/articles/CBMikgFBVV95cUxOM1ptRGFnckd3N0lHdnlUR2RhNFVUSm9tZi1EczZySkZ5MUU1eENhQUZGOEgwcExSWGp2ZnZrX09TZC0wdGF5aW9zUE9vbDdSUEtTYnVZVHdOamFvZDlOdlFqWEtFOW1ZTmVpVU5UamJIVno1dXVKcmVlWVlMbUVTUEo0OUs3UU80a2YxWGl3S3lNQQ?oc=5) — Facebook 
-- 2026-12-04 [台版 CX-20 + CX-16
-【商品】： 台版CX-20 + 台版CX-16
-
-【商品狀況】：
-
-CX-20拆袋 無下場 有QR
-
-CX-16 全新未拆
-
-【商品價格】：3245
-
-【寄送方式】：無
-
-【面交地點】：嘉義市(時間地點再議)
-
-【備註事項】：
-
-●賭博失敗品 原價合售 只有面交
-
-●面交時間請配合我 感謝
-
-●購買者 請在文章喊收為主](https://news.google.com/rss/articles/CBMikgFBVV95cUxOXzNfZDFoMktHRk1ORUplVWFBZjVzVDNTR09jeG5yWUs4bU5HRVFfWXRKcG1pMFViQzNfU0Nxa2pOSHV0NXQ4UFNVaVN4QXMzeHdGVjU3N2tVSVZwV2Nid0VDNWEyTGgyeXNnTjZzYkYtV0FOVTBjWWxBeHhWV3YxV0d4Y3g4emhzellGLXp3QklPZw?oc=5) — Facebook 
 
 ## 📍 台南
 
@@ -6649,6 +6614,32 @@ UX-00藍武神
 CX-20
 
 台南可面交、賣貨便、店到店](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVV9RdFc2enpoTVBDNUpZLWVvcnRUbElDU2lDVFVDaEs4eEF0T0dlcWVmbzQxZk5JaGxjSXNYSlFwT25YSUwzNGFmMGhKXzM0TUNaQmtoQ2lrZlkwOG9FUmpFMmtObjZsSEcxcVFYclg5cVRrbDk4Ykh2d1NYV3lLTWRGT1BiSVFsM1VhZWRTWjk?oc=5) — Facebook 
+- 2026-12-31 [預祝各位新年快樂
+今年最後一天來賣2個白橡木紋戰鬥台（簡易折疊式） 隔板是白身素色板 無貼皮無花紋基本上沒有刮花問題  
+
+怕隔板被陀螺和盤子刮花建議放止滑墊保護一下隔板喔
+
+上架2個矮的戰鬥臺 喜歡的戰士可以參考看看喔
+
+販售矮的戰鬥臺*2
+
+整體還算輕巧 可以用提袋帶著走 後面連接處是磁吸式
+
+好收納 可以放在不起眼的縫隙裡面
+
+檯子是白橡木紋板
+
+售價800元一個 郵寄運費+100
+
+面交自取的地點在台南關廟（住家離關廟交流道約五分鐘）
+
+木紋板總高度40公分寬48公分四方 標準盤用 隔板離地30公分 符合比賽標準](https://news.google.com/rss/articles/CBMie0FVX3lxTE9WZk42SlRCNHVTUHo2TEhtcDV4VUxOY2pTQjE2MmpPUnEwNlF4TTFoVzcwUkxCUmJaXzdpeVZ4dF9ndEdFdUFvTlhrQ3M1M0pSUnJvQkE5MWFBbE9BVHZCN3g3bkpfUGJsVTcwMVVFT20zOWIyNklfUmtVWQ?oc=5) — Facebook 
+- 2026-12-31 [售
+Bx-50抽包全新未拆
+
+$500
+
+台南面交/711店到店+60](https://news.google.com/rss/articles/CBMifkFVX3lxTE9OU09BdnE5SXFycGlFSmVDdjI2WDdXR04wZngyUlNrb2hybVY4RUdyblUxeGVKZElLTWhmcUV3eVBCWUxZUWExUjktRXhmenpyNXBLVW8wZmVVMGZGdzBycjNVcnFyYU9QMlNkT1FEYXpMZE0wWTltRE1nVXV6dw?oc=5) — Facebook 
 - 2026-12-30 [**【售】戰鬥陀螺 X 豪華戰鬥盤對戰組（BX-37 / CX-16）｜台南面交**
 * **商品品項：**
    1. BX-37 雙重極限衝擊戰鬥盤 豪華組（參考原價 NT$2,750）
@@ -7124,29 +7115,20 @@ A賞加B賞一起帶-100
 以上使用賣貨便（都需看成交率）
 
 他團同步](https://news.google.com/rss/articles/CBMikgFBVV95cUxObzFSXzQ1TnV1TGw4dkhsRGFUYjlHX2o4Ry1kRUphUHg3LWhMcE1ITWcxVUtma0ZNUkhpSGFWMjlhTThVMDNmU09iU2NFclJYa1duV1M5NjA5ZEhFUUNPWGhOWWdMQkFxRE1JQzBTWkJLUm5WblNtZzFfR1dSMnZJQ2JEYmdBdzVhY0pYejlWdjFBdw?oc=5) — Facebook 
-- 2026-12-20 [台南新營🉑面交
-BX-37
-
-BX-46
-
-陀螺盤
-
-BX-05
-
-戰鬥陀螺
-
-湯姆貓 野獸國
-
-有興趣歡迎自行開價‼️](https://news.google.com/rss/articles/CBMifkFVX3lxTE16RVhvaXV0WnI1LUxqQ2hiLVg1T2xjX1BuUmFEeE5QWUlZMldLUlp5eWFTTkZTX0pQOWJ5cmJWUURxaUl0WHpzZjVFWWF1bllYSWNjMklIX0Y4SFpDY3FGUExDVU1CdmxNd3Q4Q1Z2ZGUtNUFJbUJFWUZIenFNdw?oc=5) — Facebook 
-- 2026-12-20 [售
-全新未拆
-UX-20 & UX-09 2盒 1600
-永康面交 
-可匯款店到店
-無賣貨便](https://news.google.com/rss/articles/CBMikwFBVV95cUxPVUVDM2lLRUtKcGNUYlE0Tzhwd1owMm5nNHdtZHUxZzhXcFNPTGFLeDl4LXFRdDl5WElfaWRLdGJ3OE4xTDg3Rzh6blRLcnJyWV9rdmp4TUVoNDZ0SWhQZFNsTTdQeHRvYTdoSG5NRVZUN3dzNGdlcG5DZk9TakJQSjB6dDBuTnlUYWdfa2xjTVNxeUU?oc=5) — Facebook 
 
 ## 📍 高雄
 
+- 2027-01-01 [曾毓翔 - 合售 CX-20+BX-54+BX-55 2800 高雄市區面交或賣貨便](https://news.google.com/rss/articles/CBMiekFVX3lxTE9wVlI2Y0dTTmRDSWYtZGFYWGdLZkdaU080RDlfLXU5cUFPRkdXSk4zWllmRFY5a2l0dDNRdFdQd3EtN0hXNWtHUjQ1Rk14QlpKOFlkU0dBdUFMeFFnb0tHVUc3MzFfZU1fV0dCMGdFZmV5WW50MzdVbTl3?oc=5) — Facebook 
+- 2026-12-31 [全新台版原價售，能來面交優先
+CX-20僅拆檢鯊魚神杖
+
+（含袋秤未剪開）有QR
+
+BX-54 全新未拆有QR
+
+BX-52+BX-56 全新未拆有QR
+
+高雄三多商圈面交](https://news.google.com/rss/articles/CBMikgFBVV95cUxOcjExTVdFV0wzQzZNRDhuTjF0NDRzNEdiQ2hLR3cyM1AxVVNXbmtUejB3Y3NTQWpsc1dkUDIyUk50cS1iU1hnYmdHd21PYzlSU0JXY3NYNk1pNFpZMGlsWGpxb0NXN1hoSHJUUnN0eWVCUk1zUk9icVpna0gtZ3ZNd2hkdkkzUzFkUExCbEI5X090dw?oc=5) — Facebook 
 - 2026-12-31 [售
 BX-54凱旋
 
@@ -7176,6 +7158,23 @@ BX-50-02
 娃娃機獎品
 
 不保QR](https://news.google.com/rss/articles/CBMikgFBVV95cUxPUkZQcGhISGRyd2F6ek9mRlRrcGk5dlFsX0ZRSTd2X0Nka0lWY0c1S0ZJbU5TNVlzSVNDQ1I5eWdySXUzT3NXbDFBWjdtLUFJT0hISmpuZGs4S1J5UVVnTUF1VHhHeWRUQW5nbzEycXUxajNpaE12MEJBSzQycFV4ckpUeDZiS1F6X1hiQk4wTnFydw?oc=5) — Facebook 
+- 2026-12-31 [高雄面交/賣貨便
+通行證 BX-09 18 1,100
+黑手把 BX-11 19 400
+紅手把 BX-41 15 450
+藍手把 BX-42 11 450
+發射器 BX-51 24 400
+盲盒 BX-55 10 600
+武士 UX-00 2 650
+蒼龍 UX-01 4 700
+神杖 UX-03 16 550
+衝龍 UX-11 2 650
+鯊魚 UX-15 4 1,600
+時鐘 UX-16 3 550
+女武 UX-20 15 800
+路西法 UX-22 17 900
+隕星 CX-17 1 700
+腕龍 CX-18 13 750](https://news.google.com/rss/articles/CBMie0FVX3lxTE5pVVdLa0h5SmtGdGxXYXBXMWdpRE04T1pzcUN4QTFUYmt5ZHpDcTM1dkhnX2YyUm01MTZpeDJHdDZSd1paR2h0X3hTM1JHUjR4bzRCQXdYRWk4bXhrb3VROHQtSDdWc1ZLajlMLUtMRG4yVGJwbnRpS09Waw?oc=5) — Facebook 
 - 2026-12-31 [售全新台版麗嬰代理公司貨
 BX-52 輝耀龍騎士 $480
 CX-09 焰神滅世 $500
@@ -7772,93 +7771,6 @@ BX-55 價格 850
 組合 CX-20 10 💰2,000(I標）
 
 BX-00異色女武神 2 💰1800](https://news.google.com/rss/articles/CBMikgFBVV95cUxNb1l4NVVOMEw1QjVXNGRyTVRGb0ZYYkJ2ME8xcU5KVW5YWVhadUhOd1R5ejh0MlNnRlhVYjlWYTVYbWxSRHRlNHd6c3dNQU8wSkN2bmRTaTl2VmJ1OW5QOVYxS1ZIeWpBY1phTlVYb19zVm9xVTc4d1FXTjBBWVhOZWtZRzJQc2w3MFRSTzV1SWJYdw?oc=5) — Facebook 
-- 2026-12-23 [寶貝換新裝啦!!準備迎接新的一年囉^^~今天戰鬥陀螺G3店鋪賽不要忘記囉^^
-
-今年最後一場  📢2026年12月 BEYBLADE X 戰鬥陀螺
-#金寶貝童車玩具城 #官方 #G3店鋪賽 今日!本周三即將開打🔥
-
-12月 比賽賽程表
-
-一、12/23 星期三，13:00，公開組6歲以上
-
-⚡️賽事人數限制：#混齡16人
- (賽事當日現場報名，無後補，唱名三次未到對手直接晉級)
-⚡️報名時間：活動當天中午12點開放 
-                        #現場報名 #物品佔位無效 
-有急事離開排隊動線，請務必讓您的前後鄰居知道併同意！離開超過30分鐘其他人是有權利移開您的物品！您就喪失資格囉！
-                        #請勿再排隊時抽煙 #電子煙也是
-⚡️取前16位：報名即抽對戰籤 、無後補⚡️
-⚡️報名費用：#免費
-⚡️開賽時間：當天下午1點
-⚡️賽制規則：官方正式G3規則
-🏆賽事獎勵🏆
-🥇 冠軍｜黃金版「英仙幽冥 B」鋼鐵戰刃
-🥈 亞軍｜黃金版「W」軸心
-🥉 季軍｜黃金版「6-80」固鎖輪盤
-
- ‼️ 再次提醒‼️
-🔆 現場販售三對三戰鬥陀螺對戰盒
-🔆 參賽者請自備對戰盒(官方或自製皆可)
-🔆 比賽限用，麗嬰國際代理的陀螺及零件
-🔆 嚴禁改裝(自制)、盜版
-🔆 比賽結果依裁判判決為主
-🔆 私人物品確認後再離開，請勿留在現場
-
-#戰鬥陀螺X #戰鬥陀螺 #BX #Beyblade #CX #UX
-😍😍😍😍😍😍@追蹤者
-🎈特約停車場:#民族停車場 (平日消費滿1500可折抵1小時-假日需補差額)、#三民路另有公有停車格、#巨城也可以停好走過來哦!](https://news.google.com/rss/articles/CBMiiAZBVV95cUxNeHR6RkJEUkd3X1FVWlBTdFUtdEpBaTU4M1BYUUhGZC1TNmdKTFN4NmdOLWpGemxZMmZUZDQ1M1VWdVozZEJwOUF4OUhQWmwtMF9ZMUJhUWhhYWhHalpFWmNpRm1SenNMV2lPbk92UEZvSnRfNUdxRnJ4SXhOcUNiMk1Na0R6Um5abS1UWTZFcDN2UldueGl3YWg2bmlVakpSdmJHdzN0RGpXQ3doUUNzb2pBeVlWeUdUcVQwLUJyYXAzeXZWUE9jT094bEZacUpSaVhSOUxxbmdsWDhSaUU1Yk5ySWZNSGVhNUNNc2lVak9CNC1JV1pIYkpsc2FmX0lndFRVZnhuR2VTWm9NaEplVlcyVlRXNGlkUG9OZlpEOGxrX2s2WGNmaC1yN2R5QnphclBhUWt1ZE5RX1pBSnMtZVJKQlNlbjRPR2VXcVdCaDVoX3ZZNDhNODR6LTVZMzNOZDNwUTVKQ1o0T19CcDRUQjcyLUNpOG1aQlN1SUlJc2pWV0hXWjIyU3FDV0lwZ0JyUGFKQUV1bGlQdXVRRXVRaEZTYUYwazJwQWNNdlZzWFhSNTd2cEFXUHR5NFhFRnZ6eVZsMms2OGI4YzVKY2pQcXZybXFMcFp0N1BHY3VmZkI2SHViV1lHZnVkWlcxWkduWUo1RVk0VWN4cU93aVJpd1lndTZRc3RPREZxSDhRS1VyVWswaS1YeGxkcm9lSzZCb2gtOWI3SEhuZjBfczBHaTBzUFVvQTViVDFxRnl4b2twT25ub1gyWWdXZUM3RnZjaU1obGtoV3NBQTR2VS1yQWg2U1BsZUZlUHpSaUlDOGczVzVCQkpkc2U0WFVwOUNsNE9iWWl2SkpqTnFJN3lMb1kwWVNRUXJjZWdaTWZ3NE1GNjRScTZPNWFyRWpEVEJUMDNyaTBmQmVZdWhsMzFFWFJhMFIxVGtoR3dTTDlkM3NYWldHQ09YVEJPbHVVWl9qcjM0NnhyZlFpRDVCeUh3Vk40d05ua0hnR0RCWjUzZnRfSC1BOEVubQ?oc=5) — Facebook `麗嬰`
-- 2026-12-22 [閃電直排輪-高雄免費直排輪教學. AWA · Christmas Tree & Santa Claus Drawing. 📣2026 #閃電直排輪｜🎄聖誕節活動抽獎名單公布
-
-眾所期待的抽獎結果出爐啦~~
-獲獎名單如下:
-(獲獎獎項、抽獎編號、參與者姓名、參與梯次、家長電話末3碼)
-
-🏆最大獎 : UX-14 戰鬥陀螺 +BEYBLADE X 陀螺收納盒🏆
-                     🌟27  楊O蓁   12/19    879
-
-🌟UX-03 戰鬥陀螺      14 林O佑    12/19    868
-    (影片左方畫面誤植為13號，以實際抽出編號為準)
-
-🌟CX-15 戰鬥陀螺      21  高O信   12/20    560
-
-🌟BX-45 戰鬥陀螺      24  王O穎    12/19    617
-
-🎁 中獎者請於 12/29前至 閃電直排輪民族門市領獎 (逾時將不予領取)
-✅領獎方式 : 請出示本畫面並提供相關證件供核對，方可領獎
-
-門市營業時間:
-平日 18:30-21:30(週四公休)
-假日 12:00-21:30 
-
-再次感謝大家報名參與，也恭喜以上得獎者
-祝大家聖誕節快樂！🎄
-沒有抽到也沒關係，歡迎追蹤多關注我們，不定時都會有活動舉行哦~](https://news.google.com/rss/articles/CBMi8gZBVV95cUxORDVkbl9Db05yQUZRZGx1YzVvTHlHU2VXN0tIZEJmY19ZVzZUV3A4ZmItNzFiMlRiWF9SbVAwLUJyVUR6d0s4dTJUV1Z0ZlpVRkRrOWxEVDZHZENzMjN4LWdidGpEZ1FDejhrZmRENmozSUVMZWo0aDZfNWxjaXV1dFg3R2lxS1BrYm1zUmxVVHQ2UkZGcUkwdEhaTlF5Zl9VSmJ5MTNwZHoyNzBLSzk3WG50eUJBMG9yR0RWT0JPTTltSERyS3pvSDhFYmxKSWVfa0R2RmxVeEx5NUpxWFl4QkF0VmcxWHlZS1NXZ2ZuUGRIRk1YWTFsUG9YYm5pbnhVaUstRXpqX1BKRUJ4WVowZGJHYlZQSXFRR0FUM1FheDVmV1pkVUtKZFUya1FRbXZDTElIRkU1Sk5OaVBNeWFheUpodXlFV20tcmcxWkZjaHk3ZTJyek9LRTBJZ2NHa2ZEOG02Qm5fLTNVMV9GOVVxbGx0cmZreEtTMHlibzV2OWhuNnBRc2hJc3Ftb2Y5a295QVZxNjZUdng1cS1pNVV1NVpiVEhLUThBZjQ4X1J5R2RUQlN6ZzM2MHFJdDBqUTV4UXJmcmE3dnJDb1h6LTdUQk1tWW1BcTZDUWt5V2h0SXliX0JyWmhQTWpzMXFIc05ncXU5R0hxRXpGb2t5Z0gtYlM3cERTVm9ybDR2eTVBdjhBWHF6WFZuQWloUTZFX1l2dzc1WUdkMFNKOFRPNE9rMzVtbkpuck5MVmRqMzkxd3dfcWk3MmNJc0w3c2VvQWhqR2RkS0U0cl9iazVoOTBqRWl4Qm8zNjdwLUdkOFkwdTZTek4tUFY1NnpoRXB0aUhya2R2aDM4Y2dOVllmRlRSeDFJQmNuNGh3TnRSdTNWYXRsNEQ0ZFZhLUI5QXI0aWtKQ2NIVExCZ2VPa1J0bEw1dFk4N3ZhTkttXzN0YnF0NkNvQWdjQ0pjYW9ia1c4UUNpWkZYZk51TXItSXN0cDJmRlcwRjBGXzF5UDJGSTJDNndCSUNmcDBTcDZuXzhmZ3lEVEVuUVNEVkFzZ3Bzc2NUZmVYLVFKbnJiRmQyUUxFcURXcjZQcVUzWHZTaVBtd1Bjc1hhWDFYX3NPNGxWWTlrbk82cTgxRGM2V284NDhQdTFXRG5qODd4WWtaSUFHXzlzc1E?oc=5) — Facebook 
-- 2026-12-22 [日版BX-53戰鬥盤組 $2500（只面交）
-（現貨）賣全新亞洲版戰鬥陀螺，有QR可掃
-
-CX-20 強化組（J標）$2000
-
-UX-15 鯊魚（J標） $1500，2盒2800
-
-BX-52 輝耀 $650，2盒1200
-
-以下確認款僅打開外盒確認編號，內袋未拆,亞洲版有QR可掃 
-
-CX-08 01 魔犬烈焰 W5-80WB $700
-
-CX-08 02 巨鯨烈焰 M3-85HT $400
-
-零件組1-70、3-60、5-60
-
-R軸、FB軸、E軸、B軸很多種可選
-
-實際數量以賣貨便為主
-
-鳳山、鳥松可面
-
-或賣貨便下單：連結在留言處
-
-晚上6點前下單當天會寄出～](https://news.google.com/rss/articles/CBMie0FVX3lxTFBEV0dneWFFYjJ1NXJfUEFQWHNXY3dzdVU0VHUyZE84S1dtNUpEQzJVZmlBeVFaM2xxQ0hvTC1uOUl0TUZUb1FUWVZ3TmM0ZkJ3RVpnTmtlVnRYZlk3c3Z4MWNJeDJZQVh0WkwyZHNkelQ2M1lCdGU1R3cxQQ?oc=5) — Facebook 
 
 ## 📍 屏東
 
@@ -9180,10 +9092,50 @@ Line ID：@782dsqxe
 #戰鬥陀螺
 #BEYBLADEX
 #台東戰鬥陀螺](https://news.google.com/rss/articles/CBMiygdBVV95cUxOTE51X1BGdS02bFpuQnhwNEFkVW96dEdPNHl1YnBQbDVwMkZsOU9rQmRJaGxsMWhjOWRjRjNvZ09WR2lyQ3BqbzA0TEZsSDJfYnNoMnNzQ0phenlVR2hBSTNDQURkd0R5VlNBYWV1SklSYllnaUJJN2U2TFFOUmFoUFhJOTA5OFQ1QXByaE5BM1B4R3hDMjQ1Y3Q5STY3NnNPSTdUazljclVhWmdjU3MtZ09vSDNaM3lRd3MtY0RfcTNMRzRBaXJILTRPS1NFOUM3R0RWaWduX19xVVVueWJCYlk2bmtfeXp5T2VJMGVWV2dXRTU2VFAxTlhRSUZZQU1JMXFELUtuQXdYNnd6Z1c5V2ZwQXpCbXBKQW92WFhocjlIOGhrU2Q1LXNTUy1ZaG1oWHJhNXdyRHQxbXVSamFTRzFtWlJ6akh4NXBzOFdXZ3BMVlkyNldLWnZ3UlY4YmQwTEQ1cEJsNXdvb3RzYXBORVBsV3ZXRW16NXRmUkxLVHNZeDJ5b3MwTnNlWXMybGVScV9qaVFKXzVKTEp0MFVsVTh3RzNWcXZRMnFGaThPRHMzWExyTFFhR3BiNzBoYVhMUi1rN2FYeXVZbUJ6QUpZM21rVmV6alZCREdhcDJPYm9aZDROUnlRa2lkR3JyQ3AwZXhTNzNhZFMzQ2pmUFRDVnJXVGVhQ3ptemlkUHoySFBucmFmZm1PWXhmZVlNRkxKMkgwbkF6YUJyZWhRSWc1X2dHQjQ5X092MFZaU3QtUWJveDFWQzF2enh1aTFOb1huNnJ1b0Z5ZW1zX0lid2ZTYmg5dENwUktTUlZIeWZTWTVPLV9idFFYYlFQQ290MjZmUjNra3BxeDRJemp3a0JlclpZX3ZRVER1V2dReHNUaHlaTjBFYmNEU1MtZFctVXd3SHE4eVhFUzBHaFZhWkxJc01odXZoTmtoMzE5WTEzbDZ1WXVQbXhPWXgxVEVja3c5TDdMMGxQR0JDTmZUWldfQUNmMW5OTWtTQTJOMktMcmh4d25rM21RdlJYallYMHRjZ2M4V0ptajJCRUFIU2llY0pRRWJqYU94TUhFcGQwRmt2NlR3Qzl4UzFrMERXd2tOWTVGSFp1SFp6S2N1OTJCeXExMjdRemctQUVZTGdaeEFiRmhXOTl3LXBPTHd1ZG9XWktxbUxZY0tReE5IT2xwVFhJLU9ua29iRnpzT1hZVmtpZndPVjBXTTF2azUwdDdDM0RUbXFRN1J2UVVBc1AwZjE0SXV6a2pqZDhaS1BBY0VZc1VDWUdjWkVB?oc=5) — Facebook 
-- 2026-12-02 [已售 BX-48 抽包 600 台東市面交或賣貨便](https://news.google.com/rss/articles/CBMie0FVX3lxTE1QbTNKMkttWGoyQks0RndxTjlOUlFLaHQ3cnd1emFiRjVyRXc1ZG9YQUVCSVcxSUF2bGhvM1BuU1F2Y2pma3NqcjdSWkxjN24tMnFaLUdjaHhtZzFuYXh6SjRfTkNaMi1tQ19tOGRzdk50N0JhUmxCV1dJQQ?oc=5) — Facebook 
 
 ## 🌀 未標示地區
 
+- 2027-01-01 [售 皆為現貨（紅空力我回家補上）
+日版紅空力1:1300全收25000含運
+日版武士K無QR1:600四顆全收2280
+日版天馬爆擊無QR500
+日版公鹿2-60D 450
+日版海怪3-70O 550
+日版巨神無QR1:420
+日版巨神拆檢300
+日版UX-20拆檢秤重1100
+日版UX-14隕龍600
+交易方式：匯款留20賣貨便+38](https://news.google.com/rss/articles/CBMie0FVX3lxTE94eGZwemxGVFozazEzRGNnVjd6Z3VHMTFKWW1zRGJKamRGNTFVTjZHZVI0Ny10Mm41WDYwbEhpZEw4ZWtXenZRMm5VVWhQLWpFWGRHZnlleXQzdk9PMEQ0ZFN0NTZIMmozM0QwS2IwSnlPMnFHZ0p6SFNOMA?oc=5) — Facebook 
+- 2027-01-01 [售
+全新BX-55-01 （僅看號碼內袋未拆）2組
+
+全新BX-55-02（僅拆撿1-60，不錯緊、夾軸適中，有實拍影片請私訊）
+
+全新BX-55-04（僅看號碼內袋未拆）
+
+全新日版紅空力38.8（無QR)
+
+全新頂重日輪37.51（無QR)
+
+全新未拆袋藍神杖+ 惡魔紅蓮V2
+
+全新藍武士K軸
+
+全新龍王閃擊（有QR無1-50固鎖、無I軸）
+
+全新EVA收納盒
+
+CX-20台版QR（可匯款購買）
+
+BX-50-03（有QR無FB軸）
+
+日版UX-01（有QR無1-60固鎖）
+
+台版UX-13（有QR無1-60固鎖）
+
+一番賞
+
+D賞：收納盒](https://news.google.com/rss/articles/CBMie0FVX3lxTE5TMzJGMG5keGdRLVpHS1lKMUN3NHRQZFVSS2pBaXlNbWx3ZndPd3BwSWJyY29SaG9fVDlZbGpWTkUtMVBPdmRuTkYtTmt6cWEtcWJVYXRld2hHWVFPV1IzSGN6ZVZySkZfMUFDRWNRMl9fYWg2d2ZrVkFLVQ?oc=5) — Facebook 
 - 2027-01-01 [賣全新陀螺 及 配件（沒有美版）
 ————————————
 35.38藍神杖(A1.A3)$650
@@ -9244,6 +9196,13 @@ B軸$100  BS軸$100
 龍王閃擊$150 蒼龍爆刃$150
 騎士圓甲$150 漆紅暴龍$150
 黃蜂要塞$80  ](https://news.google.com/rss/articles/CBMikAFBVV95cUxPY0hPUHdPOGhXdEdCMXU2ODE2UThPNlVVRkhKYXhWQ3BuWVdVV25uT3dGZ1NSUnljZHhHX3RxTUhaZjZISTEtZG5rb3k1cE9ZNko1R1VoLU80MXdQb2JZTWsxVzZySDRDamtUMUFVb2ltOWZTaW56S0kxaUNQY19jQ3hnNWV1NjdYX2VxZlhtamk?oc=5) — Facebook 
+- 2026-12-31 [新年快樂!!!! 新春抽獎活動開跑!!!
+
+留言任意文字 抽 代理版  戰鬥陀螺 CX-20 共兩名
+
+1月底抽空抽出 
+
+感謝大家這一年的支持  祝大家新年快樂](https://news.google.com/rss/articles/CBMi8gVBVV95cUxNR2VsRVAzWUdtTjFXeC0ybkRvUVVpeVJSR3dOOWRRVVFjdGtmT0FYZUpPcHp2UUxkenRZdG1TdmJhY0VRWkRlMy1LMEtjZ3JzUmx5RTRTV1ZWWVp3U25SaUVlNmUxNjlDWmw2TjFPU2JGNzdVVGRxN0k3cndXY1FsT2Joc05UcjRCWTZtRUo5ODNVcVlNS19CT1hzOEFXS0Iwcmp2WWJFNHhZWS1vLTNISnRWcWNIVjFKbW94WVloUTBSUGhCaXNQZnBiZDF6bmdkcTZHcnIxeHRUUEcyNEFCS25jWUFLbURPMFN0b040U0gzb0pCWE9aYUJ3SzdGNWduNGhZRjA3MkZobDlMT0poR0g1V3c0ai1fWUhaV21TUEtXTlhhRHVsMmN3R0xZWlJXNnNWNy1RSE1TcUNyR3VhR2RFYWozV2JWMGE0cGlvSXBwV2djTjM1eDc5SlcyU0QxTlFJRjhwTTNLaVVkX2VqWmxjWkV2bm5QRk9JWFVnYnlNYXIxcTdaR3RnRkplaXk0M1VTTVRhVXdEd19sLWxmeFBsNEplRnEzVlQyekNYblFZVjNfTkF5S0VRYXNKX1BRcXZ2bS1ISmo0Rk81TE9pUTFNUUVvZWxnYjJfak83ZUh3RktWMlBDMWlaNEZyN29OZ0VjWTFVZHpvanVtMWRXZnFrLXRRUUxlWkdjX0RKbjd5UHRmQnY3ODZwQjBnVXdlSnFhR1F5ZTBMR3pzSndFcENOUUd2elJJWVJ3QkVTYXhFQzlrUUlnVTJlN3FYMWRCR3pmX1d3QUl5dk44YmxrMlJud2hOSUJTOWlUUlBzQnlQNGJ2X0NNVEF5SDdPbkRXaXBUR1o0ZUpZR3ZDcHRjdkRfdElWMGY2eEk3THY4QjNOOUg5S1g4WFBPYkgxSWhqajhrc294bTFtbExiTEdQU1dTaVh6Y08xUW1BVTItS1ZJaXg5UndHck1ObkdBaE02SDZZdWtsZm1qUDNkYm95RVFB?oc=5) — Facebook 
 - 2026-12-31 [售‼️陀螺&一番賞現貨‼️
 台版一番賞D賞三款1組$400
 
@@ -9302,6 +9261,18 @@ https://myship.7-11.com.tw/general/detail/GM2605149283262
 現貨 UX-00 紅空力天馬 日版 全新未拆
 
 售1000](https://news.google.com/rss/articles/CBMie0FVX3lxTE9kWXFHTGVEcEdNRVVmVm45RlZCNEFfc2gtNmRTSExabHM1YVhObGluUzBmNXViUVR4MVYwTF9FMmtJNVZ1TGl4YkRyM3RvTnRUbUtmUmRmZFpaUUhJcEtlT3VSejd3RHVTeVhlQXJ4VTVPTHh2QTZ6ZDhZaw?oc=5) — Facebook 
+- 2026-12-31 [# **#售 全新現貨 日美版陀螺**
+1. 日版 BX-55 荷魯斯未拆抽包 （有QR）$600
+2. 日版 UX-22 UX 路西法 （有QR）$800
+3. 日版 BX-11 黑握把 （有QR）$300
+4. 美版 UX 美洲豹 HN $600
+5. 美版 UX 鮫鯊狂鱗 4-50 UF $550
+6. 美版 UX 鯊豹雙拼 $1000
+
+留言區有賣貨便連結+38
+今晚23:00前下單可當日出貨
+有興趣可以留言或私訊
+謝謝](https://news.google.com/rss/articles/CBMie0FVX3lxTFB5c08yTEdhVkJYZm9pcnYtOEJ3ellxX2tSZV9NdV9Oam5ZS3MxWG9yN3BkUXVvWHJSVHNIVUt4TXpQZkFlNGxNNkFmRm1PREtWMVpaMkl2WF9YbGIwT1RXODZnVnQwRGo0cFF5b2gzTU95THVRYUpQMldCTQ?oc=5) — Facebook 
 - 2026-12-31 [售
 CX-20配件
 
@@ -9342,6 +9313,20 @@ LO+HN +UF $88（剩6
 https://myship.7-11.com.tw/general/detail/GM2612151228069
 
 北北桃可面交/賣貨便](https://news.google.com/rss/articles/CBMie0FVX3lxTE5VVkJrTFJZM0VPakFMQmI2dnhxdHZpRXVyMko5UlZSRDNSME9KbjgwcWx2VV9VX2lDUnUxOG9fdE1sQzhCWlBIcUMyOXVubVp3aFFuMmhEcFFlaFh5dHJUdko5VnJ6Y05vWW1uUndIZ184TTJfN1RPMzZFQQ?oc=5) — Facebook `7-11`
+- 2026-12-31 [(emoji)戰鬥陀螺到貨～
+
+直接購買 不發號碼牌
+一次買一組 可重複排隊
+
+BX-09+238元小汽車
+BX-34+208元小汽車
+-
+可另外加購
+BX-54+BX-57
+BX-52送積木包
+-
+//6歲以上才可購買
+//汽機車請不要停在隔壁私人土地，上廁所請去加油站、文化二館公共廁所](https://news.google.com/rss/articles/CBMi7wRBVV95cUxOV3RQQy15b05yaWU5bkRSUUlnT1JyaUJiT0x1aFV5TzA4b3Rsa1pHQ3I3aWNyZTB3YXBFNUhubDVTUnJhdGx6dW9HX1h6N0pFUl9aY1ZmdUtzQUtadUVHZnl0SGRuckJIckNvMnR1SmFfMGNYSVJQQVBRUW96TXJvOEhLZTZlTy0tZWhtZDBHRXV0d0RJRnM2aVpGQ29JNERPYkJocXhSOHlmY0pBMVlWQnNlSThUTjBGLUNTNE5pazFXc3ZNWGVnZXJlWmYxZ2JHc2ZxdUh3T0xQZUlWODRXRzk0RS1wRFNxZUdHeVBxWHJ4UFAwWHhiOWZURkdVcmpqRF9JNWhhSklGT1hWeFlndkRUX2dJRzExclJLcktyTzBUSHhXSVBLS2xwZl9qQjlIQU56akE5RzBlMlBDeXpuTFREdFdqOThpQjNWRUhyekptOWZqV3lTOUdkc0xrN1JZTXNlU3ROXzd3d0k5dFVVaHplNXlBWW1TSVJyWlVXZ05FLVZxT2RkZ1EwbE5CREJiclhSM1ZaU0s5V3JGeGpGSmNsUHpWaTJEdmFhOFFKQ3lsZXI2VWlDV2hQS3c0aV9LMHNYSG1UbC1HRDFRWnlPMFdLWHY0WXo2aUx2b2ZOSHVjTnN0Qk05cllFRU5penIyY29VeHJ0dUJhbERhQUFCcHVOXzZUZm5Vbko3b1VKM3hRc0FNUG5Gei1UWUFjSGsyVlloTGRtcjM4V0hRMzRHV3UxanJDaDJVZVRzWGl0M3g0RmRPaFZ1OGliWFpQY1dHd1c2eXRhZXA2YUlDVDdscjR3ck9INHZIdUFrSTI1Yw?oc=5) — Facebook 
 - 2026-12-31 [清邁順路代購
 金龍王   750元 不含運
 
@@ -9431,6 +9416,9 @@ https://myship.7-11.com.tw/general/detail/GM2606221535503
 $1999(免運，另回饋49酷澎幣）
 https://coupa.ng/cskYLQ](https://news.google.com/rss/articles/CBMie0FVX3lxTE5qdHJYVjY0R1VkaVhrR1R5RkF2ZlVOZzdIMW9FaWNhNHhtUlJTMTAyNGJWZl9zcDFBN0FHZkVqYVMwbl8wSkV2NXpYZ2pWTG5pZXFxb2h3bnFxeUFRSzg4bEJMc3ZTdFo2WEZ3UjZQX0Y4al9QWUZXTDlIRQ?oc=5) — Facebook 
 - 2026-12-30 [momo購物網揭「年度5大消費黑馬趨勢」！戰鬥陀螺、狗狗衛生紙都上榜](https://news.google.com/rss/articles/CBMifEFVX3lxTE9QS2o1RFdaQ0lBSEVZeEIyWDF4VkgyNWlEZzBwQkpEWU40SVFJV01qUGtWYUxUdG9xSk0zbjA5VjhEOTlNcGhnWDBLWEdzQmtjcGdwZjBlY0pkaXBaeWdZM1pQZXFubUZjZ1VHd1FhMnBVNWhmWUV1ckRfamvSAV9BVV95cUxPUjVSd284RHluYUhCWHJFekNTaVlieE1CdGpoSEJrMVNzTXplVVV4NEdkZTVzTm1nZG40RU5xZTA0NGVNY0ZwR2FYV2hSM0FQa2c2NlhrZzBxdHJfdG9Scw?oc=5) — 經濟日報 `momo`
+- 2026-12-30 [陀螺補貨🔥
+
+BX-09 通行證 $995](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQUpzWWN3S1llZ1A4LUtyaElJRC1ZWFhSMElBUVl3SjdBSTBYUUllV1YzMkwzaVI2d1BaNEVxRlNvbl9QUHliS1NJaHEzajFrTFZsWWIzYlpQM1M2bEdFb2pKMEF2SkxOQ1lsOTJweHRFSjJXSHkzS0cza0VBS0FrRVNCT25vUk5ZdDE2Y1JfS1oyQzd2d0FWTHR1c01leDJWYXF0SDdSZVNxcmF0UGJPQm1uWFhPd3ktT1l3MEM5bjg0M1pTUmM3aVotSmhlWkdQbWR3YUNR?oc=5) — Facebook 
 - 2026-12-30 [全新現貨當日寄出 （自助下單連結於留言區）
 （日版）通行證$950/個
 
@@ -9587,81 +9575,3 @@ BX-48紅爆刃上蓋$500
 喜歡的朋友歡迎留言或私訊，想要的要快喔！😊
 
 #順遊好物 #戰鬥陀螺 #日本代購 #現貨](https://news.google.com/rss/articles/CBMie0FVX3lxTE1DT25KcnlCU3VNNjJvUzJDclBpNjRacTNQU2JieHJvY0RLOWFNcTJKSnJmeTE1THN0SWhLcFFjWTdERFJKa2FXR0VVamYwdDFUNHl3YzJGbFJjSlhRS1dzTmkxSUcwNk9yRzZneXJ6ZnRScUtxWjRhMUZzdw?oc=5) — Facebook 
-- 2026-12-29 [Beyblade X 凱旋極神 BX-54
-商品名稱：BX 54
-
-台版｜
-
-全新未拆封 450
-
-拆檢無QR    400（上蓋重量39.90 ±0.02）
-
-配送方式：7-11 賣貨便 + 38運費
-
-https://myship.7-11.com.tw/general/detail/GM2610147977835
-
-⚠️ 購買注意事項
-
-商品為大量生產，無法保證外盒完美無損，有疑慮可以私訊看圖
-
-會看買家取貨率，取貨率過低者請先付1000訂金。
-
-請確認要購買後再下單，勿隨意棄單。
-
-出貨會妥善包裝，建議收到商品後全程錄影開箱，以保障你我權益。
-
- 如有任何疑問，歡迎私訊聯絡。](https://news.google.com/rss/articles/CBMie0FVX3lxTFA5dWVoY201QXF3cERhbzZYWDBMdXBrWmNpWVdOazdjOTNhaURVSE1TajVVcVVLNG1TYVRuU2xvdldPbzdZRVBWeTBDbDZWZlhZUGxKYmN3YmthSThlNEJaRFpiUmhJMXRfZWhqUXlVb0RSSGVKS3FyQXROdw?oc=5) — Facebook `7-11`
-- 2026-12-29 [出售
-2手小黑鯊/石頭人/異色爆刃/UX-10 地獄犬160  5顆  
-
-石頭人/UX-04異色爆刃160僅下場一次](https://news.google.com/rss/articles/CBMie0FVX3lxTE15YWt3VllEYVkwWFBtZlpZVXdSMW9WYWpIUzBBUnRLZ1NjdGQzMkdjS1NCVUVpWVhiMThWM19Wc01qXy15dEFoenZsbUdIaE9WQWJhOXZQazFHZ2YwSElrZF9nNXRvZmtLM25IVDJpQktFNEdxNmEwUjB1TQ?oc=5) — Facebook 
-- 2026-12-29 [售 可今日寄出 在台現貨
-UX-22 900剩1
-
-BX-55 650剩1
-
-匯款訂金150
-
-剩下賣貨便貨付加38](https://news.google.com/rss/articles/CBMie0FVX3lxTFBBN2tkR01IN1lxRDkyMTFDaG1pa0YwZWItVGs3cHMxNVd1dEd4Y0F6THlZTmZVbnZXNGxkc0M2NldNNVd2Mkp2VllYb0JsR0o4WkxEbEZPcHU0WF9HZUhad2pMQlNYYW9XaWlNRnI1Tjc1MVBvbklITHpjUQ?oc=5) — Facebook 
-- 2026-12-29 [美版陀螺現貨，賣貨便交易（店到店取貨付款）
-• 爆刃 Buster Dran 5-70DB
-• 透明龍神 Cobalt Drake 4-60F
-• 木乃伊 Curse Mummy 7-55W
-• 巨神 Suppress Superion 0-70LP
-• 獨眼巨人 Glare Cyclops 7-55FB
-• 美洲豹 Seize Jaguar HN
-• 梅杜莎 Stun Medusa 9-60GB
-• 颶風 Hurricane Enlil IS 7-55T
-全新未拆，美版現貨。交易方式：7-ELEVEN 賣貨便店到店，取貨付款。有興趣請留言私訊](https://news.google.com/rss/articles/CBMie0FVX3lxTE9QZHdmSy1KWE9GQzdiWmRjeG1YcUhNLXdiYjBxSC1HVVRvV3VfVkJkN0YtYmpnamRzWHZtaHJFaWMtN3FHT0syOGU2M2pCMkRBUmlGQkVTYWZyeFFZVmlVeFBHS3RpWnZCRndDZ3E0S24wbU41U3hjNk5Ybw?oc=5) — Facebook `7-ELEVEN`
-- 2026-12-29 [泰國陀螺代購中
-12/31回台寄出，賣貨便交易
-
-CX-00 850元
-
-UX-22 950元](https://news.google.com/rss/articles/CBMie0FVX3lxTE9nR1hFS3V0c1F0cWZOdC1FeDlheEtJS2dkR293ZDVfRjNxdmRyZHpEOFRoOVRreEc5ZE9PRlVMOUpLY1ViUVVYQ3gxMDlaaDJNcUlCQU1iWWhsRjVfTk1MN2J3c05mSVY4cG95bGg5X2ItM21zVVdCOXduYw?oc=5) — Facebook 
-- 2026-12-29 [【售】日版陀螺現貨🔥 日本補貨倒數！
-行李箱的空間越來越少了🤣
-
-把握最後2天的日本補貨機會！
-
-・UX-22 消逝路西法
-
-・BX-55 隨機強化組 Vol.12
-
-・CX-00 巴哈姆特爆擊 黑金屬塗裝
-
-・BX-23 鳳凰飛翼
-
-・UX-03 魔導神杖
-
-・CX-17 獨角極變隨機強化組
-
-更多商品及價格請直接參考賣貨便！
-
-回台前還會陸續補貨
-
-有喜歡的記得把握機會👀
-
-📦 全部現貨，1/1 回台統一寄出
-
-🛒 賣貨便連結放一樓](https://news.google.com/rss/articles/CBMie0FVX3lxTE02ZGZ0enVOOWRUNUMwcVNzQmhNRFBYQjZWX2wwYUNhVVVLVTR2TDhYREh1c2hPdlozVXUyZUJ1dF8xeWtCSE4zb0RpVDZ1LXhBbnd4anVBLWR0UExJSERoOEFmMm43d3o5U1FLMkYxSXozbG5tLXRmRXlRNA?oc=5) — Facebook 
