@@ -1,6 +1,6 @@
 # 戰鬥陀螺到貨情報（全台）
 
-更新時間：2027-01-01T19:11+08:00　今日新增 54 筆
+更新時間：2027-01-02T02:53+08:00　今日新增 0 筆
 
 ## 📍 基隆
 
@@ -8944,50 +8944,6 @@ BX-23 鳳凰飛翼 台版 NT$640
 #RC漂移車 #遙控車 #無刷漂移 #RTR #模型車](https://news.google.com/rss/articles/CBMifEFVX3lxTE9hdHZ6amNLSVhVYk5ucUlKZjVjQjNqd2VfXy1fU2pZeHFsNE9qM0FGOW01Z1pCTVhEbFNTNFVKTmR3V25idXdRMnFMam9ETFZuQktvMEpZZVN0X0Jnd3F6N2wwSkRwQ04tT19vdXVSV2tFUTd3eTVVLVg3U0Q?oc=5) — Facebook 
 - 2026-12-11 [玩具e哥花蓮和平店- ‼️更新 12:14已完售‼️ 🌀戰鬥陀螺少量到貨🌀 開賣時間: 12/11(五)...](https://news.google.com/rss/articles/CBMic0FVX3lxTE1IRkVEX0hDbTMwNS12bjdud0MweEEzeC1jYnRzSXdPT1p5T0F0Q2J5a2RpOEJXcHdGSkpjYTJJSUdoeU05UW1vblJ3MXRwOWxnb2E0WDE1SXEyUXUzeG9nYlh2UzJBNzRTTjRJUXlCQzFoMDA?oc=5) — Facebook 
 - 2026-12-03 [Fun box戰鬥陀螺抽籤購買公告📢📢 🔥 限量商品・抽中購買資格後，再到店購買🔥 ⚠️本次活動抽籤連結於貼文留言處點選，每一個商品品項皆為獨立表單，請依欲購買的商品抽選對應表單。 ⚠️抽中購買資格者，須於指定購買時間內至 funbox 花蓮店完成結帳及取貨，逾](https://news.google.com/rss/articles/CBMixAdBVV95cUxOdjNIMDNyN2R6THRJQUxQTm9RTlhuUFZaNnJZRVFWUEx0Qk0wRTBUVktSLWlYMnhwNjBDS2lLd2tTeXZBb09JYl92VXZwRGozQWlFNWt3WFlCUHZSeVRHOTY1ald4dTJWWVFnallXc2lPbXlsdnYtWXE4dnpveVcwcUxEdkF4U0VpNWJVSzZvRm9XdDRRRENGZEdrZ2t1bjdxQmYtT1l0VWNBZmVKcXRycXE5d0ZUU1lUbHZUX3VleERpMk5IVWdqY01qRG9YU1BzaHl5VGZmWVZDLXFHcE9fV1VZZnI0aUR4bndkalotNE04a2t6WVFJYWtHbkx5eFZJRlFMeHotWjJnTFM4U0pmUEpObThRR0VRczNTYnA0VTRQTmZxSmhQdEk1TG1RQUxqM24wcnlTTDd4Z3FNSGZQZENRTXhOQWRKLUczS3htZzVvaERLVXMyWjZHakZnREQyazdjd1R2aDEzbjhYMm52YzB4MDFXcmJRQXhzUWxJLXpEVXoyV1ZuZUhIZUo3bzByUG56cHd3ZDJCSDVwdzNzaHhDYjhvZExvLWxQcjNGQjZnWjlaYVpwMXExXzd0Y1dET2xhUkRzT0twWkkzRGd1U3pJZFV0V08xMzdnbXRpSWg2WXlUUHJyenJwMWx2WVZ3RnpOd1MzcWVQZDNobHNVR1haZDhjN0U2LS0tcXZRWl90VHRuVXQ2eGx1OHVvdUNfWWZhVGRaRWEtTHBLSDl3anoxRDlEMldnNnRRMERJd2NxbWVwTnZXVm5fNHppY0dDWDFlNlBvdnRqeFNtUWZPcHphWFV6Z2EtWXBkaE5Cd0ZzNVJzWnJZXzFHVFRvb0h4LWhpdVR0dE94V3pGY2tKaFNkMGlFWGxOdi1mUC0tZGpBam9DYmlWOEpIdXM4WWl0aEV6STJDXy0teWU0Y0N5ckJSVVgxWl95a1VQcFViVURNQW1iaElnUThPSFdxVVVNVWV4cTl5LUtCN082SVVYdk95c04zb0Q2dnlpdFZlejZ6Y1hMelhoSElFY0FGQ1FoaGtXWGU1UFBkbXpUYVFEWE9TYzNpVGlsUFFaSmZmSjYwTGd1bzlWdWlIUGl2Y25aSVhmYXVpWWVuSTdTRUkyTGRxUEtrS0N6TmQ1cU9PaEVZUmdmaVpOeFhsdFN0QjR6Y0thV20zZUdZTENPckhWX1N4LTdsQUEyQXZLRDR5bkN0VUE2bjBtUk9TazhXU0hBbUlIWC1RU1g4ZVJDUk5uZV8yUndleUdzQUE3anR1c1Z4Zmln?oc=5) — Facebook `Funbox`
-- 2026-12-02 [玩具e哥花蓮萬家福店
-❗️❗️G3比賽 賽事報名❗️❗️
-
-參加人數：公開16人（❗️6歲以上❗️）
-活動時間：約1~2小時
-
-比賽時間：
-12/12（星期六）13:00
-
-得獎商品🉐：黃金英仙幽冥
-
-📢報名方式：
-當日10:00開始可在櫃檯領取號碼牌至46名發完截止，比賽前15分鐘開始報到與抽比賽名單(抽16名).
-
- ❗️排位順序依照號碼牌（當天會用抽籤方式決定比賽順序）
-
-⚠️當日報到人數不足時、現場會提供候補名額
-❗️候補只接受現場報名候補❗️
-（🈚️法接受電話☎️預約）
-如有不便敬請見諒🙏
-
-❗️所有參賽者需聽從裁判判決不得透過第三方錄影上訴❗️
-
-⚠️本活動相關規則，店家保有最終修改與解釋權
-
-歡迎陀螺鬥士前來同樂
-
-❗️如有比賽相關疑問歡迎私訊粉專❗️
-
-本公司擁有最終解釋之權利
-🔔請務必按讚粉專 加追蹤 最新資訊不錯過‼️
-
-地址：花蓮縣新城鄉嘉里路15號1樓
-營業時間：10:00-22:00
-
-溫馨小提醒
-🎒 賽前裝備準備👇👇👇
-❣️1，確認零件正版與合法性：只能使用正版官方（如 Takara Tomy）戰鬥陀螺，嚴禁任何塗裝、打磨或增重等改裝。
-（代理規格：須使用 2023 年 7 月起台灣麗嬰國際正式代理的戰鬥陀螺 X 系列（含發射器、競技場）。）
-❣️2，準備三顆不同陀螺：3對3賽制中，3顆陀螺的每個零件（戰術盤、鋼鐵輪盤、軸心、軸尖）完全不能重複。
-（比賽進行-結束三顆陀螺不可更換）
-❣️3，自備專用戰鬥盒：必須準備可以收納 3 顆陀螺並明確標示出賽順序（1、2、3號）的專用盒子。
-
-請記住，如未完成賽前裝備準備，比賽開始時則直接取消比賽資格，請悉知謝謝🙏](https://news.google.com/rss/articles/CBMingZBVV95cUxQRkgtMGhRb0RpdDB5dE1SUHBJWmJqRmRQekVkNDRlQWNEbjd0bi1NTEpRUlNDNUpsb05UclNQa3hWVDUyNjh4VkJVbTVZSkZMR1ZkWm1NWlk5RG1WYmpLVGpBNTZMZGFVYjBPcl9pMDZNTms1X3NVNVVkTWxjS1NEbTgtckZfUkpwdmlncEhtTnVJblYtWXdsdWtIYmdmdFBSVEFjLXRiZGRTQ2Jzb2xRSk9wX0VMNWQzNGFGd29VSDBMdXJjbVp3WHpIZExNNnhRc1NQWU8tYXJIVGtJU3FUZnlWc2pldUJ6eXBIcDJJaDVGVEhkR05DV0N5ellFYTVscm1ERGpsbm5ONW5oeTE4YUx3U01HUmw3SVpSdmdKWTZtdHVfZS1XMkJwbGw5TkFmU3IxU0ZZSm1YVndUbFhEUlBXbkhpVWZhRmE3M3lrWDFuQ0NOS3NyZzZQSUluSG93a1c0LTEtd0M1bUN0bzhaSFZCNnB4Z1lLM2l3WXJZZzljcWpuV29Mak82bTlDRGpVTTJWaDZvcU9UeUNhMW9ITkZ6bTZuc2M3WUNfQ0xZOFVITXNEMnVkbGpzR25XYzlwamk2d0c0MzN6d2Uxang4NnRUcl9KQ1RKaDZOVjl6YTc4U0R6SjlWNmhPT1YtY0JrMHBNV0dSYy14OXZzQWxnYi05SXQxQ28xVTJsQ0h3RWI2RUpFaDdYLXU1dVNvV0JDMXEtSGFyMmYwY0dXX0ViWnJOdVRGZ1llSHpEVVlkcXh6ek5scktjcldoTVo5OHNFNGx5U05jRmlYMjI0cGxNM05HYUh0SEwwbTkxMjJjYlMtcm5DX05WRE5OUUpEOEdDUnBrNXFmQmo4aV83N1ZNbTZxNUxORG4zTUI4MFRqQkJPR0RxUGlrVzZzVmsza2NLT0VwbjlGTTkxckx3bXNMTVpLRnJtQ1VqZG82ZDZmcXk3SG0zUXpjNjBCMVlScUpTMW9XdVVKdzg3bmxrVm5KTjA3RVlnOFozc01YeDJOQWp0Y2xGMEo2Wl9zZG9kVVhrSHpGRFBYZHcwOVZOM1E?oc=5) — Facebook `麗嬰` `TAKARA`
 
 ## 📍 台東
 
@@ -9053,45 +9009,6 @@ https://www.facebook.com/groups/166235853586716/
 週六 中午12點-晚上6點 #週日公休
 
 聯絡電話：0965162221 #請勿電話聯絡訂購🌹](https://news.google.com/rss/articles/CBMifEFVX3lxTE1qMWZuZXBjX2RjUlgtQU5OWWVEeVZoZ2VNZ0YtTjZMUU5SaXhNQTJ4enFfYkV4bFJ6dk53TndZTF9YYnZaajJGRGtoOEtXVlE1TVFUdGZQZGNFRFJPTy1QVTM5Y09sblJJdWNGVW5ERTFUdTNTRVg3Q0EtQ0w?oc=5) — Facebook 
-- 2026-12-02 [📢【拾貳季冬戰鬥陀螺交流賽｜正取名單公告】
-
-12/5（六）戰鬥陀螺交流賽，128 位正取選手名單正式公布！
-
-請各位選手確認自己的參賽名稱及手機末三碼是否正確，如有資料錯誤，請儘速私訊夾霸官方Line。
-
-夾霸官方Line🔗：https://lin.ee/PBq8aNA
-Line ID：@782dsqxe
-
-⚠️【報名資料確認】
-
-以下參賽名稱為「好」的選手，請主動私訊與夾霸聯繫：
-
-▪️序號019｜手機末三碼870
-▪️序號044｜手機末三碼425
-▪️序號058｜手機末三碼657
-▪️序號127｜手機末三碼657
-
-📌【報到注意事項】
-
-・名單序號不等於正式比賽號碼。
-・正式比賽號碼於現場報到時抽籤決定。
-・請於規定時間內完成報到。
-・逾時未報到視同放棄資格，缺額將依現場備取順序遞補。
-
-另外，本次賽事也特別準備了「逆襲刮獎」活動，讓未晉級的選手也有機會獲得精美獎品！
-
-賽場有勝負，好運不止步！
-
-各位選手，準備好迎接挑戰了嗎？
-12/5，我們賽場上見！🔥
-
-夾霸 Claw King｜福建店
-
-#夾霸福建店
-#拾貳季冬戰鬥陀螺交流賽
-#戰鬥陀螺
-#BEYBLADEX
-#台東戰鬥陀螺](https://news.google.com/rss/articles/CBMiygdBVV95cUxOTE51X1BGdS02bFpuQnhwNEFkVW96dEdPNHl1YnBQbDVwMkZsOU9rQmRJaGxsMWhjOWRjRjNvZ09WR2lyQ3BqbzA0TEZsSDJfYnNoMnNzQ0phenlVR2hBSTNDQURkd0R5VlNBYWV1SklSYllnaUJJN2U2TFFOUmFoUFhJOTA5OFQ1QXByaE5BM1B4R3hDMjQ1Y3Q5STY3NnNPSTdUazljclVhWmdjU3MtZ09vSDNaM3lRd3MtY0RfcTNMRzRBaXJILTRPS1NFOUM3R0RWaWduX19xVVVueWJCYlk2bmtfeXp5T2VJMGVWV2dXRTU2VFAxTlhRSUZZQU1JMXFELUtuQXdYNnd6Z1c5V2ZwQXpCbXBKQW92WFhocjlIOGhrU2Q1LXNTUy1ZaG1oWHJhNXdyRHQxbXVSamFTRzFtWlJ6akh4NXBzOFdXZ3BMVlkyNldLWnZ3UlY4YmQwTEQ1cEJsNXdvb3RzYXBORVBsV3ZXRW16NXRmUkxLVHNZeDJ5b3MwTnNlWXMybGVScV9qaVFKXzVKTEp0MFVsVTh3RzNWcXZRMnFGaThPRHMzWExyTFFhR3BiNzBoYVhMUi1rN2FYeXVZbUJ6QUpZM21rVmV6alZCREdhcDJPYm9aZDROUnlRa2lkR3JyQ3AwZXhTNzNhZFMzQ2pmUFRDVnJXVGVhQ3ptemlkUHoySFBucmFmZm1PWXhmZVlNRkxKMkgwbkF6YUJyZWhRSWc1X2dHQjQ5X092MFZaU3QtUWJveDFWQzF2enh1aTFOb1huNnJ1b0Z5ZW1zX0lid2ZTYmg5dENwUktTUlZIeWZTWTVPLV9idFFYYlFQQ290MjZmUjNra3BxeDRJemp3a0JlclpZX3ZRVER1V2dReHNUaHlaTjBFYmNEU1MtZFctVXd3SHE4eVhFUzBHaFZhWkxJc01odXZoTmtoMzE5WTEzbDZ1WXVQbXhPWXgxVEVja3c5TDdMMGxQR0JDTmZUWldfQUNmMW5OTWtTQTJOMktMcmh4d25rM21RdlJYallYMHRjZ2M4V0ptajJCRUFIU2llY0pRRWJqYU94TUhFcGQwRmt2NlR3Qzl4UzFrMERXd2tOWTVGSFp1SFp6S2N1OTJCeXExMjdRemctQUVZTGdaeEFiRmhXOTl3LXBPTHd1ZG9XWktxbUxZY0tReE5IT2xwVFhJLU9ua29iRnpzT1hZVmtpZndPVjBXTTF2azUwdDdDM0RUbXFRN1J2UVVBc1AwZjE0SXV6a2pqZDhaS1BBY0VZc1VDWUdjWkVB?oc=5) — Facebook 
 
 ## 🌀 未標示地區
 
