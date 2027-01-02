@@ -1,6 +1,6 @@
 # 戰鬥陀螺到貨情報（全台）
 
-更新時間：2027-01-02T08:32+08:00　今日新增 36 筆
+更新時間：2027-01-02T14:59+08:00　今日新增 36 筆
 
 ## 📍 基隆
 
@@ -3202,24 +3202,6 @@ https://forms.gle/raze5hRNEgTHJQgaA
 有量的大哥大姐歡迎私訊
 
 新竹 苗栗可面交](https://news.google.com/rss/articles/CBMie0FVX3lxTE8wNVQyOFNSa1liU1RwRDJ6eTdNMlgwc3BhQ2dGX0gwSW1YbF94X1I4VThOY2FFcU96WEpmMlhCMkw3bkFJeExxRFRtem9kR05fXy1QX1Q4RTJtZGVzcTFRWG45RXVVSjFJUTJxZlpTVHZnQWU5U1NlblR4bw?oc=5) — Facebook 
-- 2026-12-03 [出售文
-【商品名稱】
-
-日版（BEYBLADE X）「UX-00 藍色女武神」
-
-商品共3顆
-
-【交易方式】
-
-苗栗市面交（時間地點配合賣家）
-
-賣貨便（運費 +38）
-
-【注意事項】
-
-不保官瑕、運損，盒況魔人請繞道，商品售出後恕不退換
-
-請依自身能力，理性消費](https://news.google.com/rss/articles/CBMie0FVX3lxTE5yM0VjLVNremdpeGtOOXh5REJwakpRR2h1anVnV2MzUW1QcmJOQzdqdDJCQWxHc1EzeG5JZWk4SXVZS2REbnVmaWQ3WWJQcW1aNHFONFhubl9lZ0pianFPWXBpQW9ZS2lTQ3d1MjU4X1o2LWpWVTJDYXlEbw?oc=5) — Facebook 
 
 ## 📍 台中
 
@@ -5051,51 +5033,6 @@ https://www.facebook.com/share/p/19tLK7mKKC/](https://news.google.com/rss/articl
 Cx-18腕龍02/03全新未拆
 
 草屯面交](https://news.google.com/rss/articles/CBMie0FVX3lxTE5mcjM4elIxc1NYbmFXam9DZEtZMUpIVE0yS3hkTmFBYjRva2tLLS1XUGlzQklZQ1F4bkhIeDQzSV9sb3hpTndrRXFPZExtUmg0RHVZVkp2cnVCc3A3UzN6bjlNanFWT3BUR3pyYkdlbWx5TG85MVliRWpSUQ?oc=5) — Facebook 
-- 2026-12-03 [【馬有力盃｜戰鬥陀螺 X 賽事】今晚 19:00 準時開打！🐎🔥
-
-馬力全開！火力全開！一起搶大獎！
-
-今晚草屯公有市場大廣場，換你上場發射！
-
-👉 線上報名：https://eventregsys-ecr6xwpq.manus.space/register/420001
-
-🏆 獎品
-
-🥇 冠軍：BX-53 雙A3 39±0.6 藍空力天馬
-
-🥈 亞軍：UX-15 H標鯊魚
-
-🥉 季軍：UX-20 女武神
-
-🎁 加碼抽獎（人數越多抽越大）
-
-・滿 48 人：加抽 UX-20 女武神
-
-・滿 64 人：加抽 UX-04 異色神杖盤組
-
-📌 活動資訊
-
-・日期：12/3（四）18:00 選手報到，19:00 準時開打
-
-・地點：草屯公有市場大廣場
-
-・報名費：300 元（6 歲以上可報名）
-
-・滿 32 人即開打
-
-・線上預約報名，未額滿開放現場候補
-
-・現場另有零件、二手陀螺交流
-
-主辦：南投縣在地商圈發展創新協會
-
-協辦：中華民國流行運動競技協會 TGA 陀螺競技團隊、極轉爆俱樂部 Apex Burst Club ABC
-
-每週二、三、四晚上，草屯公有市場都有比賽！
-
-快標記那個說「這次一定拿冠軍」的戰友，今晚一起來搶天馬！
-
-#戰鬥陀螺 #馬有力盃 #草屯 #草屯公有市場 #ABC極轉爆俱樂部 #南投縣在地商圈發展創新協會](https://news.google.com/rss/articles/CBMifEFVX3lxTE1tLVlsdktXbVE0WmtHUERZYXVYODJXMVVINHJtWlBBUTlJejA2SDdWS3NHNEJNYjhSZTY0a3BmRHVkd1RWZzVpdTAzRmRBNGpWdEtBbng0REVBYmhOckQxdHhVa3NwSkd4Y2RUanF2TVZuM0xnWWFuTngxYWY?oc=5) — Facebook 
 
 ## 📍 雲林
 
@@ -8762,28 +8699,6 @@ BX-54凱旋極神 0-70LP 1:550
 - 2026-12-03 [想收戰鬥陀螺H版鯊魚組合包（ux-15），有的話自行
 報價，只限宜蘭面交，謝謝🥰🥰🥰！！！](https://news.google.com/rss/articles/CBMie0FVX3lxTE9neG9mMW5vMkdGeHZ1dXp5ZTM2Q0dSd0FFdnJXR0h6MkxvTDVlcmhJU0s5eHBWTnljeGxLR0h0N09COUUzYko3bHBpdVVJWFVRa2pWQlh1YUpYU0VnSC1YdjR1cVBMQ3ByNXpHRXZibzEwYXZ2MnFkQ0Fxdw?oc=5) — Facebook 
 - 2026-12-03 [【售】戰鬥陀螺 BEYBLADE X （暫售） 📦 內容物 1.BX-54 凱旋極神_（全新未拆） 2.BX-36 巨鯨怒濤 -02_（全新拆檢無QR） 3.UX-18 古屍詛咒-04_（全新拆檢無QR） 💰 售價：三盒 $1,200（不拆賣） 📍 交易方式：宜蘭五結／羅東面交（不寄送） ⚠️ 售出不退、無保固，請直接私](https://news.google.com/rss/articles/CBMif0FVX3lxTE5wdHRrODhuZlctdlJIMml2VUJBMTV6MnJQbDV5OWFJcUJTaEhrLXRXRUVnM3BrVXdRU2g5VlhGSGNMbUdHWGZBRHJYYXhQRXhFS0hQNGs1OTN2TGJBMGhzT3c0MFdGaHAyQUhLQlYyOEJJcE9aVXJ5QTNZeGZVX0E?oc=5) — Facebook 
-- 2026-12-03 [小兔二手市集+小兔盃陀螺比賽
-歡迎帶著你的二手好物來擺攤，響應「舊物新生、不浪費」的資源循環理念，一起實踐惜物與永續生活！
-
-活動日期：2027 年1 月 9 日（星期六）
-
-活動時間：10:00 － 16:00
-
-活動地點：冬山火車站鐵路橋下 (宜蘭縣冬山鄉中正路1號)
-
-招募品項：二手服飾配件、書籍繪本、玩具、生活居家用品、收藏小物等保存良好且可正常使用之物品（禁售違禁品、二手食品、危險物品）。
-
-攤位：共100攤。每攤新台幣200元; 每攤位160 X 160 cm 無提供桌椅請自備設備
-
-報名方式：填寫表單報名後待抽籤公布中選名單並繳交費用200元後才算報名成功。
-
-報名期限：即日起至 2026/12/15 22:00 止 (入選名單將於2026/12/20前公布，請於2日內繳交費用，逾期視同放棄，未滿則會開放後補名額) 
-
-當天現場還有小兔盃陀螺比賽，邀請知名YouTuber-雪兔來和參賽者進行陀螺比賽，歡迎一起來爭奪最高大獎~金神杖陀螺~
-
-報名事宜請洽小兔市集LINE群組帳號:  
-
-小兔二手市集報名表單](https://news.google.com/rss/articles/CBMie0FVX3lxTE5LZWxPa21Xd3FuRVMtNHJFOU1Yd2JYbVhWeF9wYkExNjNYd05OOGhaV2UzalNKM2VOQzlybVJWNk8wVVZPc0NqX1RZNFdpUzNrNDZKQXJETzcxQk9BdTVQdnVDNGdHc18yaWNUdVhxOE1rRHc1OGpZN2xQVQ?oc=5) — Facebook 
 
 ## 📍 花蓮
 
@@ -8888,7 +8803,6 @@ BX-23 鳳凰飛翼 台版 NT$640
 下單前請先私訊確認車款，謝謝。
 #RC漂移車 #遙控車 #無刷漂移 #RTR #模型車](https://news.google.com/rss/articles/CBMifEFVX3lxTE9hdHZ6amNLSVhVYk5ucUlKZjVjQjNqd2VfXy1fU2pZeHFsNE9qM0FGOW01Z1pCTVhEbFNTNFVKTmR3V25idXdRMnFMam9ETFZuQktvMEpZZVN0X0Jnd3F6N2wwSkRwQ04tT19vdXVSV2tFUTd3eTVVLVg3U0Q?oc=5) — Facebook 
 - 2026-12-11 [玩具e哥花蓮和平店- ‼️更新 12:14已完售‼️ 🌀戰鬥陀螺少量到貨🌀 開賣時間: 12/11(五)...](https://news.google.com/rss/articles/CBMic0FVX3lxTE1IRkVEX0hDbTMwNS12bjdud0MweEEzeC1jYnRzSXdPT1p5T0F0Q2J5a2RpOEJXcHdGSkpjYTJJSUdoeU05UW1vblJ3MXRwOWxnb2E0WDE1SXEyUXUzeG9nYlh2UzJBNzRTTjRJUXlCQzFoMDA?oc=5) — Facebook 
-- 2026-12-03 [Fun box戰鬥陀螺抽籤購買公告📢📢 🔥 限量商品・抽中購買資格後，再到店購買🔥 ⚠️本次活動抽籤連結於貼文留言處點選，每一個商品品項皆為獨立表單，請依欲購買的商品抽選對應表單。 ⚠️抽中購買資格者，須於指定購買時間內至 funbox 花蓮店完成結帳及取貨，逾](https://news.google.com/rss/articles/CBMixAdBVV95cUxOdjNIMDNyN2R6THRJQUxQTm9RTlhuUFZaNnJZRVFWUEx0Qk0wRTBUVktSLWlYMnhwNjBDS2lLd2tTeXZBb09JYl92VXZwRGozQWlFNWt3WFlCUHZSeVRHOTY1ald4dTJWWVFnallXc2lPbXlsdnYtWXE4dnpveVcwcUxEdkF4U0VpNWJVSzZvRm9XdDRRRENGZEdrZ2t1bjdxQmYtT1l0VWNBZmVKcXRycXE5d0ZUU1lUbHZUX3VleERpMk5IVWdqY01qRG9YU1BzaHl5VGZmWVZDLXFHcE9fV1VZZnI0aUR4bndkalotNE04a2t6WVFJYWtHbkx5eFZJRlFMeHotWjJnTFM4U0pmUEpObThRR0VRczNTYnA0VTRQTmZxSmhQdEk1TG1RQUxqM24wcnlTTDd4Z3FNSGZQZENRTXhOQWRKLUczS3htZzVvaERLVXMyWjZHakZnREQyazdjd1R2aDEzbjhYMm52YzB4MDFXcmJRQXhzUWxJLXpEVXoyV1ZuZUhIZUo3bzByUG56cHd3ZDJCSDVwdzNzaHhDYjhvZExvLWxQcjNGQjZnWjlaYVpwMXExXzd0Y1dET2xhUkRzT0twWkkzRGd1U3pJZFV0V08xMzdnbXRpSWg2WXlUUHJyenJwMWx2WVZ3RnpOd1MzcWVQZDNobHNVR1haZDhjN0U2LS0tcXZRWl90VHRuVXQ2eGx1OHVvdUNfWWZhVGRaRWEtTHBLSDl3anoxRDlEMldnNnRRMERJd2NxbWVwTnZXVm5fNHppY0dDWDFlNlBvdnRqeFNtUWZPcHphWFV6Z2EtWXBkaE5Cd0ZzNVJzWnJZXzFHVFRvb0h4LWhpdVR0dE94V3pGY2tKaFNkMGlFWGxOdi1mUC0tZGpBam9DYmlWOEpIdXM4WWl0aEV6STJDXy0teWU0Y0N5ckJSVVgxWl95a1VQcFViVURNQW1iaElnUThPSFdxVVVNVWV4cTl5LUtCN082SVVYdk95c04zb0Q2dnlpdFZlejZ6Y1hMelhoSElFY0FGQ1FoaGtXWGU1UFBkbXpUYVFEWE9TYzNpVGlsUFFaSmZmSjYwTGd1bzlWdWlIUGl2Y25aSVhmYXVpWWVuSTdTRUkyTGRxUEtrS0N6TmQ1cU9PaEVZUmdmaVpOeFhsdFN0QjR6Y0thV20zZUdZTENPckhWX1N4LTdsQUEyQXZLRDR5bkN0VUE2bjBtUk9TazhXU0hBbUlIWC1RU1g4ZVJDUk5uZV8yUndleUdzQUE3anR1c1Z4Zmln?oc=5) — Facebook `Funbox`
 
 ## 📍 台東
 
